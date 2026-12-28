@@ -47,6 +47,7 @@
 
   /* ---------- Routeur ---------- */
   function route() {
+    AudioPlay.stop(); /* ne pas laisser une lecture en cours après navigation */
     const hash = location.hash || '#/';
     const parts = hash.replace(/^#\//, '').split('/');
     buildNav();

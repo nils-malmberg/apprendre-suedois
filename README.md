@@ -21,10 +21,11 @@ Pour GitHub Pages : pousse le dépôt et active Pages sur la branche `main` (rac
 - **18 modules** progressifs (A0 → A2/B1) : salutations, bases, noms & articles, présent, ordre des mots (SVO / V2), famille & maison, nourriture & restaurants, ville & shopping, passé, futur & modaux, adjectifs & comparaisons, temps & dates, voyage & météo, grande revue finale, puis le bloc avancé : présent parfait (har + supin), santé & corps, travail & opinions, raconter & décrire (som, man, passif).
 - Chaque module : **vocabulaire** (20–35 mots avec traduction), **points de grammaire expliqués en français**, **20–28 exercices**.
 - **6 types d'exercices** : QCM, mot manquant (avec banque de mots), association, dictée, compréhension orale, traduction FR → SV.
-- **Prononciation** : MP3 générés (voix suédoise edge-tts) avec repli automatique sur la synthèse vocale du navigateur (Web Speech API, `sv-SE`) si le MP3 est absent. Boutons 🔊 sur le vocabulaire, les questions audio et les dictées.
+- **Prononciation** : MP3 générés (voix suédoise edge-tts) avec repli automatique sur la synthèse vocale du navigateur (Web Speech API, `sv-SE`) si le MP3 est absent. Boutons 🔊 sur le vocabulaire, les questions audio et les dictées, bouton « lent » (vitesse ×0,65). Compatible iPhone / iOS Safari (lecture démarrée directement dans le geste utilisateur).
 - **Cartes mémoire** : « je savais / je revois », avec révisions globales aléatoires.
 - **Tableau de bord** : progression et scores par module, sauvegardés dans `localStorage` (clé `suedois-progress-v1`).
 - **Navigation clavier** et mise en page **responsive** (mobile / desktop).
+- **Mode sombre** : bascule dans la barre de titre, mémorisée (`localStorage`), respecte `prefers-color-scheme` par défaut, sans flash au chargement.
 
 ## Structure
 
@@ -39,12 +40,15 @@ js/progress.js          progression (localStorage)
 js/audio.js             lecture MP3 → TTS sv-SE
 audio/mots/*.mp3        prononciation (générée par tools/generate_audio.py)
 tools/generate_audio.py script de génération des MP3
+tools/gen_manifest.py   régénération de audio/manifest.json (liste des slugs)
 tools/check_js.py       vérification d'équilibrage des fichiers JS
 ```
 
 ## Audio
 
-Les MP3 de `audio/mots/` sont nommés selon une règle de slug (accents retirés, `ä/å → a`, `ö → o`, non-alphanumérique → tiret) — identique à celle de `AudioPlay.mp3Url()` dans `js/audio.js`.
+Les MP3 de `audio/mots/` sont nommés selon une règle de slug (accents retirés, `ä/å → a`, `ö → o`, non-alphanumérique → tiret) — identique à celle de `AudioPlay.slugOf()` dans `js/audio.js`. Deux homophones portent un suffixe `-2` (défini de façon identique dans `tools/generate_audio.py` et `js/audio.js`) : `ar-2.mp3` = « år » et `har-2.mp3` = « här ».
+
+Le site charge `audio/manifest.json` (liste des slugs disponibles) au démarrage pour savoir quels mots ont un MP3 : régénérer ce fichier par `python3 tools/gen_manifest.py` après toute génération d'audio.
 
 Régénérer / compléter l'audio :
 

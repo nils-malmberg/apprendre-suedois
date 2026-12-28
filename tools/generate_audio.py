@@ -6,6 +6,12 @@ Extrait tous les textes suédois des fichiers js/data/module*.js :
   - questions / traductions → speakText: '...'
   - compréhension orale → sentence: '...'
   - dictées             → text: '...'
+  - QCM à trous         → word: '...'
+  - traductions         → answer: '...'
+
+ATTENTION : la liste des patterns doit rester en phase avec les boutons
+🔊 de js/quiz.js, js/app.js et js/flashcards.js. Après une génération,
+relancer python3 tools/gen_manifest.py pour régénérer audio/manifest.json.
 
 Nom de fichier : même règle de slug que AudioPlay.mp3Url (js/audio.js) :
   NFD → accents retirés → minuscules → ä/å→a, ö→o → non-alnum → tiret.
@@ -36,11 +42,25 @@ EDGE_VOICES = ['sv-SE-Sofie3Neural', 'sv-SE-SofiaNeural', 'sv-SE-Gert3Neural']
 GTTS_LANG = 'sv'
 
 
+# Homophones qui se collisionnent avec la règle « ä/å → a, ö → o » :
+# le fichier sans suffixe garde le mot le plus fréquent, l'autre reçoit
+# un suffixe -2 (identique dans js/audio.js → slugOf()).
+#   ar.mp3    = « är »  (verbe être)      ar-2.mp3  = « år » (an)
+#   har.mp3   = « har » (verbe avoir)     har-2.mp3 = « här » (ici)
+_SLUG_OVERRIDES = {
+    'a\u030ar': 'ar-2',    # clé = « år » en NFD minuscules (U+030A = rond)
+    'ha\u0308r': 'har-2',  # clé = « här » en NFD minuscules (U+0308 = tréma)
+}
+
+
 def slug(text: str) -> str:
-    """Même règle que js/audio.js → mp3Url()."""
+    """Même règle que js/audio.js → slugOf()."""
     t = unicodedata.normalize('NFD', text)
     t = ''.join(ch for ch in t if not unicodedata.combining(ch))
     t = t.lower()
+    key = unicodedata.normalize('NFD', text).lower()
+    if key in _SLUG_OVERRIDES:
+        return _SLUG_OVERRIDES[key]
     t = t.replace('ä', 'a').replace('å', 'a').replace('ö', 'o')
     t = re.sub(r'[^a-z0-9]+', '-', t)
     t = re.sub(r'^-+|-+$', '', t)
@@ -58,6 +78,8 @@ def collect_texts() -> list[str]:
         r"""speakText:\s*'((?:[^'\\]|\\.)*)'""",
         r"""sentence:\s*'((?:[^'\\]|\\.)*)'""",
         r"""text:\s*'((?:[^'\\]|\\.)*)'""",
+        r"""word:\s*'((?:[^'\\]|\\.)*)'""",
+        r"""answer:\s*'((?:[^'\\]|\\.)*)'""",
     ]
     texts: list[str] = []
     seen: set[str] = set()
