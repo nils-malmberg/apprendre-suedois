@@ -17,6 +17,7 @@
   /* ---------- Init ---------- */
   Progress.load();
   AudioPlay.init();
+  Theme.init();
 
   const main = document.getElementById('main');
   const navList = document.getElementById('nav-list');
