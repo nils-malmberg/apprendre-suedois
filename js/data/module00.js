@@ -35,64 +35,65 @@ window.Module00 = {
     {
       title: 'L’alphabet suédois (29 lettres)',
       html: `
-<p>Le suédois a <b>29 lettres</b> : les 26 lettres latines classiques (sans W, X, Y, Z qui ne servent que pour les mots d’emprunt) plus <b>Å, Ä, Ö</b>, qui viennent <b>après le Z</b>.</p>
-<table class="vocab-table">
-  <thead><tr><th>Lettre</th><th>Se lit comme…</th><th>Exemple</th></tr></thead>
-  <tbody>
-    <tr><td>A–Z (usuels)</td><td>presque comme en français</td><td>a, b, c (ts), d, e, f, g (j), h, i, j (y), k, l, m, n, o, p, r, s, t, u, v</tr></tbody>
-</table>
-<p>Particularités à retenir : <b>C</b> se prononce « ts » (<i>cirkel</i> = cercle), <b>G</b> devant a/o/u se prononce « j » (<i>gata</i> = rue), <b>J</b> se prononce toujours « y » (<i>jag</i> = je), et la <b>H finale est muette</b> (<i>hej</i> = « hêy »).</p>`
+ <p>Le suédois a <b>29 lettres</b> : les 26 lettres latines classiques (W, X, Y et Z existent, mais ne servent que pour les mots d’emprunt) plus <b>Å, Ä, Ö</b>, qui viennent <b>après le Z</b>.</p>
+ <table class="vocab-table">
+   <thead><tr><th>Lettre</th><th>Se lit comme…</th><th>Exemple</th></tr></thead>
+   <tbody>
+     <tr><td>A–Z (usuels)</td><td>presque comme en français</td><td>a, b, c (s), d, e, f, g (g doux de « garage »), h, i, j (y), k, l, m, n, o, p, r, s, t, u, v, w (v), x, y, z</tr></tbody>
+ </table>
+ <p>Particularités à retenir : <b>C</b> se prononce « s » (<i>cirkel</i> = cercle « sir-kel »), <b>G</b> se prononce toujours comme le « g » doux de « garage » (<i>gata</i> = rue « GA-ta »), <b>J</b> se prononce « y » (<i>jag</i> = je « YAG »), et le son « j » de « jour » s’écrit <b>dj</b> (<i>djur</i> = animal « djœr »).</p>`
     },
     {
       title: 'Les trois voyelles spéciales : å, ä, ö',
       html: `
-<table class="vocab-table">
-  <thead><tr><th>Lettre</th><th>Prononciation</th><th>Exemples</th></tr></thead>
-  <tbody>
-    <tr><td><b>Å</b></td><td>comme un « ô » français</td><td><i>tåta</i> (pomme de terre), <i>fågel</i> (oiseau), <i>lång</i> (long)</td></tr>
-    <tr><td><b>Ä</b></td><td>comme un « é » français</td><td><i>katt</i> (chat), <i>häst</i> (cheval), <i>grädde</i> (crème)</td></tr>
-    <tr><td><b>Ö</b></td><td>comme le « ö » de sœur / cœur</td><td><i>lös</i> (lâche), <i>köpa</i> (acheter), <i>öga</i> (œil)</td></tr>
-  </tbody>
-</table>
-<p><b>Attention aux confusions :</b> <i>sköt</i> (tira) ≠ <i>sköt</i>… en réalité <i>sköt</i> (il tira) et <i>sköt</i> (s’occupa) s’écrivent pareil mais se prononcent différemment (ö vs. o). À l’oral, ce sont les contextes qui aident — à l’écrit, <b>ä/å/ö changent le sens</b>, donc l’orthographe compte !</p>`
+ <table class="vocab-table">
+   <thead><tr><th>Lettre</th><th>Prononciation</th><th>Exemples</th></tr></thead>
+   <tbody>
+     <tr><td><b>Å</b></td><td>comme un « ô » français</td><td><i>tåta</i> (pomme de terre), <i>fågel</i> (oiseau), <i>lång</i> (long)</td></tr>
+     <tr><td><b>Ä</b></td><td>comme un « é » français</td><td><i>katt</i> (chat), <i>häst</i> (cheval), <i>grädde</i> (crème)</td></tr>
+     <tr><td><b>Ö</b></td><td>comme le « ö » de sœur / cœur</td><td><i>lös</i> (lâche), <i>köpa</i> (acheter), <i>öga</i> (œil)</td></tr>
+   </tbody>
+ </table>
+ <p><b>Attention aux confusions :</b> <b>ä/å/ö changent le sens du mot</b> : <i>kött</i> (viande) ≠ <i>kott</i> (hérisson), <i>söt</i> (doux) ≠ <i>sot</i> (suie). À l’oral c’est parfois flou, mais à l’écrit, <b>l’orthographe compte</b> !</p>`
     },
     {
       title: 'Voyelles courtes et longues',
       html: `
-<p>En suédois, la longueur de la voyelle change le sens du mot :</p>
-<ul>
-  <li><b>voyelle courte</b> : suivie de <b>deux consonnes</b> → <i>batt</i> (coupé) « bat »</li>
-  <li><b>voyelle longue</b> : suivie d’<b>une seule consonne</b> → <i>båten</i> (le bateau) « bó-ten »</li>
-  <li>Exemple célèbre : <i>bet</i> (mord) « bê » ≠ <i>betta</i> (mordre) « bé-ta ».</li>
-</ul>
-<p>Règle simple : <b>une consonne après = voyelle longue</b>, <b>deux consonnes = voyelle courte</b>. Écoute beaucoup : c’est le réflexe qui se crée à l’oreille.</p>`
+ <p>En suédois, la longueur de la voyelle change le sens du mot :</p>
+ <ul>
+   <li><b>voyelle courte</b> : suivie de <b>deux consonnes</b> → <i>batt</i> (coupé) « bat »</li>
+   <li><b>voyelle longue</b> : suivie d’<b>une seule consonne</b> → <i>båten</i> (le bateau) « bó-ten »</li>
+   <li>Exemple célèbre : <i>bet</i> (mord) « bê » ≠ <i>betta</i> (mordre) « bé-ta ».</li>
+ </ul>
+ <p>Règle simple : <b>une consonne après = voyelle longue</b>, <b>deux consonnes = voyelle courte</b>. Écoute beaucoup : c’est le réflexe qui se crée à l’oreille.</p>`
     },
     {
       title: 'Les sons qui piègent les francophones',
       html: `
-<table class="vocab-table">
-  <thead><tr><th>Graphie</th><th>Prononciation</th><th>Exemple</th></tr></thead>
-  <tbody>
-    <tr><td><b>ch</b></td><td>« ch » doux (comme « chat »)</td><td><i>tjej</i> (fille) « tchéy »</td></tr>
-    <tr><td><b>c</b></td><td>« ts »</td><td><i>cirkel</i> (cercle) « tsir-kel »</td></tr>
-    <tr><td><b>sj / sk / sc</b></td><td>« ch » aspiré (comme le ch de « char »)</td><td><i>sju</i> (sept), <i>skola</i> (école)</td></tr>
-    <tr><td><b>tj</b></td><td>« tch »</td><td><i>tjugo</i> (vingt) « tschu-go »</td></tr>
-    <tr><td><b>dj</b></td><td>« j » doux (comme « je »)</td><td><i>djur</i> (animal) « yur »</td></tr>
-    <tr><td><b>ng</b></td><td>« ng » nasal (comme « sing » en anglais)</td><td><i>lång</i> (long)</td></tr>
-    <tr><td><b>w</b></td><td>« v »</td><td><i>vi</i> (nous)</td></tr>
-    <tr><td><b>r</b></td><td>« r » guttural, proche du r français</td><td><i>röd</i> (rouge)</td></tr>
-  </tbody>
-</table>`
+ <table class="vocab-table">
+   <thead><tr><th>Graphie</th><th>Prononciation</th><th>Exemple</th></tr></thead>
+   <tbody>
+     <tr><td><b>ch</b></td><td>« ch » (comme « chat »)</td><td><i>tjej</i> (fille) « tchéy »</td></tr>
+     <tr><td><b>c</b></td><td>« s » (comme « son »)</td><td><i>cirkel</i> (cercle) « sir-kel »</td></tr>
+     <tr><td><b>sj, sc</b></td><td>« ch » (comme « char »)</td><td><i>sju</i> (sept) « chou », <i>scen</i> (scène)</td></tr>
+     <tr><td><b>sk</b></td><td>« sh » + k</td><td><i>skola</i> (école) « shko-la »</td></tr>
+     <tr><td><b>tj</b></td><td>« tch »</td><td><i>tjugo</i> (vingt) « tchou-go »</td></tr>
+     <tr><td><b>dj</b></td><td>« j » (comme « jour »)</td><td><i>djur</i> (animal) « djœr »</td></tr>
+     <tr><td><b>ng</b></td><td>« ng » nasal (comme « sing » en anglais)</td><td><i>lång</i> (long)</td></tr>
+     <tr><td><b>w</b></td><td>« v »</td><td><i>waffla</i> (waffle) « va-f-la »</td></tr>
+     <tr><td><b>r</b></td><td>« r » proche du r français</td><td><i>röd</i> (rouge)</td></tr>
+   </tbody>
+ </table>`
     },
     {
       title: 'Rythme et intonation',
       html: `
-<p>Le suédois a un rythme saccadé (les Suédois disent <i>« djävlarstakt »</i>, le rythme du diable) : <b>l’accent tombe sur la première syllabe</b> de la plupart des mots.</p>
-<ul>
-  <li><i>SVEN-rike</i>, <i>ka-FFE</i>, <i>SKO-la</i>…</li>
-  <li>Les questions avec mot-interrogatif (vad, hur, var…) montent légèrement à la fin.</li>
-  <li>Ne cherche pas à être parfait : les Suédois apprécient l’effort. <i>Lycka till!</i> (bonne chance !)</li>
-</ul>`
+ <p>Le suédois a un rythme saccadé (les Suédois disent <i>« djävlarstakt »</i>, le rythme du diable) : <b>l’accent tombe sur la première syllabe</b> de la plupart des mots.</p>
+ <ul>
+   <li><i>SVEN-rike</i>, <i>KAF-fe</i>, <i>SKO-la</i>…</li>
+   <li>Les questions avec mot-interrogatif (vad, hur, var…) montent légèrement à la fin.</li>
+   <li>Ne cherche pas à être parfait : les Suédois apprécient l’effort. <i>Lycka till!</i> (bonne chance !)</li>
+ </ul>`
     }
   ],
 
@@ -151,7 +152,7 @@ window.Module00 = {
       sentence: 'tack',
       options: ['tack', 'tåg', 'tak', 'tjut'],
       answer: 0,
-      explain: '« Tack » = merci (t comme dans « tsak »… plutôt « tak » avec un t net).'
+      explain: '« Tack » = merci : « tak » avec une voyelle courte. Le C se prononce « s » (comme le s de « son »).'
     },
     {
       id: 'm0-9', type: 'listen',
@@ -165,13 +166,13 @@ window.Module00 = {
       id: 'm0-10', type: 'dictee',
       prompt: 'Écoute et écris le mot (3 lettres).',
       text: 'hej',
-      explain: 'H + E + J. La H finale… non, ici la H est au début : « hêy ».'
+      explain: 'H + E + J : « hêy » (salut). La H se prononce ici, au début du mot.'
     },
     {
       id: 'm0-11', type: 'dictee',
       prompt: 'Écoute et écris le mot (4 lettres).',
       text: 'tack',
-      explain: 'T-A-C-K. Le C se prononce « ts » : « tsak ».'
+      explain: 'T-A-C-K : « tak ». Le C se prononce « s » (comme le s de « son »), la voyelle est courte.'
     },
     {
       id: 'm0-12', type: 'dictee',
@@ -210,18 +211,18 @@ window.Module00 = {
       prompt: 'En suédois, l’accent tonique tombe habituellement sur…',
       options: ['la dernière syllabe', 'la première syllabe', 'toutes les syllabes à égalité', 'aucune syllabe'],
       answer: 1,
-      explain: 'Rythme suédois : la 1ʳᵉ syllabe est accentuée (SVEN-rike, ka-FFE… non : KAF-fe, l’accent est sur ka-).'
+      explain: 'Rythme suédois : la 1ʳᵉ syllabe est accentuée : SVEN-rike, KAF-fe, SKO-la.'
     },
     {
       id: 'm0-18', type: 'qcm',
       prompt: 'Quel mot contient une voyelle COURTE (suivie de deux consonnes) ?',
-      options: ['båten (le bateau)', 'batt (coupé)', 'länga (long)', 'sjuk (malade)'],
+      options: ['båten (le bateau)', 'batt (coupé)', 'lång (long)', 'sjuk (malade)'],
       answer: 1,
       explain: '« batt » : la voyelle A est suivie de TT → voyelle courte « bat ». Les autres ont une voyelle longue.'
     },
     {
       id: 'm0-19', type: 'match',
-      prompt: 'Associe chaque mot-interrogatif à sa traduction.',
+      prompt: 'Associe chaque mot à sa traduction.',
       pairs: [['vad', 'quoi ?'], ['vem', 'qui ?'], ['var', 'où ?'], ['hur', 'comment ?'], ['här', 'ici'], ['där', 'là']]
     },
     {
