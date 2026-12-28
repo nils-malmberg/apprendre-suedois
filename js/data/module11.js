@@ -50,7 +50,7 @@ window.Module11 = {
 <p>Pour poser la question :</p>
 <ul>
   <li><i><b>Vilken tid är det?</b></i> — Quelle heure est-il ?</li>
-  <li><i><b>Klockan är det två?</b></i> — Sont-il deux heures ? (question oui/non : « klockan » passe en tête)</li>
+  <li><i><b>Är det klockan två?</b></i> — Sont-il deux heures ? (question oui/non : le verbe « är » passe en tête, inversion sujet/verbe)</li>
 </ul>`
     },
     {
@@ -75,7 +75,7 @@ window.Module11 = {
     <tr><td><b>alltid</b></td><td>toujours</td><td>Jag är där <b>alltid</b>.</td></tr>
     <tr><td><b>ibland</b></td><td>parfois</td><td>Vi ses <b>ibland</b>.</td></tr>
     <tr><td><b>ofta</b></td><td>souvent</td><td>Jag tränar <b>ofta</b>.</td></tr>
-    <tr><td><b>aldrig</b></td><td>jamais</td><td>Jag äter aldrig glass. (haha)</td></tr>
+    <tr><td><b>aldrig</b></td><td>jamais</td><td>Jag äter aldrig glass.</td></tr>
   </tbody>
 </table>
 <p>Ces adverbes vont en fin de phrase, après le complément : <i>Jag träffar min mamma varje <b>söndag</b>.</i> (Je vois ma mère chaque dimanche.)</p>`
