@@ -227,7 +227,7 @@ window.Module13 = {
         'Le suédois est une belle langue.'
       ],
       answer: 0,
-      explain: '« Ro » = amusant, « att prata » = de parler, « svenska » = le suédois.'
+      explain: '« Roligt » = amusant (de « rolig » = drôle / amusant), « att prata » = de parler, « svenska » = le suédois.'
     },
     {
       id: 'm13-18', type: 'listen',
@@ -257,7 +257,7 @@ window.Module13 = {
     },
     {
       id: 'm13-20', type: 'dictee',
-      prompt: 'Écoute et écris le mot (7 lettres).',
+      prompt: 'Écoute et écris le mot (6 lettres).',
       text: 'kanske',
       explain: 'K-A-N-S-K-E : « kanske » (peut-être).'
     },
@@ -269,7 +269,7 @@ window.Module13 = {
     },
     {
       id: 'm13-22', type: 'dictee',
-      prompt: 'Écoute et écris le mot (5 lettres).',
+      prompt: 'Écoute et écris le mot (7 lettres).',
       text: 'absolut',
       explain: 'A-B-S-O-L-U-T : « absolut » (absolument).'
     },
