@@ -69,7 +69,7 @@ window.Module07 = {
   <li><i>Jag köper <b>nya</b> skor.</i> — J’achète des chaussures neuves.</li>
   <li><i>Min bil är <b>gammal</b>.</i> — Ma voiture est vieille.</li>
 </ul>
-<p>« <b>Byxor</b> » = pantalon : attention, c’est un <b>pluriel</b> en suédois (« byxor » = un pantalon). On dit « nya byxor » (deux pantalons… ou un !).</p>`
+<p>« <b>Byxor</b> » = pantalon : un mot qui se met <b>toujours au pluriel</b> (comme « chaussures » en français). « Jag köper nya byxor » = j’achète un pantalon neuf.</p>`
     },
     {
       title: 'Essayer et se repérer : prova, gå, åka',
@@ -120,10 +120,10 @@ window.Module07 = {
     {
       id: 'm7-4', type: 'qcm',
       prompt: 'Jag köper ___ skor. (neuves, pluriel de ny)',
-      options: ['nya', 'ny', 'nytt', 'nys'],
+      options: ['nya', 'ny', 'nytt', 'nyare'],
       answer: 0,
       speakText: 'Jag köper nya skor.',
-      explain: 'Au pluriel, « ny » devient « nya » (comme « ny » → « nya »). « Skor » est un pluriel.'
+      explain: '« Skor » (chaussures) est un nom pluriel → l’adjectif prend la forme plurielle « nya » : « nya skor » = des chaussures neuves.'
     },
     {
       id: 'm7-5', type: 'qcm',
@@ -168,7 +168,7 @@ window.Module07 = {
       prompt: 'Min skjorta är ___. (rouge)',
       word: 'röd',
       bank: ['röd', 'rött', 'svart', 'vitt'],
-      explain: '« Skjorta » est un nom en- → « röd » (rouge). Après « är », l’adjectif est invariable ici.'
+      explain: '« Skjorta » est un nom en- → « röd » (rouge). Après « är », l’adjectif reste à sa forme de base (pas de terminaison).'
     },
     {
       id: 'm7-11', type: 'match',
@@ -198,7 +198,7 @@ window.Module07 = {
     },
     {
       id: 'm7-15', type: 'dictee',
-      prompt: 'Écoute et écris le mot (6 lettres).',
+      prompt: 'Écoute et écris le mot (5 lettres).',
       text: 'butik',
       explain: 'B-U-T-I-K : « butik » (boutique / magasin).'
     },
@@ -210,7 +210,7 @@ window.Module07 = {
     },
     {
       id: 'm7-17', type: 'dictee',
-      prompt: 'Écoute et écris le mot (6 lettres).',
+      prompt: 'Écoute et écris le mot (5 lettres).',
       text: 'krona',
       explain: 'K-R-O-N-A : « krona » (couronne, la monnaie suédoise).'
     },
