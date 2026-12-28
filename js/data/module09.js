@@ -226,9 +226,9 @@ window.Module09 = {
       id: 'm9-21', type: 'translate',
       fr: 'Je veux cuisiner ce soir.',
       answer: 'Jag vill laga mat på kvällen.',
-      accept: ['Jag vill laga mat på kvällen.', 'Jag ska laga mat på kvällen.'],
+      accept: ['Jag vill laga mat på kvällen.'],
       speakText: 'Jag vill laga mat på kvällen.',
-      explain: '« Laga mat » = cuisiner. « På kvällen » = le soir.'
+      explain: '« Laga mat » = cuisiner. « På kvällen » = le soir. « Vill » = vouloir (pas « ska » = futur).'
     },
     {
       id: 'm9-22', type: 'translate',
