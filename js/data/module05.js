@@ -10,7 +10,7 @@ window.Module05 = {
     { sv: 'familj', fr: 'famille' },
     { sv: 'mamma', fr: 'maman' },
     { sv: 'pappa', fr: 'papa' },
-    { sv: 'syskon', fr: 'frère / sœur (au pluriel : frères et sœurs)' },
+    { sv: 'syskon', fr: 'frère et/ou sœur (mot pluriel : les frères et sœurs)' },
     { sv: 'bror', fr: 'frère' },
     { sv: 'syster', fr: 'sœur' },
     { sv: 'ett barn', fr: 'un enfant' },
@@ -32,7 +32,7 @@ window.Module05 = {
     { sv: 'sovrum', fr: 'chambre à coucher' },
     { sv: 'badrum', fr: 'salle de bain' },
     { sv: 'vardagsrum', fr: 'salon' },
-    { sv: 'trappor', fr: 'escalier (pluriel)' },
+    { sv: 'trappa', fr: 'escalier' },
     { sv: 'trädgård', fr: 'jardin' },
     { sv: 'garage', fr: 'garage' },
     { sv: 'källare', fr: 'sous-sol / cave' },
@@ -55,13 +55,13 @@ window.Module05 = {
     <tr><td>leur</td><td colspan="2"><b>deras</b> (invariable) : deras hus</td></tr>
   </tbody>
 </table>
-<p>Au pluriel : <i>mina böcker, mitt… mina barn</i> (min → <b>mina</b> au pluriel ; ditt → <b>dina</b> ; vår → <b>våra</b>).</p>
+<p>Au pluriel : min → <b>mina</b>, din → <b>dina</b>, vår → <b>våra</b> : <i>mina böcker, mina barn, dina föräldrar</i>.</p>
 <p>Exemples : <i>Det är <b>mitt</b> hus.</i> (C’est ma maison.) · <i><b>Dina</b> föräldrar bor i Paris.</i> (Tes parents habitent à Paris.)</p>`
     },
     {
       title: 'Présenter les siens : « det här är… »',
       html: `
-<p>« <b>Det här är…</b> » = « c’est ici… » → utilisé pour présenter quelqu’un (comme « voici ») :</p>
+<p>« <b>Det här är…</b> » = « voici… » — c’est la formule pour présenter quelqu’un :</p>
 <ul>
   <li><i>Det här är <b>min</b> mamma.</i> — Voici ma maman.</li>
   <li><i>Det här är <b>min</b> bror. Han heter Lars.</i> — Voici mon frère. Il s’appelle Lars.</li>
@@ -111,7 +111,7 @@ window.Module05 = {
     {
       id: 'm5-3', type: 'qcm',
       prompt: '___ mamma bor i Paris. (Sa, côté féminin)',
-      options: ['Hennes', 'Hans', 'Hems', 'Hennes'],
+      options: ['Hennes', 'Hans', 'Honnes', 'Hemma'],
       answer: 0,
       speakText: 'Hennes mamma bor i Paris.',
       explain: '« Hennes » = sa (à elle). « Hans » = sa (à lui). Les deux se prononcent pareil !'
