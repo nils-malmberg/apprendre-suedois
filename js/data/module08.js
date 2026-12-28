@@ -36,7 +36,7 @@ window.Module08 = {
     { sv: 'blev', fr: 'est devenu (passé de bli)' },
     { sv: 'flytta', fr: 'déménager (inf.)' },
     { sv: 'flyttade', fr: 'a déménagé (passé de flytta)' },
-    { sv: 'semster', fr: 'vacances' }
+    { sv: 'semester', fr: 'vacances (on dit : « vara på semester »)' }
   ],
 
   grammar: [
@@ -74,7 +74,7 @@ window.Module08 = {
     <tr><td>komma</td><td><b>kom</b></td><td>venir → il est venu</td></tr>
   </tbody>
 </table>
-<p>Exemples : <i>Jag <b>gick</b> till jobbet.</i> (Je suis allé au travail.) · <i>Hon <b>var</b> trött.</i> (Elle était fatiguée.) · <i>Vi <b>hade</b> semster i juli.</i> (Nous étions en vacances en juillet.)</p>`
+<p>Exemples : <i>Jag <b>gick</b> till jobbet.</i> (Je suis allé au travail.) · <i>Hon <b>var</b> trött.</i> (Elle était fatiguée.) · <i>Vi <b>var på</b> semester i juli.</i> (Nous étions en vacances en juillet.)</p>`
     },
     {
       title: 'Raconter au passé : V2, questions, négation',
@@ -116,11 +116,11 @@ window.Module08 = {
     },
     {
       id: 'm8-3', type: 'qcm',
-      prompt: 'Vi ___ semster i juli. (avoir)',
+      prompt: 'Vi ___ semester i juli. (avoir)',
       options: ['hade', 'har', 'ha', 'haver'],
       answer: 0,
-      speakText: 'Vi hade semster i juli.',
-      explain: 'Passé de « ha » = « hade ». « Hade semster » = avoir des vacances.'
+      speakText: 'Vi hade semester i juli.',
+      explain: 'Passé de « ha » = « hade ». « Hade semester » = avoir des vacances. (On dit aussi « vara på semester » = être en vacances.)'
     },
     {
       id: 'm8-4', type: 'qcm',
@@ -144,7 +144,7 @@ window.Module08 = {
       options: ['såg', 'ser', 'se', 'sågen'],
       answer: 0,
       speakText: 'Vi såg en film på TV.',
-      explain: 'Passé de « se » (voir) = « såg ». Attention : « såg » se prononce presque comme « chag ».'
+      explain: 'Passé de « se » (voir) = « såg », qui se prononce « sôg » (o long, comme « å »).'
     },
     {
       id: 'm8-7', type: 'qcm',
@@ -177,7 +177,7 @@ window.Module08 = {
     },
     {
       id: 'm8-11', type: 'match',
-      prompt: 'Associe chaque verbe à son passé (réguliers).',
+      prompt: 'Associe chaque verbe à son passé.',
       pairs: [['prata', 'pratade'], ['arbeta', 'arbetade'], ['flytta', 'flyttade'], ['sova', 'sov']]
     },
     {
@@ -192,7 +192,7 @@ window.Module08 = {
       prompt: 'Hon ___ en bil i mars. (acheter)',
       word: 'köpte',
       bank: ['köpte', 'köper', 'köpa', 'köpt'],
-      explain: 'Passé de « köpa » = « köpte » (irrégulier, -pte).'
+      explain: 'Passé de « köpa » = « köpte » (radical + -te, comme « bodde »).'
     },
     {
       id: 'm8-14', type: 'fill',
