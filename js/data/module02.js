@@ -29,10 +29,10 @@ window.Module02 = {
     { sv: 'en butik', fr: 'un magasin' },
     { sv: 'ett kaffe', fr: 'un café' },
     { sv: 'en te', fr: 'un thé (une tasse de thé)' },
-    { sv: 'stora', fr: 'grand / grande' },
-    { sv: 'nya', fr: 'neuf / nouvelle' },
-    { sv: 'gröna', fr: 'verte' },
-    { sv: 'svarta', fr: 'noir / noire' }
+    { sv: 'stor', fr: 'grand / grande' },
+    { sv: 'ny', fr: 'neuf / nouvelle' },
+    { sv: 'grön', fr: 'vert / verte' },
+    { sv: 'svart', fr: 'noir / noire' }
   ],
 
   grammar: [
@@ -44,7 +44,7 @@ window.Module02 = {
   <li><b>en</b> (commun) : <i>en bok</i> (un livre), <i>en katt</i> (un chat), <i>en flicka</i> (une fille)</li>
   <li><b>ett</b> (neutre) : <i>ett hus</i> (une maison), <i>ett barn</i> (un enfant), <i>ett fönster</i> (une fenêtre)</li>
 </ul>
-<p><b>Le genre se retient mot par mot</b> (il n’existe pas de règle 100 % fiable). Indice utile : beaucoup de mots qui finissent par <b>-e</b> ou <b>-um/-t</b> sont <i>ett</i> (<i>ett fönster, ett hus, ett kaffe</i>). Apprends toujours le nom <b>avec son article</b> : « en katt », jamais juste « katt ».</p>`
+<p><b>Le genre se retient mot par mot</b> (il n’existe pas de règle 100 % fiable). Indice utile : beaucoup de mots qui finissent par <b>-e</b>, <b>-er</b> ou <b>-um</b> sont <i>ett</i> (<i>ett fönster, ett badrum, ett kaffe</i>) — mais il y a des exceptions partout (<i>ett hus, ett barn</i>), le genre se retient mot par mot. Apprends toujours le nom <b>avec son article</b> : « en katt », jamais juste « katt ».</p>`
     },
     {
       title: 'L’indéfini : « un / une »',
@@ -76,11 +76,11 @@ window.Module02 = {
       html: `
 <p>Deux grandes familles :</p>
 <ul>
-  <li><b>Mots en-</b> : pluriel en <b>-or</b>, souvent avec modification de la voyelle :
+  <li><b>Mots en-</b> : plusieurs pluriels possibles (<b>-or, -er, -a</b> ou rien), souvent avec modification de la voyelle :
       <i>en bok → böcker</i>, <i>en katt → katter</i>, <i>en flicka → flickor</i>, <i>en bil → bilar</i>.</li>
-  <li><b>Mots ett-</b> : souvent <b>invariables</b> : <i>ett hus → hus</i>, <i>ett fönster → fönster</i>, <i>ett barn → barn</i>.</li>
+  <li><b>Mots ett-</b> : souvent <b>invariables</b> : <i>ett hus → hus</i>, <i>ett fönster → fönster</i>, <i>ett barn → barn</i> (certains prennent <b>-en</b> : <i>ett hand → handen</i>).</li>
 </ul>
-<p>Le pluriel défini ajoute <b>-na</b> (ou -n) : <i>böckerna</i> (les livres), <i>flickorna</i> (les filles), <i>husen</i> (les maisons).</p>
+<p>Le pluriel défini ajoute <b>-na</b> (ou <b>-n / -et</b> selon le mot) : <i>böckerna</i> (les livres), <i>flickorna</i> (les filles), <i>husen</i> (les maisons).</p>
 <p>Ne panique pas : tu n’as pas besoin de tous les pluriels pour te débrouiller au quotidien. Commence par les mots du module.</p>`
     }
   ],
@@ -108,7 +108,7 @@ window.Module02 = {
       options: ['en', 'ett'],
       answer: 1,
       speakText: 'ett fönster',
-      explain: '« Ett fönster ». Fini en -e → souvent ett.'
+      explain: '« Ett fönster ». Les mots en -e/-er/-um sont souvent ett.'
     },
     {
       id: 'm2-4', type: 'qcm',
@@ -134,7 +134,7 @@ window.Module02 = {
     {
       id: 'm2-7', type: 'qcm',
       prompt: 'Quel est le pluriel de <i>en stol</i> (une chaise) ?',
-      options: ['stolen', 'stolar', 'stolen', 'stolarna'],
+      options: ['stolerna', 'stolar', 'stolarna', 'stolen'],
       answer: 1,
       explain: 'Mots en- : pluriel -or → « stolar ».'
     },
