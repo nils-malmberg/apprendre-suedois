@@ -123,7 +123,7 @@ def synth_gtts(gTTS, text: str, path: Path) -> bool:
 async def run(force: bool, check_only: bool) -> int:
     items = plan()
     todo = [(t, s, p) for (t, s, p) in items
-            if check_only or force or not (p.exists() and p.stat().st_size > 0)]
+            if force or not (p.exists() and p.stat().st_size > 0)]
     skip = len(items) - len(todo)
 
     print(f'{len(items)} textes uniques → {len(todo)} à générer, {skip} déjà présents.')

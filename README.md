@@ -1,6 +1,6 @@
 # Lära dig svenska — Apprendre le suédois
 
-Site web interactif pour apprendre le suédois **de zéro (A0) à A1/A2**, destiné aux **locuteurs français**, en autodidacte.
+Site web interactif pour apprendre le suédois **de zéro (A0) à A2/B1**, destiné aux **locuteurs français**, en autodidacte.
 
 Toutes les explications sont en français. Site statique : HTML + CSS + JavaScript vanilla, **aucun build**, compatible GitHub Pages (chemins relatifs).
 
@@ -18,8 +18,8 @@ Pour GitHub Pages : pousse le dépôt et active Pages sur la branche `main` (rac
 
 ## Ce qu'il y a dedans
 
-- **14 modules** progressifs (A0 → A1/A2) : salutations, bases, noms & articles, présent, ordre des mots (SVO / V2), famille & maison, nourriture & restaurants, ville & shopping, passé, futur & modaux, adjectifs & comparaisons, temps & dates, voyage & météo, et une grande revue finale.
-- Chaque module : **vocabulaire** (20–40 mots avec traduction), **points de grammaire expliqués en français**, **15–25 exercices**.
+- **18 modules** progressifs (A0 → A2/B1) : salutations, bases, noms & articles, présent, ordre des mots (SVO / V2), famille & maison, nourriture & restaurants, ville & shopping, passé, futur & modaux, adjectifs & comparaisons, temps & dates, voyage & météo, grande revue finale, puis le bloc avancé : présent parfait (har + supin), santé & corps, travail & opinions, raconter & décrire (som, man, passif).
+- Chaque module : **vocabulaire** (20–35 mots avec traduction), **points de grammaire expliqués en français**, **20–28 exercices**.
 - **6 types d'exercices** : QCM, mot manquant (avec banque de mots), association, dictée, compréhension orale, traduction FR → SV.
 - **Prononciation** : MP3 générés (voix suédoise edge-tts) avec repli automatique sur la synthèse vocale du navigateur (Web Speech API, `sv-SE`) si le MP3 est absent. Boutons 🔊 sur le vocabulaire, les questions audio et les dictées.
 - **Cartes mémoire** : « je savais / je revois », avec révisions globales aléatoires.
@@ -31,7 +31,7 @@ Pour GitHub Pages : pousse le dépôt et active Pages sur la branche `main` (rac
 ```
 index.html              page unique (SPA, routage par hash)
 css/style.css           styles
-js/data/module00.js … module13.js   contenu des 14 modules
+js/data/module00.js … module17.js   contenu des 18 modules
 js/app.js               routeur, enregistrement des modules, revue, tableau de bord
 js/quiz.js              moteur des 6 types d'exercices
 js/flashcards.js        cartes mémoire
@@ -60,5 +60,5 @@ Voix essayées : `sv-SE-Sofie3Neural`, `sv-SE-SofiaNeural`, `sv-SE-Gert3Neural` 
 ## Développement
 
 - Les fichiers de données suivent ce schéma : `window.ModuleNN = { id, title, intro, vocab: [{sv, fr}], grammar: [{title, html}], exercises: [{id, type, …}] }`.
-- `app.js` construit le registre `MODULES` à partir de `window.Module00` … `window.Module13`.
+- `app.js` construit le registre `MODULES` à partir de `window.Module00` … `window.Module17` (boucle `i < 18`) ; chaque nouveau module doit aussi avoir son `<script>` dans `index.html`.
 - Validation syntaxique rapide (pas de `node` requis) : `python3 tools/check_js.py js/data/moduleNN.js`.
