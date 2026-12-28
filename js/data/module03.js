@@ -16,7 +16,8 @@ window.Module03 = {
     { sv: 'bo', fr: 'habiter' },
     { sv: 'bor', fr: 'habite (présent de bo)' },
     { sv: 'tala', fr: 'parler' },
-    { sv: 'pratar', fr: 'discute (présent de prata)' },
+    { sv: 'prata', fr: 'parler / discuter' },
+    { sv: 'pratar', fr: 'parle (présent de prata)' },
     { sv: 'förstå', fr: 'comprendre' },
     { sv: 'förstår', fr: 'comprend (présent de förstå)' },
     { sv: 'kunna', fr: 'pouvoir / savoir faire' },
@@ -48,7 +49,7 @@ window.Module03 = {
       title: 'Le présent : une seule forme pour toutes les personnes',
       html: `
 <p>La conjugaison suédoise est d'une simplicité déconcertante : <b>le présent est identique pour toutes les personnes</b> (je, tu, il, elle, nous, vous, ils). Pas de -s, pas de -ons, rien.</p>
-<p>Pour la plupart des verbes en <b>-a</b> : on retire le <i>-a</i> et on ajoute <b>-er</b> (ou <b>-ar/-or</b> pour les verbes courts) :</p>
+<p>La plupart des verbes en <b>-a</b> ajoutent simplement <b>-r</b> au radical : <i>prata → pratar</i>. Les verbes courts changent de voyelle (umlaut) et ajoutent <b>-er</b> ou <b>-or</b> : <i>äta → äter</i>, <i>sova → sover</i>, <i>bo → bor</i>.</p>
 <table class="vocab-table">
   <thead><tr><th>Infinitif</th><th>Présent (toutes les personnes)</th><th>Exemple</th></tr></thead>
   <tbody>
@@ -66,14 +67,14 @@ window.Module03 = {
 <table class="vocab-table">
   <thead><tr><th>Infinitif</th><th>Présent</th><th>Exemple</th></tr></thead>
   <tbody>
-    <tr><td>vara (être)</td><td><b>är</b></td><td>Jag är fransysk. · Det är bra.</td></tr>
+    <tr><td>vara (être)</td><td><b>är</b></td><td>Jag är fransk. · Det är bra.</td></tr>
     <tr><td>ha (avoir)</td><td><b>har</b></td><td>Jag har en bil. · Hon har två barn.</td></tr>
     <tr><td>finnas (exister)</td><td><b>finns</b></td><td>Det finns en park. · Det finns ingen buss.</td></tr>
     <tr><td>kunna (pouvoir)</td><td><b>kan</b></td><td>Jag kan simma. · Du kan hjälpa mig.</td></tr>
     <tr><td>vilja (vouloir)</td><td><b>vill</b></td><td>Jag vill kaffe. · Hon vill gå.</td></tr>
   </tbody>
 </table>
-<p><b>« Det finns… » = « il y a… / il existe… »</b> — c'est la formule magique du suédois (le français « il y a » n'existe pas tel quel).</p>
+<p><b>« Det finns… » = « il y a… / il existe… »</b> — c'est LA formule magique du suédois pour dire « il y a ». À retenir par cœur.</p>
 <ul>
   <li><i>Det finns <b>en</b> park här.</i> — Il y a un parc ici.</li>
   <li><i>Det finns <b>ingen</b> park här.</i> — Il n'y a pas de parc ici. (négation avec <i>ingen/inget</i> : aucun(e))</li>
@@ -94,7 +95,7 @@ window.Module03 = {
 </table>
 <p>Deux pièges à éviter :</p>
 <ul>
-  <li>« inte » ne se met <b>jamais</b> devant le verbe : ~~Jag inte äter fisk~~ → <i>Jag äter inte fisk.</i></li>
+  <li>« inte » ne se met <b>jamais</b> devant le verbe : <s>Jag inte äter fisk</s> → <i>Jag äter inte fisk.</i></li>
   <li>Avec « il y a » : <i>Det finns <b>ingen/inget</b>…</i> (aucun/aucune) plutôt que « finns inte en ».</li>
 </ul>`
     }
@@ -138,7 +139,7 @@ window.Module03 = {
       options: ['prata', 'pratar', 'prater', 'pratarne'],
       answer: 1,
       speakText: 'Han pratar svenska och franska.',
-      explain: 'Prata → pratar (verbe court : -a devient -ar).'
+      explain: 'Prata → pratar : on ajoute simplement -r au radical.'
     },
     {
       id: 'm3-6', type: 'qcm',
