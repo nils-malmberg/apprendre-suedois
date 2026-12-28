@@ -21,7 +21,7 @@ window.Module01 = {
     { sv: 'vi ses', fr: 'à bientôt' },
     { sv: 'namn', fr: 'un nom' },
     { sv: 'fransk', fr: 'français' },
-    { sv: 'fransyska', fr: 'la française' },
+    { sv: 'franska', fr: 'le français (la langue)' },
     { sv: 'land', fr: 'un pays' },
     { sv: 'stora', fr: 'grand' },
     { sv: 'lilla', fr: 'petit' },
@@ -62,7 +62,7 @@ window.Module01 = {
   <tbody>
     <tr><td><b>jag</b></td><td>je</td><td>Jag heter Marie.</td></tr>
     <tr><td><b>du</b></td><td>tu</td><td>Du heter Henrik.</td></tr>
-    <tr><td><b>han</b></td><td>il</td><td>Han är fransysk.</td></tr>
+    <tr><td><b>han</b></td><td>il</td><td>Han är fransk.</td></tr>
     <tr><td><b>hon</b></td><td>elle</td><td>Hon är svensk.</td></tr>
     <tr><td><b>vi</b></td><td>nous</td><td>Vi är vänner.</td></tr>
     <tr><td><b>ni</b></td><td>vous (pluriel)</td><td>Ni är från Paris.</td></tr>
@@ -169,7 +169,7 @@ window.Module01 = {
       prompt: 'Jag kommer från ___. (la France)',
       word: 'Frankrike',
       bank: ['Frankrike', 'Sverige', 'namn', 'ett år'],
-      explain: '« Frankrike » = la France (le pays). « fransyska » = la française (la personne).'
+      explain: '« Frankrike » = la France (le pays), « franska » = le français (la langue).'
     },
     {
       id: 'm1-12', type: 'qcm',
@@ -180,10 +180,10 @@ window.Module01 = {
     },
     {
       id: 'm1-13', type: 'qcm',
-      prompt: '« Är du fransysk? » — quelle est la bonne réponse NÉGATIVE ?',
+      prompt: '« Är du fransk? » — quelle est la bonne réponse NÉGATIVE ?',
       options: ['Ja, jag är det.', 'Nej, jag är inte det.', 'Nej, jag är det.', 'Ja, jag inte är det.'],
       answer: 1,
-      speakText: 'Är du fransysk?',
+      speakText: 'Är du fransk?',
       explain: 'Négation : le « inte » se place APRÈS le verbe : « jag är INTE det ».'
     },
     {
@@ -212,7 +212,7 @@ window.Module01 = {
       id: 'm1-17', type: 'dictee',
       prompt: 'Écoute et écris le mot (6 lettres).',
       text: 'fransk',
-      explain: 'F-R-A-N-S-K : « fransk » (français). Le SK se prononce « sh ».'
+      explain: 'F-R-A-N-S-K : « fran-shk » (français). Le SK se prononce « sh » + k.'
     },
     {
       id: 'm1-18', type: 'translate',
