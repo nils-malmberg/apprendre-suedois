@@ -34,7 +34,7 @@ window.Module06 = {
     { sv: 'tårta', fr: 'gâteau (entier)' },
     { sv: 'kaka', fr: 'cookie / petit gâteau' },
     { sv: 'hungrig', fr: 'affamé (adj.)' },
-    { sv: 'törstig', fr: 'en soif (adj.)' },
+    { sv: 'törstig', fr: 'assoiffé (adj.)' },
     { sv: 'mätt', fr: 'repus / rassasié' },
     { sv: 'god', fr: 'bon (adj.)' }
   ],
@@ -67,7 +67,7 @@ window.Module06 = {
   <li><i><b>Kan jag få</b> regningen?</i> — L’addition, s’il vous plaît ?</li>
   <li><i><b>Vi betalar</b> med kort.</i> — On paie par carte.</li>
 </ul>
-<p>Mots utiles : <b>meny</b> (la carte), <b>servitör</b> (serveur), <b>servitörskona / servitör</b> (serveuse), <b>kassa</b> (la caisse), <b>tips</b> (le pourboire, on arrondit souvent).</p>
+<p>Mots utiles : <b>meny</b> (la carte), <b>servitör</b> (serveur ou serveuse : le même mot pour les deux), <b>kassa</b> (la caisse), <b>tips</b> (le pourboire, on arrondit souvent).</p>
 <p>« <b>Ha</b> » = avoir ; « <b>vill</b> » = vouloir (présent de vilja). « Jag vill ha… » est LA formule magique pour commander poliment.</p>`
     },
     {
@@ -128,7 +128,7 @@ window.Module06 = {
       options: ['törstig', 'hungrig', 'mätt', 'god'],
       answer: 0,
       speakText: 'Jag är törstig.',
-      explain: '« Törstig » = en soif. « Hungrig » = affamé, « mätt » = repu.'
+      explain: '« Jag är törstig » = j’ai soif. « Hungrig » = affamé, « mätt » = repu.'
     },
     {
       id: 'm6-6', type: 'qcm',
@@ -177,7 +177,7 @@ window.Module06 = {
     {
       id: 'm6-12', type: 'match',
       prompt: 'Associe chaque verbe à sa traduction.',
-      pairs: [['äta', 'manger'], ['dricka', 'boire'], ['smaka', 'goûter'], ['beställa', 'commander'], ['beta', 'payer']]
+      pairs: [['äta', 'manger'], ['dricka', 'boire'], ['smaka', 'goûter'], ['beställa', 'commander'], ['betala', 'payer']]
     },
     {
       id: 'm6-13', type: 'match',
