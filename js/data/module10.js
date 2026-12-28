@@ -10,14 +10,14 @@ window.Module10 = {
     { sv: 'stor', fr: 'grand' },
     { sv: 'liten', fr: 'petit' },
     { sv: 'lång', fr: 'long (en longueur)' },
-    { sv: 'kort', fr: 'court / court' },
+    { sv: 'kort', fr: 'court (en longueur)' },
     { sv: 'hög', fr: 'haut / élevé' },
-    { sv: 'låg', fr: 'bas / bas (prix bas)' },
+    { sv: 'låg', fr: 'bas (prix bas)' },
     { sv: 'ny', fr: 'nouveau' },
     { sv: 'gammal', fr: 'vieux / vieil' },
     { sv: 'varm', fr: 'chaud' },
     { sv: 'kall', fr: 'froid' },
-    { sv: 'god', fr: 'bon / bon' },
+    { sv: 'god', fr: 'bon' },
     { sv: 'dålig', fr: 'mauvais' },
     { sv: 'trevlig', fr: 'gentil / agréable (personne)' },
     { sv: 'rolig', fr: 'drôle / amusant' },
@@ -202,7 +202,7 @@ window.Module10 = {
       prompt: 'Jag gillar ___ glass. (sucrée)',
       word: 'söt',
       bank: ['söt', 'sött', 'sötta', 'sötast'],
-      explain: 'Devant un nom sans article, l’adjectif reste à la base, même avec un nom ett- : « söt glass ».'
+      explain: 'Devant un nom sans article, l’adjectif reste à la base : « söt glass » (glass est un nom en-).'
     },
     {
       id: 'm10-16', type: 'listen',
