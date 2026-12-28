@@ -29,7 +29,7 @@ window.Module04 = {
     { sv: 'nära', fr: 'près de' },
     { sv: 'långt', fr: 'loin' },
     { sv: 'snabb', fr: 'rapide' },
-    { sv: 'tidig', fr: 'tôt' },
+    { sv: 'tidigt', fr: 'tôt (adverbe)' },
     { sv: 'sent', fr: 'tard (adverbe)' },
     { sv: 'idag', fr: 'aujourd’hui' },
     { sv: 'imorgon', fr: 'demain' },
@@ -241,7 +241,7 @@ window.Module04 = {
       id: 'm4-20', type: 'translate',
       fr: 'Parles-tu français ?',
       answer: 'Pratar du franska?',
-      accept: ['Pratar du franska?', 'Pratar du franska?'],
+      accept: ['Pratar du franska?'],
       speakText: 'Pratar du franska?',
       explain: 'Question oui/non : le verbe passe en tête → « Pratar du franska? ».'
     }
