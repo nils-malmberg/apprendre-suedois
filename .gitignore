@@ -1,0 +1,6 @@
+# Matériel de référence (Rivstart : PDF/audio sous droits d'auteur) — jamais versionné.
+data/
+
+# Python
+__pycache__/
+*.pyc

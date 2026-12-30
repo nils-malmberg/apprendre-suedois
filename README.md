@@ -2,11 +2,15 @@
 
 Site web interactif pour apprendre le suédois **de zéro (A0) à A2/B1**, destiné aux **locuteurs français**, en autodidacte.
 
-Toutes les explications sont en français. Site statique : HTML + CSS + JavaScript vanilla, **aucun build**, compatible GitHub Pages (chemins relatifs).
+Toutes les explications sont en français. Site statique : HTML + CSS + JavaScript vanilla, **aucun build**, **100 % autonome et hors ligne** — il s'ouvre directement en local (`file://`), sans serveur ni connexion internet.
+
+> **Base pédagogique** : contenu **original** (explications et exercices écrits pour ce site), construit selon la progression de la méthode ***Rivstart A1+A2*** (Paula Levy Scherrer & Karl Lindemalm, Natur & Kultur) : même déroulé pédagogique, mêmes points de grammaire, même vocabulaire de référence. Aucun texte, dialogue ou phrase d'exercice du livre n'est reproduit.
 
 ## Lancer le site
 
-Ouvre simplement `index.html` dans un navigateur, ou sers le dossier :
+Ouvre simplement `index.html` dans un navigateur — c'est tout. Le site ne fait aucun appel réseau : manifeste audio, données et MP3 sont des fichiers locaux chargés par `<script>`.
+
+Tu peux aussi (par confort) servir le dossier en local :
 
 ```bash
 cd suedois
@@ -14,11 +18,11 @@ python3 -m http.server 8000
 # → http://localhost:8000
 ```
 
-Pour GitHub Pages : pousse le dépôt et active Pages sur la branche `main` (racine du dépôt).
+Le dossier `data/` (matériel de référence Rivstart : PDF et audio sous droits d'auteur) est **exclu de git** par `.gitignore` et ne fait pas partie du site.
 
 ## Ce qu'il y a dedans
 
-- **18 modules** progressifs (A0 → A2/B1) : salutations, bases, noms & articles, présent, ordre des mots (SVO / V2), famille & maison, nourriture & restaurants, ville & shopping, passé, futur & modaux, adjectifs & comparaisons, temps & dates, voyage & météo, grande revue finale, puis le bloc avancé : présent parfait (har + supin), santé & corps, travail & opinions, raconter & décrire (som, man, passif).
+- **18 modules** progressifs (A0 → A2/B1), suivant la progression Rivstart A1+A2 : sons de départ, bases, noms & articles, présent, ordre des mots (SVO / V2), famille & maison, nourriture & restaurants, ville & shopping, passé, futur & modaux, adjectifs & comparaisons, temps & dates, voyage & météo, grande revue finale, puis le bloc avancé : présent parfait (har + supin), santé & corps, travail & opinions, raconter & décrire (som, man, passif).
 - Chaque module : **vocabulaire** (20–35 mots avec traduction), **points de grammaire expliqués en français**, **20–28 exercices**.
 - **6 types d'exercices** : QCM, mot manquant (avec banque de mots), association, dictée, compréhension orale, traduction FR → SV.
 - **Prononciation** : MP3 générés (voix suédoise edge-tts) avec repli automatique sur la synthèse vocale du navigateur (Web Speech API, `sv-SE`) si le MP3 est absent. Boutons 🔊 sur le vocabulaire, les questions audio et les dictées, bouton « lent » (vitesse ×0,65). Compatible iPhone / iOS Safari (lecture démarrée directement dans le geste utilisateur).
@@ -39,16 +43,19 @@ js/flashcards.js        cartes mémoire
 js/progress.js          progression (localStorage)
 js/audio.js             lecture MP3 → TTS sv-SE
 audio/mots/*.mp3        prononciation (générée par tools/generate_audio.py)
+audio/manifest.js       window.AUDIO_MANIFEST — liste des MP3 (mode local file://)
+audio/manifest.json     idem en JSON (usage serveur HTTP, optionnel)
 tools/generate_audio.py script de génération des MP3
-tools/gen_manifest.py   régénération de audio/manifest.json (liste des slugs)
+tools/gen_manifest.py   régénère manifest.json + manifest.js (liste des slugs)
 tools/check_js.py       vérification d'équilibrage des fichiers JS
+data/                   matériel Rivstart (sous droits) — ignoré par git, hors site
 ```
 
 ## Audio
 
 Les MP3 de `audio/mots/` sont nommés selon une règle de slug (accents retirés, `ä/å → a`, `ö → o`, non-alphanumérique → tiret) — identique à celle de `AudioPlay.slugOf()` dans `js/audio.js`. Deux homophones portent un suffixe `-2` (défini de façon identique dans `tools/generate_audio.py` et `js/audio.js`) : `ar-2.mp3` = « år » et `har-2.mp3` = « här ».
 
-Le site charge `audio/manifest.json` (liste des slugs disponibles) au démarrage pour savoir quels mots ont un MP3 : régénérer ce fichier par `python3 tools/gen_manifest.py` après toute génération d'audio.
+Le site sait quels mots ont un MP3 grâce à `audio/manifest.js` (`window.AUDIO_MANIFEST`, chargé par `<script>` — compatible `file://`). Régénérer ce fichier (et le JSON jumeau) par `python3 tools/gen_manifest.py` après toute génération d'audio.
 
 Régénérer / compléter l'audio :
 

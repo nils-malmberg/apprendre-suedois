@@ -4,8 +4,9 @@
    ⚠️ iOS/Safari : la première lecture (play() ET speak() TTS)
    doit être lancée SYNCHRONEMENT dans le geste utilisateur.
    On ne fait donc aucun fetch/await avant play() : le manifeste
-   audio/manifest.json (liste des MP3 disponibles) est chargé en
-   arrière-plan au démarrage pour décider instantanément au click.
+   audio/manifest.js (window.AUDIO_MANIFEST, liste des MP3
+   disponibles) est chargé par <script> au démarrage — le site
+   fonctionne ainsi 100 % en local (file://), sans serveur.
    ============================================================ */
 const AudioPlay = {
   ttsVoice: null,
@@ -18,8 +19,14 @@ const AudioPlay = {
       this._el = new Audio();
       this._el.preload = 'auto';
     }
-    /* Manifeste des MP3 disponibles (petit JSON, en cache). */
-    if (window.fetch) {
+    /* Manifeste des MP3 disponibles.
+       En local (file://) : window.AUDIO_MANIFEST est défini par
+       <script src="audio/manifest.js"> (aucun fetch possible).
+       En ligne : on tente aussi manifest.json (fraîcheur). */
+    if (Array.isArray(window.AUDIO_MANIFEST)) {
+      this.manifest = new Set(window.AUDIO_MANIFEST);
+    }
+    if (window.fetch && location.protocol.startsWith('http')) {
       fetch('audio/manifest.json', { cache: 'no-cache' })
         .then(r => (r.ok ? r.json() : null))
         .then(list => { if (Array.isArray(list)) this.manifest = new Set(list); })

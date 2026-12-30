@@ -118,6 +118,15 @@
            langues scandinaves, cousine du danois et du norvégien. Les francophones ont un avantage :
            beaucoup de mots savants suédois ressemblent au français
            (<i>information, situation, decision</i>…).</p>
+      </div>
+      <div class="card">
+        <h2>Sur quelles bases ?</h2>
+        <p>Contenu <b>original</b> (explications et exercices écrits pour ce site), construit selon la
+           progression pédagogique de la méthode <i>Rivstart A1+A2</i>
+           (Paula Levy Scherrer &amp; Karl Lindemalm, Natur &amp; Kultur) : chapitres, points de
+           grammaire et vocabulaire de référence de la méthode.</p>
+        <p>Le site fonctionne <b>entièrement hors ligne</> : il suffit d'ouvrir
+           <code>index.html</code> dans un navigateur, sans serveur ni connexion.</p>
       </div>`;
     main.querySelector('#btn-start').addEventListener('click', () => { location.hash = '#/module/' + nextId; });
     main.querySelector('#btn-dash').addEventListener('click', () => { location.hash = '#/dashboard'; });
