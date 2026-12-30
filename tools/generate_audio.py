@@ -22,6 +22,7 @@ Secours : gTTS si edge-tts échoue (ex. pas de connexion à Microsoft).
 Usage :
   python3 tools/generate_audio.py              # génère les MP3 manquants
   python3 tools/generate_audio.py --force      # régénère tout
+  python3 tools/generate_audio.py --gtts       # force gTTS (edge-tts bloqué/limité)
   python3 tools/generate_audio.py --check      # liste ce qu'il manque, sans rien créer
 
 Dépendances (pip) :
@@ -142,7 +143,7 @@ def synth_gtts(gTTS, text: str, path: Path) -> bool:
         return False
 
 
-async def run(force: bool, check_only: bool) -> int:
+async def run(force: bool, check_only: bool, gtts_only: bool = False) -> int:
     items = plan()
     todo = [(t, s, p) for (t, s, p) in items
             if force or not (p.exists() and p.stat().st_size > 0)]
@@ -155,7 +156,7 @@ async def run(force: bool, check_only: bool) -> int:
             print(f'  [manquant] {s}.mp3  ← {t!r}')
         return 0
 
-    edge = make_edge()
+    edge = None if gtts_only else make_edge()
     gTTS = make_gttts()
     if not edge and not gTTS:
         print('ERREUR : edge-tts et gTTS ne sont pas installés.')
@@ -185,8 +186,9 @@ async def run(force: bool, check_only: bool) -> int:
 def main() -> int:
     force = '--force' in sys.argv
     check_only = '--check' in sys.argv
+    gtts_only = '--gtts' in sys.argv
     try:
-        return asyncio.run(run(force, check_only))
+        return asyncio.run(run(force, check_only, gtts_only))
     except KeyboardInterrupt:
         print('\nInterrompu.')
         return 130

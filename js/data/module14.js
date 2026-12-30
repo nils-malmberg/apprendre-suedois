@@ -1,366 +1,350 @@
 /* ============================================================
-   Module 14 — Le présent parfait (har + supin)  [A2]
+   Module 14 — Ce qu'ils ont dit : rapport & météo  [A1/A2]
    ============================================================ */
 window.Module14 = {
   id: '14',
-  title: 'Présent parfait (har + supin)',
-  intro: 'Parler de ce qui est déjà fait : « j’ai mangé », « elle a acheté », « on est allé ». Le présent parfait suédois = « har » (avoir) + le supin, la forme « passé » de l’infinitif. C’est LA tense pour raconter tes dernières actions.',
+  title: 'Ce qu’ils ont dit : rapport & météo',
+  intro: 'Rapporter les paroles des autres sans les citer mot pour mot : « han säger att han är trött » (il dit qu’il est fatigué), « hon frågar om jag kommer » (elle demande si je viens). Et pour le temps qu’il fait : « det regnar », « det är soligt », « vilket väder är det ?». Le tout avec « att » + verbe en fin.',
 
   vocab: [
-    { sv: 'har jobbat', fr: 'a travaillé' },
-    { sv: 'har ätit', fr: 'a mangé' },
-    { sv: 'har sovit', fr: 'a dormi' },
-    { sv: 'har skrivit', fr: 'a écrit' },
-    { sv: 'har köpt', fr: 'a acheté' },
-    { sv: 'har sett', fr: 'a vu' },
-    { sv: 'har gått', fr: 'a marché / a allé' },
-    { sv: 'har tagit', fr: 'a pris' },
-    { sv: 'har sagt', fr: 'a dit' },
-    { sv: 'har druckit', fr: 'a bu (boire)' },
-    { sv: 'har varit', fr: 'a été' },
-    { sv: 'har bott', fr: 'a habité' },
-    { sv: 'har rest', fr: 'a voyagé' },
-    { sv: 'har städat', fr: 'a fait le ménage' },
-    { sv: 'har lagat', fr: 'a cuisiné' },
-    { sv: 'har pratat', fr: 'a parlé' },
-    { sv: 'har träffat', fr: 'a rencontré' },
-    { sv: 'har läst', fr: 'a lu' },
-    { sv: 'har kunnat', fr: 'a pu' },
-    { sv: 'har velat', fr: 'a voulu' },
-    { sv: 'har blivit', fr: 'est devenu' },
-    { sv: 'har kommit', fr: 'est arrivé' }
+    { sv: 'väder', fr: 'temps, météo' },
+    { sv: 'regn', fr: 'pluie' },
+    { sv: 'sol', fr: 'soleil' },
+    { sv: 'ett moln', fr: 'un nuage' },
+    { sv: 'moln', fr: 'nuages (pluriel)' },
+    { sv: 'vind', fr: 'vent' },
+    { sv: 'att regna', fr: 'pleuvoir' },
+    { sv: 'att skinna', fr: 'briller (le soleil)' },
+    { sv: 'att blåsa', fr: 'souffler (le vent)' },
+    { sv: 'soligt', fr: 'ensoleillé' },
+    { sv: 'molnigt', fr: 'nuageux' },
+    { sv: 'regnigt', fr: 'pluvieux' },
+    { sv: 'blåsigt', fr: 'venteux' },
+    { sv: 'varmt', fr: 'chaud' },
+    { sv: 'kallt', fr: 'froid' },
+    { sv: 'lagom', fr: 'comme il faut, suffisant' },
+    { sv: 'att säga', fr: 'dire' },
+    { sv: 'att berätta', fr: 'raconter' },
+    { sv: 'att fråga', fr: 'demander' },
+    { sv: 'att svara', fr: 'répondre' },
+    { sv: 'att tycka', fr: 'trouver, penser (tycka om = aimer)' },
+    { sv: 'att veta', fr: 'savoir' },
+    { sv: 'att tro', fr: 'croire' },
+    { sv: 'på landet', fr: 'à la campagne' },
+    { sv: 'sommar', fr: 'été' },
+    { sv: 'vinter', fr: 'hiver' }
   ],
 
   grammar: [
     {
-      title: 'La formation : har + supin',
+      title: 'Rapporter avec « att » + verbe en fin',
       html: `
-<p>Le présent parfait se forme avec <b>har</b> (le verbe « avoir », conjugué) suivi du <b>supin</b> — la forme « passée » de l’infinitif. L’ordre est toujours <b>har + supin</b>, et le supin ne change pas selon la personne.</p>
+<p>Pour rapporter ce que quelqu’un a dit, on utilise <b>att</b> (que) suivi d’une proposition subordonnée : le verbe va <b>à la fin</b>. C’est la grande règle des subordonnées.</p>
 <table class="vocab-table">
-  <thead><tr><th>Personne</th><th>Suédois</th><th>Français</th></tr></thead>
+  <thead><tr><th>Citation directe</th><th>Discours rapporté</th></tr></thead>
   <tbody>
-    <tr><td>jag (je)</td><td>Jag <b>har</b> jobbat.</td><td>J’ai travaillé.</td></tr>
-    <tr><td>du (tu)</td><td>Du <b>har</b> jobbat.</td><td>Tu as travaillé.</td></tr>
-    <tr><td>han/hon (il/elle)</td><td>Hon <b>har</b> jobbat.</td><td>Elle a travaillé.</td></tr>
-    <tr><td>vi (nous)</td><td>Vi <b>har</b> jobbat.</td><td>Nous avons travaillé.</td></tr>
-    <tr><td>de (ils/elles)</td><td>De <b>har</b> jobbat.</td><td>Ils ont travaillé.</td></tr>
+    <tr><td>„ Jag är trött. “</td><td>Han säger <b>att han är</b> trött.</td></tr>
+    <tr><td>„ Jag bor i Malmö. “</td><td>Hon berättar <b>att hon bor</b> i Malmö.</td></tr>
+    <tr><td>„ Vi gillar regn. “</td><td>De säger <b>att de gillar</b> regn.</td></tr>
+    <tr><td>„ Vädret är fint. “</td><td>Adil säger <b>att vädret är</b> fint.</td></tr>
   </tbody>
 </table>
-<p>« Har » se conjugue (har, har, har, har, har) mais le <b>supin reste toujours identique</b> — c’est beaucoup plus simple que le français !</p>`
+<p>Attention aux pronoms : dans la citation, « jag » devient « han » ou « hon » dans le rapport. Et souvenez-vous : <b>verbe en fin</b> — « att han <b>är</b> trött », pas « att han är att trött » !</p>`
     },
     {
-      title: 'Les supins réguliers : -at, -it, -tt, -t',
+      title: 'Les verbes de déclaration',
       html: `
-<p>La plupart des verbes forment leur supin de façon très régulière :</p>
+<p>Sept verbes très utiles pour rapporter la parole. Chacun a sa construction :</p>
 <table class="vocab-table">
-  <thead><tr><th>Infinitif</th><th>Supin</th><th>Français</th></tr></thead>
+  <thead><tr><th>Verbe</th><th>Construction</th><th>Exemple</th></tr></thead>
   <tbody>
-    <tr><td>jobba (travailler)</td><td>jobb<b>at</b></td><td>travaillé</td></tr>
-    <tr><td>köpa (acheter)</td><td>kö<b>pt</b></td><td>acheté</td></tr>
-    <tr><td>städa (ménager)</td><td>stä<b>dat</b></td><td>fait le ménage</td></tr>
-    <tr><td>laga (cuisiner)</td><td>lag<b>at</b></td><td>cuisiné</td></tr>
-    <tr><td>äta (manger)</td><td>ät<b>it</b></td><td>mangé</td></tr>
-    <tr><td>sova (dormir)</td><td>sov<b>it</b></td><td>dormi</td></tr>
-    <tr><td>skriva (écrire)</td><td>skriv<b>it</b></td><td>écrit</td></tr>
-    <tr><td>läsa (lire)</td><td>lä<b>st</b></td><td>lu</td></tr>
-    <tr><td>bo (habiter)</td><td>b<b>ott</b></td><td>habité</td></tr>
-    <tr><td>resa (voyager)</td><td>re<b>st</b></td><td>voyagé</td></tr>
+    <tr><td><b>säga</b> (dire)</td><td>säga att</td><td><i>Han säger att han kommer.</i></td></tr>
+    <tr><td><b>berätta</b> (raconter)</td><td>berätta att (för+någon)</td><td><i>Hon berättar att hon är glad.</i></td></tr>
+    <tr><td><b>fråga</b> (demander)</td><td>fråga om / vad / var…</td><td><i>De frågar om du kommer.</i></td></tr>
+    <tr><td><b>svara</b> (répondre)</td><td>svara att</td><td><i>Jag svarar att jag vet.</i></td></tr>
+    <tr><td><b>tycka</b> (trouver)</td><td>tycka att</td><td><i>Jag tycker att vädret är bra.</i></td></tr>
+    <tr><td><b>veta</b> (savoir)</td><td>veta att</td><td><i>Vi vet att det regnar imorgon.</i></td></tr>
+    <tr><td><b>tro</b> (croire)</td><td>tro att</td><td><i>Jag tror att han kommer.</i></td></tr>
   </tbody>
 </table>
-<p>Les marques les plus fréquentes : <b>-at</b> (jobba→jobbat), <b>-it</b> (äta→ätit), <b>-tt</b> (sova→sovit, bo→bott) et <b>-t</b> (köpa→köpt).</p>`
+<p>« Tycka om » = aimer : <i>Jag tycker om regnigt väder</i> (J’aime le temps pluvieux). « Tror » = penser/croire : <i>Jag tror att…</i> (Je pense/crois que…).</p>`
     },
     {
-      title: 'Les supins irréguliers à connaître',
+      title: 'Les questions indirectes',
       html: `
-<p>Quelques verbes très courants ont un supin à part — apprends-les par cœur :</p>
-<table class="vocab-table">
-  <thead><tr><th>Infinitif</th><th>Supin</th><th>Français</th></tr></thead>
-  <tbody>
-    <tr><td>gå (aller, marcher)</td><td>g<b>ått</b></td><td>allé / marché</td></tr>
-    <tr><td>se (voir)</td><td>s<b>ett</b></td><td>vu</td></tr>
-    <tr><td>ta (prendre)</td><td>ta<b>git</b></td><td>pris</td></tr>
-    <tr><td>säga (dire)</td><td>s<b>agt</b></td><td>dit</td></tr>
-    <tr><td>dricka (boire)</td><td>druc<b>kit</b></td><td>bu</td></tr>
-    <tr><td>ha (avoir)</td><td>h<b>aft</b></td><td>eu</td></tr>
-    <tr><td>vara (être)</td><td>v<b>arit</b></td><td>été</td></tr>
-    <tr><td>bli (devenir)</td><td>bl<b>ivit</b></td><td>devenu</td></tr>
-    <tr><td>komma (arriver, venir)</td><td>ko<b>mmitt</b></td><td>arrivé</td></tr>
-    <tr><td>kunna (pouvoir)</td><td>ku<b>nna</b>t</td><td>pu</td></tr>
-    <tr><td>vilja (vouloir)</td><td>v<b>elat</b></td><td>voulu</td></tr>
-  </tbody>
-</table>
-<p>Regardes le groupe « -ick/-ar/-ör » qui passe à <b>-uck/-urt/-urt</b> au supin : <i>dricka→druckit</i> (bu), <i>bära→burit</i> (porté), <i>bryta→brutit</i> (cassé).</p>`
-    },
-    {
-      title: 'Présent parfait ou passé simple ?',
-      html: `
-<p>En suédois, le présent parfait sert surtout pour des actions <b>récentes</b> ou sans moment précis. Pour des actions finies à un moment précis du passé, on utilise souvent le passé simple (déjà vu au module 6).</p>
+<p>Pour rapporter une question, deux cas :</p>
 <ul>
-  <li><i>Jag <b>har ätit</b>.</i> — J’ai mangé. (récemment, sans dire quand)</li>
-  <li><i>Jag <b>ät</b> frukost <b>i morse</b>.</i> — J’ai mangé (pris) mon petit-déjeuner ce matin. (moment précis → passé simple « åt »)</li>
-  <li><i>Har du <b>sett</b> den nya filmen?</i> — Tu as vu le nouveau film ?</li>
-  <li><i>Jag <b>såg</b> filmen i går.</i> — J’ai vu le film hier. (i går → passé simple « såg »)</li>
+  <li><b>Question fermée</b> (oui/non) → <b>om</b> (si) : <i>„ Kommer du? “ → Han frågar <b>om</b> jag kommer.</i></li>
+  <li><b>Question ouverte</b> (mot interrogatif) → on garde le mot interrogatif : <i>„ Var bor du? “ → Hon frågar <b>var</b> jag bor.</i></li>
 </ul>
-<p>Le présent parfait est aussi très utilisé dans les questions du type « Har du…? » (As-tu… ?).</p>`
+<p>Les mots interrogatifs : <b>vad</b> (que), <b>vem</b> (qui), <b>var</b> (où), <b>vart</b> (où →), <b>hur</b> (comment), <b>när</b> (quand), <b>varför</b> (pourquoi). Et le verbe va toujours <b>en fin</b> :</p>
+<ul>
+  <li><i>Han frågar <b>vad</b> du <b>heter</b>.</i> — Il demande comment tu t’appelles.</li>
+  <li><i>De frågar <b>när</b> kursen <b>börjar</b>.</i> — Ils demandent quand le cours commence.</li>
+  <li><i>Jag undrar <b>varför</b> hon <b>aldrig ringer</b>.</i> — Je me demande pourquoi elle ne téléphone jamais.</li>
+</ul>
+<p>« Undra » = se demander : très pratique pour introduire une question indirecte sans « fråga ».</p>`
+    },
+    {
+      title: 'Le temps qu’il fait',
+      html: `
+<p>Pour parler du temps, le suédois utilise « det » (il) + un verbe, ou « det är » + un adjectif :</p>
+<table class="vocab-table">
+  <thead><tr><th>Avec « det » + verbe</th><th>Avec « det är » + adjectif</th></tr></thead>
+  <tbody>
+    <tr><td><b>Det regnar.</b> (Il pleut.)</td><td><b>Det är soligt.</b> (Il fait soleil.)</td></tr>
+    <tr><td><b>Det skiner.</b> (Il brille / il fait soleil.)</td><td><b>Det är molnigt.</b> (Il fait nuageux.)</td></tr>
+    <tr><td><b>Det blåser.</b> (Il y a du vent.)</td><td><b>Det är regnigt.</b> (Il fait pluvieux.)</td></tr>
+    <tr><td><b>Det snöar.</b> (Il neige.)</td><td><b>Det är blåsig.</b> (Il fait venteux.)</td></tr>
+  </tbody>
+</table>
+<p>Pour demander : <b>Vilket väder är det?</b> (Quel temps fait-il ?) ou <b>Hur är vädret?</b> (Comment est le temps ?). Réponse : <i>Det är varmt i dag</i> (Il fait chaud aujourd’hui), <i>Det är kallt</i> (Il fait froid), <i>Det är lagom</i> (Il fait comme il faut).</p>`
+    },
+    {
+      title: 'Les saisons et le temps',
+      html: `
+<p>Pour situer une action dans une saison, deux forms :</p>
+<ul>
+  <li><b>på + saison + -en</b> (chaque année, en général) : <i>På sommaren är det varmt.</i> (En été, il fait chaud.) — <i>På vintern regnar det mycket.</i></li>
+  <li><b>i + sommar / i vintras / i höstas</b> (cette année, précise) : <i>I sommar ska vi åka till landet.</i> (Cet été, nous allons à la campagne.) — <i>I vintras var det mycket snö.</i></li>
+</ul>
+<p>Vocabulaire des saisons : <b>våren</b> (le printemps), <b>sommaren</b> (l’été), <b>hösten</b> (l’automne), <b>vintern</b> (l’hiver). Et pour la campagne : <b>på landet</b> (à la campagne) — <i>På landet är luften frisk.</i> (À la campagne, l’air est bon.)</p>`
+    },
+    {
+      title: 'Rapporter au passé (initiation)',
+      html: `
+<p>Quand le verbe principal est au passé (<b>sade</b>, <b>frågade</b>, <b>tyckte</b>), la subordonnée prend souvent le passé aussi — mais à ce niveau, on peut garder le présent pour une vérité générale.</p>
+<ul>
+  <li><i>Han <b>sade</b> att han <b>var</b> trött.</i> — Il a dit qu’il était fatigué. (accord classique)</li>
+  <li><i>Hon <b>frågade</b> om jag <b>kommer</b>.</i> — Elle a demandé si je viens. (action encore vraie)</li>
+  <li><i>De <b>tyckte</b> att vädret <b>var</b> bra.</i> — Ils ont trouvé que le temps était bon.</li>
+</ul>
+<p>À ce niveau, l’important est de reconnaître la structure : verbe principal au passé + « att » + subordonnée avec le verbe en fin. Le reste viendra avec la pratique.</p>`
     }
   ],
 
   exercises: [
     {
       id: 'm14-1', type: 'qcm',
-      prompt: 'Jag ___ ätit frukost. (j’ai mangé)',
-      options: ['har', 'är', 'ska', 'vill'],
+      prompt: 'Han säger att han ___ trött.',
+      options: ['är', 'var', 'varit', 'blir'],
       answer: 0,
-      speakText: 'Jag har ätit frukost.',
-      explain: 'Présent parfait = « har » + supin. « Har ätit » = j’ai mangé.'
+      speakText: 'Han säger att han är trött.',
+      explain: 'Subordonnée : verbe en fin. « att han är trött » = qu’il est fatigué.'
     },
     {
       id: 'm14-2', type: 'qcm',
-      prompt: 'Hon ___ bott i Stockholm i tre år. (a habité)',
-      options: ['har', 'är', 'var', 'ska'],
+      prompt: 'Hon berättar att hon ___ i Malmö.',
+      options: ['bor', 'att bor', 'bo', 'boda'],
       answer: 0,
-      speakText: 'Hon har bott i Stockholm i tre år.',
-      explain: '« Har bott » = a habité (har + supin de « bo » = bott). « Var » serait le passé simple.'
+      speakText: 'Hon berättar att hon bor i Malmö.',
+      explain: '« Berätta att » + subordonnée : verbe en fin, pas de second « att ».'
     },
     {
       id: 'm14-3', type: 'qcm',
-      prompt: 'Vi ___ sett den filmen. (avons vu)',
-      options: ['har', 'är', 'var', 'vill'],
+      prompt: 'Han frågar ___ du heter.',
+      options: ['vad', 'att', 'om', 'var'],
       answer: 0,
-      speakText: 'Vi har sett den filmen.',
-      explain: '« Har sett » = avons vu. Le supin de « se » (voir) est irrégulier : sett.'
+      speakText: 'Han frågar vad du heter.',
+      explain: 'Question ouverte avec « vad » (que/comment) : « Han frågar vad du heter » (Il demande comment tu t’appelles).'
     },
     {
       id: 'm14-4', type: 'qcm',
-      prompt: 'Jag har ___ en ny bil. (acheté)',
-      options: ['köpt', 'köper', 'köpa', 'köpte'],
+      prompt: '„ Kommer du? “ → Han frågar ___ du kommer.',
+      options: ['om', 'att', 'om att', 'att att'],
       answer: 0,
-      speakText: 'Jag har köpt en ny bil.',
-      explain: 'Après « har », on utilise le supin : « köpt ». « Köper » = présent, « köpa » = infinitif.'
+      speakText: 'Han frågar om du kommer.',
+      explain: 'Question fermée (oui/non) → « om » (si) : « Han frågar om du kommer » (Il demande si tu viens).'
     },
     {
       id: 'm14-5', type: 'qcm',
-      prompt: 'Hon har ___ mycket. (mangé)',
-      options: ['ätit', 'äter', 'ät', 'ätade'],
+      prompt: 'Det ___ soligt i dag – ta med solkrämen!',
+      options: ['är', 'blir', 'regnar', 'blåser'],
       answer: 0,
-      speakText: 'Hon har ätit mycket.',
-      explain: '« Äta » → supin « ätit ». « Äter » = présent, « åt » = passé simple.'
+      speakText: 'Det är soligt i dag.',
+      explain: '« Det är + adjectif » pour décrire le temps : « soligt » (ensoleillé).'
     },
     {
       id: 'm14-6', type: 'qcm',
-      prompt: 'Vi har ___ den filmen. (vu)',
-      options: ['sett', 'ser', 'såg', 'se'],
+      prompt: 'Vilket väder är det? – Det är ___ idag.',
+      options: ['molnigt', 'moln', 'molnig', 'ett moln'],
       answer: 0,
-      speakText: 'Vi har sett den filmen.',
-      explain: '« Se » (voir) → supin irrégulier « sett ». « Såg » = passé simple.'
+      speakText: 'Det är molnigt idag.',
+      explain: 'Adjectif de météo : « molnigt » (nuageux). « Moln » = nuages (nom).'
     },
     {
       id: 'm14-7', type: 'qcm',
-      prompt: 'Jag har ___ hela natten. (dormi)',
-      options: ['sovit', 'sover', 'sova', 'sov'],
+      prompt: 'Det ___ starkt i dag – håll fast hatten!',
+      options: ['blåser', 'blåsa', 'blåste', 'blivit'],
       answer: 0,
-      speakText: 'Jag har sovit hela natten.',
-      explain: '« Sova » → supin « sovit ». « Sov » = passé simple.'
+      speakText: 'Det blåser starkt i dag.',
+      explain: '« Det blåser » = il y a du vent (le vent souffle). Verbe à la 3e personne du présent.'
     },
     {
       id: 'm14-8', type: 'qcm',
-      prompt: 'De har ___ en bra lägenhet. (trouvé)',
-      options: ['hittat', 'hittar', 'hitta', 'hittade'],
+      prompt: 'Jag tror att han ___ imorgon.',
+      options: ['kommer', 'komma', 'kom', 'att komma'],
       answer: 0,
-      speakText: 'De har hittat en bra lägenhet.',
-      explain: '« Hitta » (trouver) → supin « hittat ».'
+      speakText: 'Jag tror att han kommer imorgon.',
+      explain: '« Tro att » + subordonnée : verbe en fin. « Kommer » = vient (présent).'
     },
     {
       id: 'm14-9', type: 'match',
-      prompt: 'Associe chaque verbe à sa traduction.',
+      prompt: 'Associe chaque verbe de déclaration à sa traduction.',
       pairs: [
-        ['jobba', 'travailler'],
-        ['äta', 'manger'],
-        ['sova', 'dormir'],
-        ['skriva', 'écrire'],
-        ['köpa', 'acheter'],
-        ['läsa', 'lire'],
-        ['bo', 'habiter'],
-        ['resa', 'voyager']
+        ['att säga', 'dire'],
+        ['att berätta', 'raconter'],
+        ['att fråga', 'demander'],
+        ['att svara', 'répondre'],
+        ['att tycka', 'trouver, penser'],
+        ['att veta', 'savoir']
       ]
     },
     {
       id: 'm14-10', type: 'match',
-      prompt: 'Associe chaque infinitif à son supin.',
+      prompt: 'Associe chaque mot de météo à sa traduction.',
       pairs: [
-        ['jobba', 'jobbat'],
-        ['äta', 'ätit'],
-        ['sova', 'sovit'],
-        ['skriva', 'skrivit'],
-        ['köpa', 'köpt'],
-        ['läsa', 'läst'],
-        ['bo', 'bott'],
-        ['resa', 'rest']
+        ['regn', 'pluie'],
+        ['sol', 'soleil'],
+        ['ett moln', 'un nuage'],
+        ['vind', 'vent'],
+        ['att regna', 'pleuvoir'],
+        ['att blåsa', 'souffler (le vent)']
       ]
     },
     {
       id: 'm14-11', type: 'match',
-      prompt: 'Associe chaque verbe irrégulier à son supin.',
+      prompt: 'Associe chaque adjectif de météo à sa traduction.',
       pairs: [
-        ['gå', 'gått'],
-        ['se', 'sett'],
-        ['ta', 'tagit'],
-        ['säga', 'sagt'],
-        ['dricka', 'druckit'],
-        ['ha', 'haft'],
-        ['vara', 'varit'],
-        ['bli', 'blivit']
+        ['soligt', 'ensoleillé'],
+        ['molnigt', 'nuageux'],
+        ['regnigt', 'pluvieux'],
+        ['blåsigt', 'venteux'],
+        ['varmt', 'chaud'],
+        ['kallt', 'froid']
       ]
     },
     {
       id: 'm14-12', type: 'match',
-      prompt: 'Associe chaque phrase à sa traduction.',
+      prompt: 'Associe chaque mot interrogatif à sa traduction.',
       pairs: [
-        ['Jag har ätit.', 'J’ai mangé.'],
-        ['Hon har bott i Stockholm.', 'Elle a habité à Stockholm.'],
-        ['Vi har sett filmen.', 'Nous avons vu le film.'],
-        ['De har köpt en bil.', 'Ils ont acheté une voiture.'],
-        ['Jag har sovit hela dagen.', 'J’ai dormi toute la journée.'],
-        ['Jag har varit sjuk.', 'J’ai été malade.']
+        ['vad', 'que, quoi'],
+        ['vem', 'qui'],
+        ['var', 'où (position)'],
+        ['hur', 'comment'],
+        ['när', 'quand'],
+        ['varför', 'pourquoi']
       ]
     },
     {
       id: 'm14-13', type: 'fill',
-      prompt: 'Jag ___ ätit frukost. (avoir)',
-      word: 'har',
-      bank: ['har', 'är', 'ska', 'vill'],
-      explain: 'Le présent parfait se construit avec « har » (avoir), identique pour toutes les personnes.'
+      prompt: 'Han säger att han ___ (être) trött.',
+      word: 'är',
+      bank: ['är', 'var', 'varit', 'blir'],
+      explain: 'Subordonnée au présent : « att han är trött » (qu’il est fatigué).'
     },
     {
       id: 'm14-14', type: 'fill',
-      prompt: 'Hon ___ bott i Paris. (avoir)',
-      word: 'har',
-      bank: ['har', 'var', 'är', 'ska'],
-      explain: '« Har bott » = a habité. « Var » est le passé simple de « vara », pas l’auxiliaire du présent parfait.'
+      prompt: 'Hon frågar ___ jag kommer på helgen.',
+      word: 'om',
+      bank: ['om', 'att', 'vad', 'när'],
+      explain: 'Question fermée (si) → « om » : « Hon frågar om jag kommer » (Elle demande si je viens).'
     },
     {
       id: 'm14-15', type: 'fill',
-      prompt: 'Vi har ___ (äta) mycket.',
-      word: 'ätit',
-      bank: ['ätit', 'äter', 'ät', 'ätade'],
-      explain: '« Äta » → supin « ätit ».'
+      prompt: 'Det är ___ (pluvieux) i dag – ta med paraplyet.',
+      word: 'regnigt',
+      bank: ['regnigt', 'soligt', 'molnigt', 'blåsigt'],
+      explain: '« Regnigt » = pluvieux. Le paraply (parapluie) donne l’indice !'
     },
     {
       id: 'm14-16', type: 'fill',
-      prompt: 'De har ___ (se) en bra film.',
-      word: 'sett',
-      bank: ['sett', 'ser', 'såg', 'se'],
-      explain: '« Se » (voir) → supin irrégulier « sett ».'
+      prompt: 'På ___ (été) går jag och simmar ofta.',
+      word: 'sommaren',
+      bank: ['sommaren', 'sommar', 'i sommar', 'somrar'],
+      explain: '« På sommaren » = en été (généralité). « I sommar » = cet été (année précise).'
     },
     {
       id: 'm14-17', type: 'listen',
       prompt: 'Que dit la personne ?',
-      sentence: 'Jag har ätit frukost.',
-      options: [
-        'J’ai mangé le petit-déjeuner.',
-        'Je vais manger le petit-déjeuner.',
-        'Je mange le petit-déjeuner.',
-        'J’ai dormi toute la matinée.'
-      ],
+      sentence: 'Enligt Anna är det soligt i dag.',
+      options: ['Selon Anna, il fait soleil aujourd’hui.', 'Selon Anna, il pleut aujourd’hui.', 'Selon Anna, il fait froid aujourd’hui.', 'Selon Anna, il y a du vent aujourd’hui.'],
       answer: 0,
-      explain: '« Har ätit » = j’ai mangé (présent parfait), « frukost » = petit-déjeuner.'
+      explain: '« Soligt » = ensoleillé. « Enligt Anna » = selon Anna.'
     },
     {
       id: 'm14-18', type: 'listen',
       prompt: 'Que dit la personne ?',
-      sentence: 'Hon har bott i Stockholm i tre år.',
-      options: [
-        'Elle a habité à Stockholm pendant trois ans.',
-        'Elle habite à Stockholm.',
-        'Elle ira à Stockholm.',
-        'Elle a acheté une maison.'
-      ],
+      sentence: 'Han säger att han aldrig gillar regnigt väder.',
+      options: ['Il dit qu’il n’aime jamais le temps pluvieux.', 'Il dit qu’il aime le temps pluvieux.', 'Il demande s’il pluvera.', 'Il répond qu’il fait beau.'],
       answer: 0,
-      explain: '« Har bott » = a habité (har + supin de « bo » = bott). « I tre år » = pendant trois ans.'
+      explain: '« Aldrig » = jamais. « Regnigt väder » = temps pluvieux.'
     },
     {
       id: 'm14-19', type: 'listen',
       prompt: 'Que dit la personne ?',
-      sentence: 'Har du sett den nya filmen?',
-      options: [
-        'As-tu vu le nouveau film ?',
-        'Tu vas voir le nouveau film ?',
-        'Tu vois le nouveau film ?',
-        'As-tu aimé le nouveau film ?'
-      ],
+      sentence: 'Hon frågar om vi kommer på helgen.',
+      options: ['Elle demande si nous venons ce week-end.', 'Elle dit que nous venons ce week-end.', 'Elle demande quand nous partons.', 'Elle répond qu’elle vient.'],
       answer: 0,
-      explain: 'Question au présent parfait : « Har du sett…? » = As-tu vu… ?'
+      explain: '« Frågar om » = demande si (question indirecte fermée).'
     },
     {
       id: 'm14-20', type: 'listen',
       prompt: 'Que dit la personne ?',
-      sentence: 'Vi har rest till Sverige i juli.',
-      options: [
-        'Nous avons voyagé en Suède en juillet.',
-        'Nous voyageons en Suède en juillet.',
-        'Nous irons en Suède en juillet.',
-        'Nous avons vu la Suède en juillet.'
-      ],
+      sentence: 'I vintras är det ofta kallt på landet.',
+      options: ['L’hiver, il fait souvent froid à la campagne.', 'L’été, il fait souvent chaud à la campagne.', 'L’hiver, il pleut souvent à la ville.', 'L’été, il fait souvent froid à la ville.'],
       answer: 0,
-      explain: '« Har rest » = avons voyagé (har + supin de « resa » = rest). « Till Sverige » = en Suède.'
+      explain: '« I vintras » = cet hiver (ou l’hiver dernier). « På landet » = à la campagne.'
     },
     {
       id: 'm14-21', type: 'dictee',
-      prompt: 'Écoute et écris le supin de « jobba » (7 lettres).',
-      text: 'jobbat',
-      explain: 'J-O-B-B-A-T : « jobbat » (travaillé).'
+      prompt: 'Écoute et écris le mot : « molnigt » (7 lettres).',
+      text: 'molnigt',
+      explain: 'M-O-L-N-I-G-T : « molnigt » (nuageux).'
     },
     {
       id: 'm14-22', type: 'dictee',
-      prompt: 'Écoute et écris le supin de « se » (4 lettres).',
-      text: 'sett',
-      explain: 'S-E-T-T : « sett » (vu). Supin irrégulier de « se » (voir).'
+      prompt: 'Écoute et écris le verbe : « berätta » (7 lettres).',
+      text: 'berätta',
+      explain: 'B-E-R-T-T-A : « berätta » (raconter). Attention au « a » avec tréma : ä.'
     },
     {
       id: 'm14-23', type: 'dictee',
-      prompt: 'Écoute et écris le supin de « köpa » (4 lettres).',
-      text: 'köpt',
-      explain: 'K-Ö-P-T : « köpt » (acheté). Note la lettre « ö ».'
+      prompt: 'Écoute et écris la phrase complète.',
+      text: 'Det regnar mycket i höst.',
+      explain: '« Det regnar mycket i höst. » (Il pleut beaucoup cet automne.)'
     },
     {
       id: 'm14-24', type: 'translate',
-      fr: 'J’ai travaillé.',
-      answer: 'Jag har jobbat.',
-      accept: ['Jag har jobbat.'],
-      speakText: 'Jag har jobbat.',
-      explain: '« Har jobbat » = j’ai travaillé (har + supin de « jobba »).'
+      fr: 'Il dit qu’il est fatigué.',
+      answer: 'Han säger att han är trött.',
+      accept: ['Han säger att han är trött.'],
+      speakText: 'Han säger att han är trött.',
+      explain: '« Säga att » + subordonnée : verbe en fin. « Han är trött » = il est fatigué.'
     },
     {
       id: 'm14-25', type: 'translate',
-      fr: 'Elle a acheté une voiture.',
-      answer: 'Hon har köpt en bil.',
-      accept: ['Hon har köpt en bil.'],
-      speakText: 'Hon har köpt en bil.',
-      explain: '« Har köpt » = a acheté, « en bil » = une voiture.'
+      fr: 'Elle demande où tu habites.',
+      answer: 'Hon frågar var du bor.',
+      accept: ['Hon frågar var du bor.'],
+      speakText: 'Hon frågar var du bor.',
+      explain: 'Question ouverte : « var » (où) + subordonnée, verbe en fin.'
     },
     {
       id: 'm14-26', type: 'translate',
-      fr: 'Nous avons vu un bon film.',
-      answer: 'Vi har sett en bra film.',
-      accept: ['Vi har sett en bra film.'],
-      speakText: 'Vi har sett en bra film.',
-      explain: '« Har sett » = avons vu, « en bra film » = un bon film.'
+      fr: 'Il fait beau aujourd’hui.',
+      answer: 'Det är soligt i dag.',
+      accept: ['Det är soligt i dag.', 'Det är fint väder i dag.'],
+      speakText: 'Det är soligt i dag.',
+      explain: '« Det är soligt » (il fait soleil) ou « Det är fint väder » (il fait beau).'
     },
     {
       id: 'm14-27', type: 'translate',
-      fr: 'Il a habité à Paris.',
-      answer: 'Han har bott i Paris.',
-      accept: ['Han har bott i Paris.'],
-      speakText: 'Han har bott i Paris.',
-      explain: '« Har bott » = a habité (har + supin de « bo » = bott), « i Paris » = à Paris.'
-    },
-    {
-      id: 'm14-28', type: 'translate',
-      fr: 'As-tu déjà mangé ?',
-      answer: 'Har du redan ätit?',
-      accept: ['Har du redan ätit?', 'Har du ätit?'],
-      speakText: 'Har du redan ätit?',
-      explain: '« Har du…? » = As-tu… ? (question au présent parfait), « redan » = déjà, « ätit » = mangé.'
+      fr: 'Nous allons à la campagne cet été.',
+      answer: 'Vi åker till landet i sommar.',
+      accept: ['Vi åker till landet i sommar.'],
+      speakText: 'Vi åker till landet i sommar.',
+      explain: '« Till landet » = à la campagne. « I sommar » = cet été (année précise).'
     }
   ]
 };

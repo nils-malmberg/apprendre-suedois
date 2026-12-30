@@ -7,7 +7,7 @@
   /* ---------- Registre des modules (fichiers data/*.js) ---------- */
   const MODULES = {};
   window.MODULES = MODULES;
-  for (let i = 0; i < 18; i++) {
+  for (let i = 0; i < 21; i++) {
     const key = 'Module' + String(i).padStart(2, '0');
     const M = window[key];
     if (M) MODULES[M.id] = M;

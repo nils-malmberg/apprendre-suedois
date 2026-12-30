@@ -1,276 +1,344 @@
 /* ============================================================
-   Module 10 — Adjectifs & comparaisons
+   Module 10 — Sverige i korthet (géographie, Kapitel 10)
    ============================================================ */
 window.Module10 = {
   id: '10',
-  title: 'Adjectifs & comparaisons',
-  intro: 'Décrire les choses : grand, petit, cher, bon… Et comparer : plus grand que, moins cher, le meilleur. La bonne nouvelle : l’adjectif se met devant le nom, comme en français, et s’accorde de façon assez régulière.',
+  title: 'Sverige i korthet',
+  intro: 'La Suède en un coup d’œil : géographie, villes, nature et institutions — l’équivalent du Kapitel 10 de Rivstart A1+A2.',
 
   vocab: [
-    { sv: 'stor', fr: 'grand' },
-    { sv: 'liten', fr: 'petit' },
-    { sv: 'lång', fr: 'long (en longueur)' },
-    { sv: 'kort', fr: 'court (en longueur)' },
-    { sv: 'hög', fr: 'haut / élevé' },
-    { sv: 'låg', fr: 'bas (prix bas)' },
-    { sv: 'ny', fr: 'nouveau' },
-    { sv: 'gammal', fr: 'vieux / vieil' },
-    { sv: 'varm', fr: 'chaud' },
-    { sv: 'kall', fr: 'froid' },
-    { sv: 'god', fr: 'bon' },
-    { sv: 'dålig', fr: 'mauvais' },
-    { sv: 'trevlig', fr: 'gentil / agréable (personne)' },
-    { sv: 'rolig', fr: 'drôle / amusant' },
-    { sv: 'tråkig', fr: 'ennuyeux' },
-    { sv: 'lätt', fr: 'facile / léger' },
-    { sv: 'svår', fr: 'difficile' },
-    { sv: 'viktig', fr: 'important' },
-    { sv: 'billig', fr: 'pas cher' },
-    { sv: 'dyr', fr: 'cher' },
-    { sv: 'snabb', fr: 'rapide' },
-    { sv: 'söt', fr: 'sucré / mignon' },
-    { sv: 'salt', fr: 'salé' },
-    { sv: 'sur', fr: 'acide / aigre' },
-    { sv: 'fin', fr: 'beau / joli' },
-    { sv: 'intressant', fr: 'intéressant' }
+    { sv: 'Sverige', fr: 'la Suède' },
+    { sv: 'Skandinavien', fr: 'la Scandinavie' },
+    { sv: 'halvön', fr: 'la péninsule (den skandinaviska halvön)' },
+    { sv: 'huvudstad', fr: 'la capitale' },
+    { sv: 'land', fr: 'pays (ett land)' },
+    { sv: 'stad', fr: 'ville' },
+    { sv: 'by', fr: 'village' },
+    { sv: 'skog', fr: 'forêt' },
+    { sv: 'fjäll', fr: 'montagne (surtout au pluriel)' },
+    { sv: 'sjö', fr: 'lac' },
+    { sv: 'ö', fr: 'île' },
+    { sv: 'hav', fr: 'mer (ett hav)' },
+    { sv: 'norr', fr: 'nord (i norr = au nord)' },
+    { sv: 'söder', fr: 'sud (i söder = au sud)' },
+    { sv: 'kung', fr: 'roi' },
+    { sv: 'kungahuset', fr: 'la famille royale (la maison royale)' },
+    { sv: 'riksdag', fr: 'le Riksdag (le parlement suédois)' },
+    { sv: 'flagga', fr: 'drapeau' },
+    { sv: 'krona', fr: 'couronne (monnaie : en krona)' },
+    { sv: 'invånare', fr: 'habitant' },
+    { sv: 'gräns', fr: 'frontière (på gränsen till = à la frontière de)' },
+    { sv: 'känd', fr: 'célèbre (känd för = célèbre pour)' },
+    { sv: 'trä', fr: 'bois (le matériau)' },
+    { sv: 'stål', fr: 'acier' },
   ],
 
   grammar: [
     {
-      title: 'Les formes de l’adjectif : en-, ett-, pluriel, défini',
+      title: 'Les prépositions de lieu : i et på',
       html: `
-<p>L’adjectif se met <b>devant le nom</b>, comme en français, mais il change de forme selon le genre et le nombre :</p>
-<table class="vocab-table">
-  <thead><tr><th>Forme</th><th>Exemple avec « stor »</th><th>Français</th></tr></thead>
-  <tbody>
-    <tr><td>en- (singulier)</td><td>en <b>stor</b> stad</td><td>une grande ville</td></tr>
-    <tr><td>ett- (singulier)</td><td>ett <b>stort</b> hus</td><td>une grande maison</td></tr>
-    <tr><td>pluriel</td><td><b>stora</b> städer</td><td>des grandes villes</td></tr>
-    <tr><td>défini singulier</td><td>den <b>stora</b> staden</td><td>la grande ville</td></tr>
-    <tr><td>défini pluriel</td><td>de <b>stora</b> städerna</td><td>les grandes villes</td></tr>
-  </tbody>
-</table>
-<p>Après le verbe « <b>är</b> » (être), l’adjectif est <b>invariable</b> (sauf au pluriel défini parfois) : <i>Staden är <b>stor</b>.</i> (La ville est grande.)</p>
-<p>Exemples : <i>en <b>ny</b> bil</i> (une nouvelle voiture) · <i>ett <b>nytt</b> hus</i> (une nouvelle maison) · <i><b>nya</b> skor</i> (des chaussures neuves).</p>`
+  <p>Deux prépositions suffisent pour situer un lieu en suédois :</p>
+  <ul>
+    <li><strong>i</strong> = dans, en (villes, pays, espaces fermés) : <em>i Sverige</em> (en Suède), <em>i Stockholm</em> (à Stockholm), <em>i stan</em> (en ville), <em>i skogen</em> (dans la forêt).</li>
+    <li><strong>på</strong> = sur, à (surface, espaces ouverts) : <em>på landet</em> (à la campagne), <em>på en ö</em> (sur une île), <em>på gränsen till Finland</em> (à la frontière avec la Finlande).</li>
+  </ul>
+  <p>⚠️ « En ville » se dit <strong>i stan</strong>, mais « à la campagne » se dit <strong>på landet</strong> (littéralement « sur le pays »).</p>`
     },
     {
-      title: 'Comparaison : -are / -ast, et mer / mest',
+      title: 'Det finns… (il y a)',
       html: `
-<p>Deux façons de comparer, comme en français « plus… que » :</p>
-<table class="vocab-table">
-  <thead><tr><th>Adjectif</th><th>Comparatif (-are)</th><th>Superlatif (-ast)</th></tr></thead>
-  <tbody>
-    <tr><td>billig (pas cher)</td><td>billig<b>are</b></td><td>billig<b>ast</b></td></tr>
-    <tr><td>snabb (rapide)</td><td>snabb<b>are</b></td><td>snabb<b>ast</b></td></tr>
-    <tr><td>lång (long)</td><td>lång<b>re</b></td><td>lång<b>st</b></td></tr>
-  </tbody>
-</table>
-<p>Avec des adjectifs longs (intressant, viktig…), on utilise <b>mer / mest</b> :</p>
-<ul>
-  <li><i>mer <b>intressant</b></i> — plus intéressant</li>
-  <li><i>mest <b>viktig</b></i> — le plus important</li>
-</ul>
-<p>Comparaison avec « <b>än</b> » (que) :</p>
-<ul>
-  <li><i>Den här är <b>billigare än</b> den andra.</i> — Celui-ci est moins cher que l’autre.</li>
-  <li><i>Stockholm är <b>större än</b> Göteborg.</i> — Stockholm est plus grand que Göteborg.</li>
-</ul>`
+  <p><strong>Det finns</strong> = « il y a » (littéralement « cela se trouve »). Au singulier, le nom garde son article indéfini ; au pluriel, il n'en prend pas :</p>
+  <ul>
+    <li><em>Det finns <strong>en</strong> sjö i trädgården.</em> (il y a un lac)</li>
+    <li><em>Det finns sjöar i norr.</em> (il y a des lacs au nord)</li>
+  </ul>
+  <p>Négation : <em>Det finns <strong>inte</strong>…</em> — Question : <em>Finns det…?</em> → <em>Ja, det finns.</em> / <em>Nej, det finns inte.</em></p>
+  <p>Exemple : <em>Finns det fjäll i Sverige? — Ja, det finns fjäll i norr.</em></p>`
     },
     {
-      title: 'Dire ce qu’on aime : gillar, tycka om, tycka att',
+      title: 'L’accord des adjectifs',
       html: `
-<p>« <b>Gilla</b> » (aimer) et « <b>tycka om</b> » (aimer, apprécier) sont suivis du nom directement :</p>
-<ul>
-  <li><i>Jag <b>gillar</b> glass.</i> — J’aime la glace.</li>
-  <li><i>Jag <b>tycker om</b> svenska.</i> — J’aime le suédois.</li>
-</ul>
-<p>« <b>Tycka att</b> » + phrase = trouver que / penser que :</p>
-<ul>
-  <li><i>Jag <b>tycker att</b> det är <b>lätt</b>.</i> — Je trouve que c’est facile.</li>
-  <li><i>Hon <b>tyckte att</b> filmen var <b>rolig</b>.</i> — Elle a trouvé le film drôle.</li>
-</ul>
-<p>« <b>Lätt</b> » = facile (mais aussi « léger ») · « <b>svår</b> » = difficile. « Det är lätt » = c’est facile. « Det är <b>svårt</b> » = c’est difficile (le « det » désigne une chose ett-, donc l’adjectif prend la forme -t)</p>`
-    }
+  <p>Pour décrire un lieu, l’adjectif s’accorde avec le nom :</p>
+  <table>
+    <tr><th></th><th>indéfini</th><th>défini / pluriel</th></tr>
+    <tr><td>en (utrum)</td><td>en <strong>stor</strong> stad</td><td>den <strong>stora</strong> staden / <strong>stora</strong> städer</td></tr>
+    <tr><td>ett (neutrum)</td><td>ett <strong>stort</strong> land</td><td>det <strong>stora</strong> landet / <strong>stora</strong> länder</td></tr>
+  </table>
+  <p>Astuce : en → forme de base (<em>stor</em>), ett → +t (<em>stort</em>), défini et pluriel → +a (<em>stora</em>).</p>`
+    },
+    {
+      title: 'Les points cardinaux',
+      html: `
+  <p>Les quatre points cardinaux : <strong>norr</strong> (nord), <strong>söder</strong> (sud), <strong>öst</strong> (est), <strong>väst</strong> (ouest). Avec la préposition <em>i</em>, on emploie la forme en -e ou -r : <em>i norr</em>, <em>i söder</em>, <em>i öster</em>, <em>i väster</em>.</p>
+  <p>Pour « au nord de la Suède », on utilise l’adjectif en -ra : <em>norra Sverige</em>, <em>södra Europa</em>.</p>
+  <p>Exemple : <em>I norr är det kallare än i söder.</em> (Au nord, il fait plus froid qu’au sud.)</p>`
+    },
+    {
+      title: 'Poser des questions sur un lieu',
+      html: `
+  <ul>
+    <li><em>Var ligger…?</em> = Où se trouve…? → <em>Göteborg ligger i väster.</em></li>
+    <li><em>Vad heter…?</em> = Comment s’appelle…? → <em>Han heter Erik.</em> (⚠️ <strong>heter</strong> est invariable)</li>
+    <li><em>Hur stor är…?</em> = Quelle est la taille / la surface de…?</li>
+    <li><em>Hur många invånare har…?</em> = Combien d’habitants…?</li>
+  </ul>`
+    },
+    {
+      title: 'Les chiffres et les faits',
+      html: `
+  <p>En suédois, les grands nombres s’écrivent avec une <strong>espace</strong> comme séparateur de milliers : <em>407 000</em> (fyrahundrasju tusen). Pour les décimaux, on emploie la <strong>virgule</strong> : <em>10,5 miljoner</em> = 10,5 millions.</p>
+  <p>Après un nombre, <em>miljon</em> se met souvent au pluriel : <em>två miljoner invånare</em> (deux millions d’habitants), <em>10,5 miljoner invånare</em>.</p>`
+    },
+    {
+      title: 'Révision : les verbes du moment',
+      html: `
+  <p>Quatre verbes indispensables pour parler d’un pays :</p>
+  <ul>
+    <li><strong>heter</strong> (s’appelle) — invariable : <em>Han heter…</em>, <em>Det heter…</em> (jamais « hetas »)</li>
+    <li><strong>bor</strong> (habite) : <em>Jag bor i Stockholm.</em></li>
+    <li><strong>finns</strong> (il y a) — uniquement dans <em>det finns</em>.</li>
+    <li><strong>är</strong> (est) : <em>Stockholm är stort.</em></li>
+  </ul>`
+    },
   ],
 
   exercises: [
     {
       id: 'm10-1', type: 'qcm',
-      prompt: 'Min syster har ___ hår. (long)',
-      options: ['långt', 'lång', 'längre', 'långast'],
-      answer: 0,
-      speakText: 'Min syster har långt hår.',
-      explain: '« Hår » est un nom ett- → adjectif en forme -t : « långt hår ».'
+      prompt: 'Comment dit-on « la Suède » en suédois ?',
+      options: ['Skandinavien', 'Norden', 'Sverige', 'Europa'],
+      answer: 2,
+      explain: 'Skandinavien = la Scandinavie (la région) ; Sverige = la Suède (le pays).',
     },
     {
       id: 'm10-2', type: 'qcm',
-      prompt: 'Staden är ___. (grand)',
-      options: ['stor', 'större', 'stort', 'stora'],
-      answer: 0,
-      speakText: 'Staden är stor.',
-      explain: 'Après « är », l’adjectif reste à sa forme de base (singulier) : « stor ».'
+      prompt: 'Quelle ville est la capitale (huvudstad) de la Suède ?',
+      options: ['Göteborg', 'Malmö', 'Uppsala', 'Stockholm'],
+      answer: 3,
+      explain: 'Stockholm est la huvudstad. Göteborg et Malmö sont de grandes villes, mais pas la capitale.',
     },
     {
       id: 'm10-3', type: 'qcm',
-      prompt: 'Jag har en ___ bil. (nouvelle)',
-      options: ['ny', 'nytt', 'nya', 'nys'],
+      prompt: '« I stan » signifie…',
+      options: ['en ville', 'à la campagne', 'au nord', 'sur une île'],
       answer: 0,
-      speakText: 'Jag har en ny bil.',
-      explain: '« Bil » est un nom en- → « ny » (base). « Nytt » serait avec un nom ett-.'
+      explain: 'i stan = en ville ; le contraire : på landet (à la campagne).',
     },
     {
       id: 'm10-4', type: 'qcm',
-      prompt: 'Vi bor i ett ___ hus. (grand)',
-      options: ['stort', 'stor', 'stora', 'större'],
-      answer: 0,
-      speakText: 'Vi bor i ett stort hus.',
-      explain: '« Hus » est un nom ett- → « stort ». « Ett stort hus » = une grande maison.'
+      prompt: 'Complétez : Det ___ många sjöar i Sverige.',
+      options: ['är', 'finns', 'heter', 'bor'],
+      answer: 1,
+      explain: 'Det finns = il y a. « Det är » = c’est / c’est que.',
     },
     {
       id: 'm10-5', type: 'qcm',
-      prompt: 'Umeå är ___ än Göteborg. (petit)',
-      options: ['mindre', 'liten', 'lilla', 'minst'],
-      answer: 0,
-      speakText: 'Umeå är mindre än Göteborg.',
-      explain: 'Le comparatif de « liten » (petit) est « mindre » (plus petit). Le superlatif est « minst ».'
+      prompt: 'Mettez au pluriel : « en stor stad »',
+      options: ['stör stad', 'en stor städer', 'stora städer', 'stor städer'],
+      answer: 2,
+      explain: 'Au pluriel (comme au défini), l’adjectif prend -a : stora städer.',
+      hint: 'Rappel : pluriel et défini → adjectif en -a.',
     },
     {
       id: 'm10-6', type: 'qcm',
-      prompt: 'Den här bilen är ___ än den där. (rapide)',
-      options: ['snabbare', 'snabbast', 'mer snabb', 'snabb'],
-      answer: 0,
-      speakText: 'Den här bilen är snabbare än den där.',
-      explain: 'Comparatif en -are : « snabb » → « snabbare ». On compare avec « än » (que).'
+      prompt: 'Où se trouvent les fjäll (montagnes) en Suède ?',
+      options: ['i söder (au sud)', 'i öster (à l’est)', 'i väster (à l’ouest)', 'i norr (au nord)'],
+      answer: 3,
+      explain: 'I norr finns många fjäll — le nord de la Suède est montagneux.',
     },
     {
       id: 'm10-7', type: 'qcm',
-      prompt: 'Stockholm är den ___ staden i Sverige. (grand)',
-      options: ['största', 'större', 'storare', 'stor'],
+      prompt: '« Känd för » signifie…',
+      options: ['célèbre pour', 'à la frontière de', 'loin de', 'habité par'],
       answer: 0,
-      speakText: 'Stockholm är den största staden i Sverige.',
-      explain: 'Superlatif : « den största » = le plus grand. Avec un nom en-, on garde « den ».'
+      explain: 'känd för = célèbre pour : « Sverige är känd för sin musik. »',
     },
     {
       id: 'm10-8', type: 'qcm',
-      prompt: 'Jag tycker att svenska är ___. (facile)',
-      options: ['lätt', 'lättare', 'lättast', 'mer lätt'],
-      answer: 0,
-      speakText: 'Jag tycker att svenska är lätt.',
-      explain: '« Lätt » = facile. Après « är », forme de base. Pas de « mer » : « lätt » est court.'
+      prompt: 'Où se trouve (ligger) la Suède ?',
+      options: ['sur une île de l’Atlantique', 'en Europe centrale', 'sur la péninsule scandinave', 'au sud de l’Europe'],
+      answer: 2,
+      explain: 'Sverige ligger på den skandinaviska halvön i norra Europa.',
     },
     {
-      id: 'm10-9', type: 'qcm',
-      prompt: 'Det här huset är ___. (nouveau)',
-      options: ['nytt', 'ny', 'nya', 'nys'],
-      answer: 0,
-      speakText: 'Det här huset är nytt.',
-      explain: '« Hus » est ett- → « nytt ». Après « är » avec un sujet neutre, forme -t.'
+      id: 'm10-9', type: 'match',
+      prompt: 'Associez les mots de la nature.',
+      pairs: [
+        ['en skog', 'une forêt'],
+        ['en sjö', 'un lac'],
+        ['en ö', 'une île'],
+        ['ett hav', 'une mer'],
+        ['ett fjäll', 'une montagne'],
+        ['en by', 'un village'],
+      ],
     },
     {
       id: 'm10-10', type: 'match',
-      prompt: 'Associe chaque adjectif à sa traduction.',
-      pairs: [['stor', 'grand'], ['liten', 'petit'], ['billig', 'pas cher'], ['dyr', 'cher'], ['snabb', 'rapide'], ['tråkig', 'ennuyeux']]
+      prompt: 'Associez le pays et ses institutions.',
+      pairs: [
+        ['Sverige', 'la Suède'],
+        ['huvudstaden', 'la capitale'],
+        ['en kung', 'un roi'],
+        ['kungahuset', 'la famille royale'],
+        ['riksdagen', 'le parlement (Riksdagen)'],
+        ['en flagga', 'un drapeau'],
+      ],
     },
     {
       id: 'm10-11', type: 'match',
-      prompt: 'Associe chaque comparatif / superlatif à sa traduction.',
-      pairs: [['billigare', 'moins cher'], ['större', 'plus grand'], ['längre', 'plus long'], ['billigast', 'le moins cher'], ['mest intressant', 'le plus intéressant']]
+      prompt: 'Associez les directions.',
+      pairs: [
+        ['norr', 'le nord'],
+        ['söder', 'le sud'],
+        ['i öster', 'à l’est'],
+        ['i väster', 'à l’ouest'],
+        ['halvön', 'la péninsule'],
+      ],
     },
     {
-      id: 'm10-12', type: 'fill',
-      prompt: 'Min bil är ___. (nouvelle, nom en-)',
-      word: 'ny',
-      bank: ['ny', 'nytt', 'nya', 'nys'],
-      explain: '« Bil » est en- → « ny ». Après « är », l’adjectif reste à la base (singulier en-).'
+      id: 'm10-12', type: 'match',
+      prompt: 'Associez les questions et leur sens.',
+      pairs: [
+        ['Var ligger… ?', 'Où se trouve… ?'],
+        ['Vad heter… ?', 'Comment s’appelle… ?'],
+        ['Hur stor är… ?', 'Quelle est la surface de… ?'],
+        ['Hur många invånare… ?', 'Combien d’habitants… ?'],
+        ['Vilken stad… ?', 'Quelle ville… ?'],
+      ],
     },
     {
       id: 'm10-13', type: 'fill',
-      prompt: 'De här byxorna är ___. (nouvelles, pluriel)',
-      word: 'nya',
-      bank: ['nya', 'ny', 'nytt', 'nys'],
-      explain: 'Pluriel → « nya ». « De här byxorna är nya » = ces pantalons sont neufs.'
+      prompt: 'Complétez : I ___ finns många fjäll.',
+      word: 'norr',
+      bank: ['norr', 'söder', 'öster', 'väster'],
+      explain: 'I norr = au nord. Le nord de la Suède est montagneux (fjäll).',
+      hint: 'Il s’agit d’un point cardinal.',
     },
     {
       id: 'm10-14', type: 'fill',
-      prompt: 'Köpenhamn är ___ än Göteborg. (grand)',
-      word: 'större',
-      bank: ['större', 'storare', 'största', 'stor'],
-      explain: '« Stor » est irrégulier au comparatif : « större » (pas « *storare »). Le superlatif est « största ».'
+      prompt: 'Complétez : Stockholm är en stor ___.',
+      word: 'stad',
+      bank: ['stad', 'by', 'ö', 'land'],
+      explain: 'en stad = une ville ; « en stor stad » = une grande ville (accord : en + stor).',
     },
     {
       id: 'm10-15', type: 'fill',
-      prompt: 'Jag gillar ___ glass. (sucrée)',
-      word: 'söt',
-      bank: ['söt', 'sött', 'sötta', 'sötast'],
-      explain: 'Devant un nom sans article, l’adjectif reste à la base : « söt glass » (glass est un nom en-).'
+      prompt: 'Complétez : Hon ___ Eriksson. (son nom de famille est Eriksson)',
+      word: 'heter',
+      bank: ['heter', 'heta', 'hetas', 'het'],
+      explain: 'heter = s’appelle (3e personne du présent), toujours invariable : jamais « hetas ».',
     },
     {
-      id: 'm10-16', type: 'listen',
-      prompt: 'Que dit la personne ?',
-      sentence: 'Stockholm är större än Göteborg.',
-      options: [
-        'Stockholm est plus grand que Göteborg.',
-        'Stockholm est plus petit que Göteborg.',
-        'Göteborg est plus grand que Stockholm.',
-        'Stockholm est aussi grand que Göteborg.'
-      ],
-      answer: 0,
-      explain: '« Större » = plus grand (comparatif de stor). « Än » = que.'
+      id: 'm10-16', type: 'fill',
+      prompt: 'Complétez : ___ det sjöar i norr ?',
+      word: 'Finns',
+      bank: ['Finns', 'är', 'heter', 'bor'],
+      explain: 'Finns det…? = est-ce qu’il y a…? (inversion de « det finns »).',
     },
     {
       id: 'm10-17', type: 'listen',
-      prompt: 'Que dit la personne ?',
-      sentence: 'Det är en trevlig stad.',
+      prompt: 'Écoutez la phrase, puis choisissez sa traduction.',
+      sentence: 'Det finns många sjöar i Sverige.',
       options: [
-        'C’est une ville agréable.',
-        'C’est une ville ennuyeuse.',
-        'La ville est grande.',
-        'C’est un jour agréable.'
+        'Il y a beaucoup de lacs en Suède.',
+        'Il y a peu de lacs en Suède.',
+        'Il n’y a pas de lacs en Suède.',
+        'Où sont les lacs de Suède ?',
       ],
       answer: 0,
-      explain: '« Trevlig » = agréable (pour une personne ou un lieu). « Stad » = ville.'
+      explain: 'Det finns = il y a ; sjöar = lacs (pluriel de sjö).',
     },
     {
-      id: 'm10-18', type: 'dictee',
-      prompt: 'Écoute et écris le mot (6 lettres).',
-      text: 'billig',
-      explain: 'B-I-L-L-I-G : « billig » (pas cher).'
+      id: 'm10-18', type: 'listen',
+      prompt: 'Écoutez la phrase, puis choisissez sa traduction.',
+      sentence: 'I norr finns det många fjäll.',
+      options: [
+        'Au sud, il y a beaucoup de montagnes.',
+        'Au nord, il y a beaucoup de montagnes.',
+        'Au nord, il y a beaucoup de forêts.',
+        'Au nord, il n’y a pas de montagnes.',
+      ],
+      answer: 1,
+      explain: 'I norr = au nord ; fjäll = montagnes.',
     },
     {
-      id: 'm10-19', type: 'dictee',
-      prompt: 'Écoute et écris le mot (6 lettres).',
-      text: 'tråkig',
-      explain: 'T-R-Å-K-I-G : « tråkig » (ennuyeux). Le « å » se prononce « o ».'
+      id: 'm10-19', type: 'listen',
+      prompt: 'Écoutez la phrase, puis choisissez sa traduction.',
+      sentence: 'Stockholm är Sveriges huvudstad.',
+      options: [
+        'Stockholm est la plus grande ville.',
+        'Göteborg est la capitale de la Suède.',
+        'Stockholm est un village suédois.',
+        'Stockholm est la capitale de la Suède.',
+      ],
+      answer: 3,
+      explain: 'huvudstad = capitale ; Sveriges = de la Suède (génitif).',
     },
     {
-      id: 'm10-20', type: 'dictee',
-      prompt: 'Écoute et écris le mot (7 lettres).',
-      text: 'största',
-      explain: 'S-T-Ö-R-S-T-A : « största » (le plus grand, superlatif de stor).'
+      id: 'm10-20', type: 'listen',
+      prompt: 'Écoutez la phrase, puis choisissez sa traduction.',
+      sentence: 'Sverige har mer än tio miljoner invånare.',
+      options: [
+        'La Suède a moins d’un million d’habitants.',
+        'La Suède a plus de dix millions d’habitants.',
+        'La Suède a dix habitants par kilomètre carré.',
+        'La Suède s’appelle « tio miljoner ».',
+      ],
+      answer: 1,
+      explain: 'mer än = plus de ; invånare = habitants.',
     },
     {
-      id: 'm10-21', type: 'translate',
-      fr: 'Ma ville est plus grande que la tienne.',
-      answer: 'Min stad är större än din.',
-      accept: ['Min stad är större än din.'],
-      speakText: 'Min stad är större än din.',
-      explain: 'Comparatif : « större än » = plus grand que. « Din » = la tienne.'
+      id: 'm10-21', type: 'dictee',
+      prompt: 'Dictée — écrivez la phrase en suédois.',
+      text: 'Det finns många sjöar i Sverige.',
+      explain: 'Det finns + pluriel sans article : Det finns många sjöar. « sjöar » : pluriel de « sjö ».',
     },
     {
-      id: 'm10-22', type: 'translate',
-      fr: 'J’aime le suédois.',
-      answer: 'Jag gillar svenska.',
-      accept: ['Jag gillar svenska.', 'Jag tycker om svenska.'],
-      speakText: 'Jag gillar svenska.',
-      explain: '« Gilla » = aimer, suivi directement du nom. « Tycka om » marche aussi.'
+      id: 'm10-22', type: 'dictee',
+      prompt: 'Dictée — écrivez la phrase en suédois.',
+      text: 'I norr finns många fjäll.',
+      explain: 'I norr = au nord ; fjäll s’écrit avec ä (les deux l se prononcent).',
     },
     {
-      id: 'm10-23', type: 'translate',
-      fr: 'C’est trop cher !',
-      answer: 'Det är för dyrt.',
-      accept: ['Det är för dyrt.', 'Det är för dyrt!'],
-      speakText: 'Det är för dyrt.',
-      explain: '« För » = trop. « Dyr » → « dyrt » (forme ett-, le « det » désigne une chose neutre).'
-    }
+      id: 'm10-23', type: 'dictee',
+      prompt: 'Dictée — écrivez la phrase en suédois.',
+      text: 'Malmö ligger i södra Sverige.',
+      explain: 'södra : adjectif en -ra devant un nom de lieu (le sud de la Suède).',
+    },
+    {
+      id: 'm10-24', type: 'translate',
+      fr: 'Stockholm est la capitale.',
+      answer: 'Stockholm är huvudstaden.',
+      accept: ['Stockholm är Sveriges huvudstad.', 'Stockholm är huvudstaden i Sverige.'],
+      explain: 'On emploie la forme définie : huvudstaden (la capitale).',
+    },
+    {
+      id: 'm10-25', type: 'translate',
+      fr: 'Il y a beaucoup de forêts en Suède.',
+      answer: 'Det finns många skogar i Sverige.',
+      accept: ['Det finns många skogar.'],
+      explain: 'skog → skogar (pluriel en -ar) ; det finns = il y a.',
+    },
+    {
+      id: 'm10-26', type: 'translate',
+      fr: 'Où se trouve Göteborg ?',
+      answer: 'Var ligger Göteborg?',
+      accept: ['Var ligger Göteborg ?'],
+      explain: 'Var ligger…? = Où se trouve…?',
+    },
+    {
+      id: 'm10-27', type: 'translate',
+      fr: 'La Suède a dix millions d’habitants.',
+      answer: 'Sverige har tio miljoner invånare.',
+      accept: ['Det finns tio miljoner invånare i Sverige.'],
+      explain: 'har = a (verbe ha) ; invånare = habitants.',
+    },
+    {
+      id: 'm10-28', type: 'translate',
+      fr: 'Au nord, il y a des montagnes.',
+      answer: 'Det finns berg i norr.',
+      accept: ['I norr finns berg.', 'I norr finns det berg.'],
+      explain: 'berg (pluriel) = des montagnes ; « det finns » en début de phrase ou après « i norr » (ordre inversé, verbe en 2e position).',
+    },
   ]
 };

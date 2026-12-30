@@ -1,246 +1,373 @@
 /* ============================================================
-   Module 5 — Famille & maison
+   Module 5 — Nöje & hobbies  [Rivstart Kapitel 5]
    ============================================================ */
 window.Module05 = {
   id: '5',
-  title: 'Famille & maison',
-  intro: 'Parler de sa famille, présenter les siens, décrire sa maison. Tu apprends aussi les possessifs (min, din, hans, hennes…) qui collent au nom, comme les articles définis.',
+  title: 'Nöje & hobbies',
+  intro: 'Parler de tes loisirs et de ce que tu aimes : « Jag gillar att simma » (j’aime nager), « Jag tycker om fotboll » (j’aime le football). Le chapitre 5 du manuel, c’est le film, la musique, le sport… et deux verbes très différents — « gilla » et « tycka om » — qu’il ne faut jamais confondre.',
 
   vocab: [
-    { sv: 'familj', fr: 'famille' },
-    { sv: 'mamma', fr: 'maman' },
-    { sv: 'pappa', fr: 'papa' },
-    { sv: 'syskon', fr: 'frère et/ou sœur (mot pluriel : les frères et sœurs)' },
-    { sv: 'bror', fr: 'frère' },
-    { sv: 'syster', fr: 'sœur' },
-    { sv: 'ett barn', fr: 'un enfant' },
-    { sv: 'son', fr: 'fils' },
-    { sv: 'dotter', fr: 'fille' },
-    { sv: 'make', fr: 'mari' },
-    { sv: 'maka', fr: 'femme (épouse)' },
-    { sv: 'föräldrar', fr: 'parents' },
-    { sv: 'storföräldrar', fr: 'grands-parents' },
-    { sv: 'mormor', fr: 'grand-mère (côté mère)' },
-    { sv: 'morfar', fr: 'grand-père (côté mère)' },
-    { sv: 'farmor', fr: 'grand-mère (côté père)' },
-    { sv: 'farfar', fr: 'grand-père (côté père)' },
-    { sv: 'pojkvän', fr: 'petit ami' },
-    { sv: 'flickvän', fr: 'petite amie' },
-    { sv: 'granne', fr: 'voisin / voisine' },
-    { sv: 'hem', fr: 'foyer / chez soi' },
-    { sv: 'lägenhet', fr: 'appartement' },
-    { sv: 'sovrum', fr: 'chambre à coucher' },
-    { sv: 'badrum', fr: 'salle de bain' },
-    { sv: 'vardagsrum', fr: 'salon' },
-    { sv: 'trappa', fr: 'escalier' },
-    { sv: 'trädgård', fr: 'jardin' },
-    { sv: 'garage', fr: 'garage' },
-    { sv: 'källare', fr: 'sous-sol / cave' },
-    { sv: 'tak', fr: 'toit' }
+    { sv: 'en film', fr: 'un film' },
+    { sv: 'en skräckfilm', fr: 'un film d’horreur' },
+    { sv: 'en komedi', fr: 'une comédie' },
+    { sv: 'en konsert', fr: 'un concert' },
+    { sv: 'teater', fr: 'théâtre (på teater = au théâtre)' },
+    { sv: 'musik', fr: 'musique' },
+    { sv: 'en bok', fr: 'un livre' },
+    { sv: 'sport', fr: 'sport' },
+    { sv: 'fotboll', fr: 'football' },
+    { sv: 'ett spel', fr: 'un jeu' },
+    { sv: 'en hobby', fr: 'un hobby, un passe-temps' },
+    { sv: 'en match', fr: 'un match' },
+    { sv: 'att gilla', fr: 'aimer, apprécier (gillar)' },
+    { sv: 'att tycka om', fr: 'aimer, apprécier (tycker om)' },
+    { sv: 'att se på', fr: 'regarder' },
+    { sv: 'att lyssna på', fr: 'écouter' },
+    { sv: 'att läsa', fr: 'lire' },
+    { sv: 'att spela', fr: 'jouer (d’un instrument, d’un sport)' },
+    { sv: 'att simma', fr: 'nager' },
+    { sv: 'att cykla', fr: 'faire du vélo' },
+    { sv: 'att dansa', fr: 'danser' },
+    { sv: 'att sjunga', fr: 'chanter' },
+    { sv: 'rolig', fr: 'amusant (roligt / roliga)' },
+    { sv: 'intressant', fr: 'intéressant' },
+    { sv: 'romantisk', fr: 'romantique' }
   ],
 
   grammar: [
     {
-      title: 'Les possessifs : min, din, hans, hennes…',
+      title: '« gillar att » + infinitif vs « tycker om » + nom',
       html: `
-<p>Le suédois ne dit pas « à moi » / « à elle » mais pose un possessif <b>devant le nom</b>, qui s’accorde avec le <b>genre</b> du nom :</p>
+<p>Deux verbes pour dire « aimer », mais avec des constructions différentes :</p>
 <table class="vocab-table">
-  <thead><tr><th>Français</th><th>+ nom en- (un…)</th><th>+ nom ett- (un…)</th></tr></thead>
+  <thead><tr><th>Verbe</th><th>Construction</th><th>Exemple</th></tr></thead>
   <tbody>
-    <tr><td>mon / ma</td><td><b>min</b> bok, <b>min</b> mamma</td><td><b>mitt</b> hus, <b>mitt</b> barn</td></tr>
-    <tr><td>ton / ta</td><td><b>din</b> bror</td><td><b>ditt</b> hem</td></tr>
-    <tr><td>notre</td><td><b>vår</b> familj</td><td><b>vårt</b> hus</td></tr>
-    <tr><td>son / sa</td><td colspan="2"><b>hans</b> (invariable) : hans bil, hans hus</td></tr>
-    <tr><td>sa / son</td><td colspan="2"><b>hennes</b> (invariable) : hennes mamma, hennes barn</td></tr>
-    <tr><td>leur</td><td colspan="2"><b>deras</b> (invariable) : deras hus</td></tr>
+    <tr><td><b>gilla</b> (gillar)</td><td><b>att</b> + infinitif</td><td><i>Jag gillar <b>att simma</b>.</i> (J’aime nager.)</td></tr>
+    <tr><td><b>gilla</b> (gillar)</td><td>+ nom</td><td><i>Jag gillar <b>fotboll</b>.</i> (J’aime le football.)</td></tr>
+    <tr><td><b>tycka om</b> (tycker om)</td><td>+ nom / pronom</td><td><i>Jag tycker om <b>fotboll</b>.</i> (J’aime le football.)</td></tr>
+    <tr><td><b>tycka om</b> (tycker om)</td><td>+ pronom</td><td><i>Jag tycker om <b>dig</b>.</i> (Je t’aime bien / tu me plais.)</td></tr>
   </tbody>
 </table>
-<p>Au pluriel : min → <b>mina</b>, din → <b>dina</b>, vår → <b>våra</b> : <i>mina böcker, mina barn, dina föräldrar</i>.</p>
-<p>Exemples : <i>Det är <b>mitt</b> hus.</i> (C’est ma maison.) · <i><b>Dina</b> föräldrar bor i Paris.</i> (Tes parents habitent à Paris.)</p>`
+<p>Le plus courant : <b>gillar att + infinitif</b> pour une activité (gillar att simma, att läsa, att spela gitarr) et <b>tycker om + nom</b> pour une chose ou une personne. Les deux verbes peuvent aussi prendre l’autre forme (Jag gillar fotboll, Jag tycker om att simma), mais retiens ces combinaisons comme les plus naturelles.</p>
+<p>Attention : « tycka om » se conjugue <b>tycker</b> (jag tycker, du tycker, han tycker) — irrégulier, à apprendre par cœur !</p>`
     },
     {
-      title: 'Présenter les siens : « det här är… »',
+      title: 'L’accord des adjectifs : en / ett / pluriel',
       html: `
-<p>« <b>Det här är…</b> » = « voici… » — c’est la formule pour présenter quelqu’un :</p>
+<p>En suédois, l’adjectif s’accorde avec le genre du nom. Trois formes à retenir :</p>
+<table class="vocab-table">
+  <thead><tr><th>Type de nom</th><th>Forme de l’adjectif</th><th>Exemple</th></tr></thead>
+  <tbody>
+    <tr><td><b>en</b> (utrum)</td><td>base (pas de suffixe)</td><td><i>en romantisk film</i> (un film romantique)</td></tr>
+    <tr><td><b>ett</b> (neutrum)</td><td>+ <b>t</b></td><td><i>ett romantiskt spel</i> (un jeu romantique)</td></tr>
+    <tr><td><b>plural</b> / <b>défini</b></td><td>+ <b>a</b></td><td><i>romantiska filmer</i>, <i>den romantiska filmen</i></td></tr>
+  </tbody>
+</table>
+<p>Autres exemples utiles :</p>
 <ul>
-  <li><i>Det här är <b>min</b> mamma.</i> — Voici ma maman.</li>
-  <li><i>Det här är <b>min</b> bror. Han heter Lars.</i> — Voici mon frère. Il s’appelle Lars.</li>
-  <li><i>Det är <b>vårt</b> hus.</i> — C’est notre maison.</li>
+  <li><b>intressant</b> : en intressant bok, ett intressant spel, intressanta böcker</li>
+  <li><b>tråkig</b> (ennuyeux) : en tråkig film, ett tråkigt spel, tråkiga filmer</li>
+  <li><b>svår</b> (difficile) : en svår bok, ett svårt spel, svåra böcker</li>
+  <li><b>rolig</b> (amusant) : en rolig helg, ett roligt spel, roliga dagar</li>
 </ul>
-<p>Et pour dire « chez » : <b>hemma hos</b> + nom (sans possessif !) :</p>
-<ul>
-  <li><i>Jag bor <b>hemma hos</b> min mamma.</i> — J’habite chez ma maman.</li>
-  <li><i>Vi ses <b>hemma hos</b> Anna.</i> — On se voit chez Anna.</li>
-</ul>`
-    },
-    {
-      title: 'Le pluriel en pratique',
+<p>Règle simple : <b>en → base, ett → +t, pluriel et défini → +a</b>. C’est la même logique que « italien / italiana / italiani » en italien !</p>`
+    },    {
+      title: 'Les verbes à préposition figée',
       html: `
-<p>Avec le vocabulaire du module, applique les règles du module 2 :</p>
+<p>Certains verbes exigent <b>toujours</b> la même préposition. Pour un francophone, c’est le piège : la préposition vient <b>après</b> le verbe, et elle ne se traduit pas.</p>
 <table class="vocab-table">
-  <thead><tr><th>Singulier</th><th>Pluriel</th><th>Pluriel défini</th></tr></thead>
+  <thead><tr><th>Verbe</th><th>Préposition</th><th>Exemple</th></tr></thead>
   <tbody>
-    <tr><td>en bok</td><td>böcker</td><td>böckerna</td></tr>
-    <tr><td>en flicka</td><td>flickor</td><td>flickorna</td></tr>
-    <tr><td>ett barn</td><td>barn (invariable)</td><td>barnen</td></tr>
-    <tr><td>ett syskon</td><td>syskon (invariable)</td><td>syskonen</td></tr>
-    <tr><td>en granne</td><td>grannar</td><td>grannarna</td></tr>
+    <tr><td><b>se på</b> (regarder)</td><td><b>på</b></td><td><i>Jag ser <b>på</b> en film.</i> (Je regarde un film.)</td></tr>
+    <tr><td><b>lyssna på</b> (écouter)</td><td><b>på</b></td><td><i>Jag lyssnar <b>på</b> musik.</i> (J’écoute de la musique.)</td></tr>
+    <tr><td><b>spela</b> (jouer)</td><td>— (pas de préposition)</td><td><i>Jag spelar gitarr.</i> (Je joue de la guitare.)</td></tr>
+    <tr><td><b>läsa</b> (lire)</td><td>— (pas de préposition)</td><td><i>Jag läser en bok.</i> (Je lis un livre.)</td></tr>
   </tbody>
 </table>
-<p>Avec un nombre, le pluriel seul suffit : <i>jag har två <b>syskon</b></i> (j’ai deux frères et/ou sœurs), <i>tre <b>barn</b></i>.</p>`
+<p>Ne dis jamais « jag ser en film » ni « jag lyssnar musik » : il faut <b>se på en film</b> et <b>lyssna på musik</b>. À l’inverse, « spela » et « läsa » se construisent <b>sans</b> préposition : spela gitarr, läsa en bok.</p>`
+    },
+    {
+      title: 'La négation : gillar inte / tycker inte om',
+      html: `
+<p>Comme toujours, <b>inte</b> se place <b>après le verbe conjugué</b>. Avec « tycka om », le « om » reste après « inte » :</p>
+<ul>
+  <li><i>Jag gillar <b>inte</b> skräckfilmer.</i> (Je n’aime pas les films d’horreur.)</li>
+  <li><i>Jag tycker <b>inte om</b> fotboll.</i> (Je n’aime pas le football.)</li>
+  <li><i>Hon gillar <b>inte</b> att dansa.</i> (Elle n’aime pas danser.)</li>
+</ul>
+<p>Remarque : « skräckfilmer » est un pluriel (en skräckfilm → skräckfilmer). On peut aussi dire « jag gillar inte skräckfilm » (singulier indéfini) — les deux sont corrects pour parler en général.</p>`
+    },
+    {
+      title: 'Poser des questions sur les loisirs',
+      html: `
+<p>Quelques questions utiles pour parler de ses hobbies :</p>
+<table class="vocab-table">
+  <thead><tr><th>Question</th><th>Réponse type</th></tr></thead>
+  <tbody>
+    <tr><td><b>Vad gillar du att göra?</b> (Qu’aimes-tu faire ?)</td><td><i>Jag gillar att simma och läsa.</i></td></tr>
+    <tr><td><b>Vad är din hobby?</b> (Quelle est ton hobby ?)</td><td><i>Min hobby är fotboll.</i></td></tr>
+    <tr><td><b>Tycker du om film?</b> (Aimes-tu les films ?)</td><td><i>Ja, jag tycker om komedier.</i></td></tr>
+    <tr><td><b>Spelar du något instrument?</b> (Joues-tu d’un instrument ?)</td><td><i>Ja, jag spelar gitarr.</i></td></tr>
+  </tbody>
+</table>
+<p>Et pour répondre à « Vad gör du du på fritiden ? » (Qu’est-ce que tu fais pendant ton temps libre ?) : <i>Jag lyssnar på musik och ser på tv.</i> (J’écoute de la musique et je regarde la télé.)</p>`
+    },
+    {
+      title: 'Les adjectifs de jugement : roligt, tråkigt, intressant',
+      html: `
+<p>Pour donner ton avis sur quelque chose, utilise <b>det är + adjectif</b>. Attention : avec « det » (pronom neutre), l’adjectif prend toujours <b>-t</b> :</p>
+<ul>
+  <li><i><b>Det är roligt</b> att simma.</i> (C’est amusant de nager.)</li>
+  <li><i><b>Det är tråkigt</b> att vänta.</i> (C’est ennuyeux d’attendre.)</li>
+  <li><i><b>Det är intressant</b> att läsa om Sverige.</i> (C’est intéressant de lire sur la Suède.)</li>
+  <li><i><b>Det är lätt</b> / <b>Det är svårt</b>.</i> (C’est facile / C’est difficile.)</li>
+</ul>
+<p>Mais si tu décris un nom précis, l’adjectif s’accorde comme d’habitude : <i>Filmen är <b>rolig</b>.</i> (Le film est amusant.) / <i>Boken är <b>intressant</b>.</i> (Le livre est intéressant — en-word, base) / <i>Spelet är <b>roligt</b>.</i> (Le jeu est amusant — ett-word, +t).</p>`
     }
   ],
 
   exercises: [
     {
-      id: 'm5-1', type: 'qcm',
-      prompt: 'Det här ___ min mamma.',
-      options: ['är', 'har', 'finns', 'vara'],
+      id: 'm05-1', type: 'qcm',
+      prompt: 'Comment dire « J’aime nager » ?',
+      options: ['Jag gillar att simma.', 'Jag tycker att simma.', 'Jag gillar simma.', 'Jag tycker simma.'],
       answer: 0,
-      speakText: 'Det här är min mamma.',
-      explain: '« Det här är… » = voici… / c’est… (pour présenter quelqu’un).'
+      speakText: 'Jag gillar att simma.',
+      explain: '« gillar att » + infinitif : « Jag gillar att simma ». Ne pas oublier « att » devant l’infinitif avec « gilla ».'
     },
     {
-      id: 'm5-2', type: 'qcm',
-      prompt: 'Jag har ___ hus. (ma / mon, avec ett hus)',
-      options: ['mitt', 'min', 'hennes', 'din'],
+      id: 'm05-2', type: 'qcm',
+      prompt: 'Complète : « Jag tycker ___ fotboll. » (j’aime le football)',
+      options: ['att', 'om', 'på', 'til'],
+      answer: 1,
+      speakText: 'Jag tycker om fotboll.',
+      explain: '« tycka om » + nom : « Jag tycker om fotboll ». « om » fait partie du verbe, on ne peut pas l’omettre.'
+    },
+    {
+      id: 'm05-3', type: 'qcm',
+      prompt: 'Quelle forme correcte pour « un jeu romantique » (ett spel) ?',
+      options: ['en romantisk spel', 'ett romantiskt spel', 'ett romantisk spel', 'en romantiskt spel'],
+      answer: 1,
+      speakText: 'Ett romantiskt spel.',
+      explain: '« spel » est un mot en ett → adjectif +t : « ett romantiskt spel ». « film » (en) → « en romantisk film ».'
+    },
+    {
+      id: 'm05-4', type: 'qcm',
+      prompt: 'Comment dire « Je regarde un film » ?',
+      options: ['Jag ser en film.', 'Jag tittar en film.', 'Jag ser til en film.', 'Jag ser på en film.'],
+      answer: 3,
+      speakText: 'Jag ser på en film.',
+      explain: '« se på » = regarder, avec la préposition « på » après le verbe : « Jag ser på en film ».'
+    },
+    {
+      id: 'm05-5', type: 'qcm',
+      prompt: 'Quelle traduction pour « Elle n’aime pas danser » ?',
+      options: ['Hon tycker inte dansa.', 'Hon gillar att inte dansa.', 'Hon gillar inte att dansa.', 'Hon inte gillar dansa.'],
+      answer: 2,
+      speakText: 'Hon gillar inte att dansa.',
+      explain: 'Négation : « inte » après le verbe conjugué « gillar », puis « att dansa ». « Hon gillar inte att dansa ».'
+    },
+    {
+      id: 'm05-6', type: 'qcm',
+      prompt: 'Complète : « Jag lyssnar ___ musik i bilen. »',
+      options: ['til', 'att', 'på', 'om'],
+      answer: 2,
+      speakText: 'Jag lyssnar på musik i bilen.',
+      explain: '« lyssna på » = écouter, préposition figée « på » : « Jag lyssnar på musik ».'
+    },
+    {
+      id: 'm05-7', type: 'qcm',
+      prompt: 'Quelle phrase est correcte ?',
+      options: ['Det är rolig att simma.', 'Det är roliga att simma.', 'Det är roligast att simma.', 'Det är roligt att simma.'],
+      answer: 3,
+      speakText: 'Det är roligt att simma.',
+      explain: 'Avec « det » (situation impersonnelle), l’adjectif prend toujours -t : « Det är roligt att simma ».'
+    },
+    {
+      id: 'm05-8', type: 'qcm',
+      prompt: 'Comment dire « Quelle est ton hobby ? » ?',
+      options: ['Vilken hobby du har?', 'Hur hobby du?', 'Vad är din hobby?', 'Vad heter din hobby?'],
+      answer: 2,
+      explain: '« Vad är din hobby ? » = Quelle est ton hobby ? On peut aussi dire « Vad gillar du att göra ? » (Qu’aimes-tu faire ?).'
+    },
+    {
+      id: 'm05-9', type: 'match',
+      prompt: 'Associe les activités et leur traduction.',
+      pairs: [
+        ['att simma', 'nager'],
+        ['att cykla', 'faire du vélo'],
+        ['att dansa', 'danser'],
+        ['att sjunga', 'chanter'],
+        ['att spela gitarr', 'jouer de la guitare'],
+        ['att läsa', 'lire']
+      ]
+    },
+    {
+      id: 'm05-10', type: 'match',
+      prompt: 'Associe les mots et leur traduction.',
+      pairs: [
+        ['en film', 'un film'],
+        ['en konsert', 'un concert'],
+        ['en skräckfilm', 'un film d’horreur'],
+        ['en komedi', 'une comédie'],
+        ['en match', 'un match'],
+        ['ett spel', 'un jeu']
+      ]
+    },
+    {
+      id: 'm05-11', type: 'match',
+      prompt: 'Associe les adjectifs et leur traduction.',
+      pairs: [
+        ['rolig', 'amusant'],
+        ['tråkig', 'ennuyeux'],
+        ['intressant', 'intéressant'],
+        ['romantisk', 'romantique'],
+        ['svår', 'difficile'],
+        ['lätt', 'facile']
+      ]
+    },
+    {
+      id: 'm05-12', type: 'match',
+      prompt: 'Associe les verbes et leur construction.',
+      pairs: [
+        ['gillar att', '+ infinitif'],
+        ['tycker om', '+ nom'],
+        ['ser på', '+ nom (regarder)'],
+        ['lyssnar på', '+ nom (écouter)'],
+        ['spelar', '+ instrument (sans préposition)'],
+        ['läser', '+ nom (sans préposition)']
+      ]
+    },
+    {
+      id: 'm05-13', type: 'fill',
+      prompt: 'Complète : « Jag gillar ___ simma. »',
+      word: 'att',
+      bank: ['att', 'om', 'på', 'til'],
+      explain: '« gillar att » + infinitif : « Jag gillar att simma » (J’aime nager).'
+    },
+    {
+      id: 'm05-14', type: 'fill',
+      prompt: 'Complète : « Jag tycker ___ fotboll. » (j’aime le football)',
+      word: 'om',
+      bank: ['om', 'att', 'på', 'for'],
+      explain: '« tycker om » + nom : « Jag tycker om fotboll ». « om » est inséparable du verbe.'
+    },
+    {
+      id: 'm05-15', type: 'fill',
+      prompt: 'Complète : « Vi lyssnar ___ musik. »',
+      word: 'på',
+      bank: ['på', 'att', 'om', 'til'],
+      explain: '« lyssna på » = écouter, préposition figée « på » : « Vi lyssnar på musik ».'
+    },
+    {
+      id: 'm05-16', type: 'fill',
+      prompt: 'Complète : « Det är ___ (rolig) att dansa. »',
+      word: 'roligt',
+      bank: ['roligt', 'rolig', 'roliga', 'roligare'],
+      explain: 'Avec « det » (situation impersonnelle), l’adjectif prend -t : « Det är roligt att dansa » (C’est amusant de danser).'
+    },
+    {
+      id: 'm05-17', type: 'listen',
+      prompt: 'Écoute et choisis la phrase entendue.',
+      sentence: 'Jag gillar att lyssna på musik.',
+      options: [
+        'Jag gillar att lyssna på musik.',
+        'Jag gillar att lyssna til musik.',
+        'Jag tycker att lyssna på musik.',
+        'Jag gillar lyssna på musik.'
+      ],
       answer: 0,
-      speakText: 'Jag har mitt hus.',
-      explain: '« Hus » est un nom ett- → possessif « mitt » (comme « mitt barn »).'
+      explain: '« gillar att » + « lyssna på musik » (écouter de la musique). La préposition « på » est obligatoire après « lyssna ».'
     },
     {
-      id: 'm5-3', type: 'qcm',
-      prompt: '___ mamma bor i Paris. (Sa, côté féminin)',
-      options: ['Hennes', 'Hans', 'Honnes', 'Hemma'],
+      id: 'm05-18', type: 'listen',
+      prompt: 'Écoute et choisis la phrase entendue.',
+      sentence: 'Vi tycker om att se på film på fredag.',
+      options: [
+        'Vi tycker om att se film på fredag.',
+        'Vi gillar om att se på film på fredag.',
+        'Vi tycker om att se på film på fredag.',
+        'Vi tycker att se på film på fredag.'
+      ],
+      answer: 2,
+      explain: '« tycker om att se på film » — « tycka om » + « att » + infinitif, et « se på » avec sa préposition « på ».'
+    },
+    {
+      id: 'm05-19', type: 'listen',
+      prompt: 'Écoute et choisis la phrase entendue.',
+      sentence: 'Hon spelar gitarr och sjunger.',
+      options: [
+        'Hon spelar gitarr och sjunger.',
+        'Hon spelar på gitarr och sjunger.',
+        'Hon spelar gitarr och sjunga.',
+        'Hon spelar til gitarr och sjunger.'
+      ],
       answer: 0,
-      speakText: 'Hennes mamma bor i Paris.',
-      explain: '« Hennes » = sa (à elle). « Hans » = sa (à lui). Les deux se prononcent pareil !'
+      explain: '« spela gitarr » (jouer de la guitare) sans préposition, et « sjunga » (chanter) à l’infinitif après « och ».'
     },
     {
-      id: 'm5-4', type: 'qcm',
-      prompt: 'Jag bor hemma ___ min mamma.',
-      options: ['hos', 'i', 'till', 'på'],
-      answer: 0,
-      speakText: 'Jag bor hemma hos min mamma.',
-      explain: '« Hemma hos » + nom = chez. « Jag bor hemma hos min mamma » = j’habite chez ma maman.'
+      id: 'm05-20', type: 'listen',
+      prompt: 'Écoute et choisis la phrase entendue.',
+      sentence: 'Filmen är jätterolig men boken är tråkig.',
+      options: [
+        'Filmen är jätteroligt men boken är tråkig.',
+        'Filmen är jätterolig men boken är tråkig.',
+        'Filmen är rolig men boken är tråkigt.',
+        'Filmen är jätterolig men boken är tråket.'
+      ],
+      answer: 1,
+      explain: '«Filmen» (en) → « rolig » (base) ; « boken » (en) → « tråkig » (base). Les deux sont des mots en en, donc adjectifs sans suffixe.'
     },
     {
-      id: 'm5-5', type: 'qcm',
-      prompt: 'Vi har två ___. (enfants, pluriel de ett barn)',
-      options: ['barn', 'barnen', 'ett barn', 'barna'],
-      answer: 0,
-      speakText: 'Vi har två barn.',
-      explain: '« Barn » est invariable au pluriel. Avec un nombre, pas d’article : « två barn ».'
+      id: 'm05-21', type: 'dictee',
+      prompt: 'Écoute et écris le mot : « skräckfilm » (10 lettres).',
+      text: 'skräckfilm',
+      explain: 'S-K-RÄ-C-K-F-I-L-M — « skräckfilm » (film d’horreur). Attention : « ä » et le k dur après r (skräck, pas « skrck »).'
     },
     {
-      id: 'm5-6', type: 'qcm',
-      prompt: 'Jag har två ___. (voisins, pluriel de en granne)',
-      options: ['grannar', 'granen', 'grannorna', 'granne'],
-      answer: 0,
-      speakText: 'Jag har två grannar.',
-      explain: '« Granne » → « grannar » au pluriel (-e devient -ar, comme en français « voisin » → « voisins »).'
+      id: 'm05-22', type: 'dictee',
+      prompt: 'Écoute et écris la phrase : « Jag gillar att simma. » (5 mots)',
+      text: 'Jag gillar att simma.',
+      explain: '« Jag gillar att simma » — « gillar att » + infinitif. N’oublie pas « att » devant « simma ».'
     },
     {
-      id: 'm5-7', type: 'fill',
-      prompt: 'Det här är ___ bror. Han heter Lars.',
-      word: 'min',
-      bank: ['min', 'mitt', 'hans', 'hennes'],
-      explain: '« Bror » est un nom en- → « min bror » (mon frère).'
+      id: 'm05-23', type: 'dictee',
+      prompt: 'Écoute et écris la phrase : « Vi lyssnar på musik. » (5 mots)',
+      text: 'Vi lyssnar på musik.',
+      accept: ['Vi lyssnar pa musik.'],
+      explain: '« Vi lyssnar på musik » — « lyssna på » avec la préposition figée « på ». Attention à l’orthographe de « musik » (k final, pas « musiq »).'
     },
     {
-      id: 'm5-8', type: 'fill',
-      prompt: 'Hennes ___ heter Sara.',
-      word: 'syster',
-      bank: ['syster', 'bror', 'son', 'dotter'],
-      explain: '« Syster » = sœur. « Hennes syster » = sa sœur.'
+      id: 'm05-24', type: 'translate',
+      fr: 'J’aime écouter de la musique.',
+      answer: 'Jag gillar att lyssna på musik.',
+      accept: ['Jag tycker om att lyssna på musik.'],
+      speakText: 'Jag gillar att lyssna på musik.',
+      explain: '« gillar att » + infinitif, et « lyssna på musik » avec la préposition « på ».'
     },
     {
-      id: 'm5-9', type: 'fill',
-      prompt: 'Jag bor ___ en liten lägenhet.',
-      word: 'i',
-      bank: ['i', 'på', 'till', 'hos'],
-      explain: '« I » = dans : « bor i en lägenhet » = habiter dans un appartement.'
+      id: 'm05-25', type: 'translate',
+      fr: 'Elle n’aime pas les films d’horreur.',
+      answer: 'Hon gillar inte skräckfilmer.',
+      accept: ['Hon gillar inte skräckfilm.', 'Hon tycker inte om skräckfilmer.'],
+      speakText: 'Hon gillar inte skräckfilmer.',
+      explain: 'Négation : « inte » après « gillar ». Pluriel de « en skräckfilm » : « skräckfilmer ».'
     },
     {
-      id: 'm5-10', type: 'fill',
-      prompt: 'Min granne bor ___ huset.',
-      word: 'bredvid',
-      bank: ['bredvid', 'bakom', 'under', 'i'],
-      explain: '« Bredvid » = à côté de. (Attention : « bakom » = derrière, « under » = sous.)'
+      id: 'm05-26', type: 'translate',
+      fr: 'Nous regardons un film comique ce soir.',
+      answer: 'Vi ser på en komedi i kväll.',
+      accept: ['Vi ser på en komedifilm i kväll.', 'Vi tittar på en komedi i kväll.'],
+      speakText: 'Vi ser på en komedi i kväll.',
+      explain: '« se på » + nom : « Vi ser på en komedi ». « i kväll » = ce soir, sans préposition.'
     },
     {
-      id: 'm5-11', type: 'match',
-      prompt: 'Associe chaque mot de famille à sa traduction.',
-      pairs: [['mamma', 'maman'], ['pappa', 'papa'], ['bror', 'frère'], ['syster', 'sœur'], ['son', 'fils'], ['dotter', 'fille']]
-    },
-    {
-      id: 'm5-12', type: 'match',
-      prompt: 'Associe chaque pièce à sa traduction.',
-      pairs: [['sovrum', 'chambre'], ['badrum', 'salle de bain'], ['trädgård', 'jardin'], ['källare', 'cave'], ['garage', 'garage']]
-    },
-    {
-      id: 'm5-13', type: 'listen',
-      prompt: 'Que dit la personne ?',
-      sentence: 'Det här är min mamma och min bror.',
-      options: ['Voici ma maman et mon frère.', 'Voici mon papa et ma sœur.', 'Ma maman et mon frère sont ici.', 'Voici mon papa et mon frère.'],
-      answer: 0,
-      explain: '« Det här är… » = voici…'
-    },
-    {
-      id: 'm5-14', type: 'listen',
-      prompt: 'Que dit la personne ?',
-      sentence: 'Jag bor hemma hos min farmor.',
-      options: ['J’habite chez ma grand-mère (côté père).', 'J’habite chez ma grand-mère (côté mère).', 'J’habite dans la ferme.', 'Ma grand-mère habite chez moi.'],
-      answer: 0,
-      explain: '« Farmor » = grand-mère du côté du père (far + mor). « Mormor » serait côté mère.'
-    },
-    {
-      id: 'm5-15', type: 'dictee',
-      prompt: 'Écoute et écris le mot (4 lettres).',
-      text: 'bror',
-      explain: 'B-R-O-R : « bror » (frère).'
-    },
-    {
-      id: 'm5-16', type: 'dictee',
-      prompt: 'Écoute et écris le mot (6 lettres).',
-      text: 'syster',
-      explain: 'S-Y-S-T-E-R : « syster » (sœur).'
-    },
-    {
-      id: 'm5-17', type: 'dictee',
-      prompt: 'Écoute et écris le mot (6 lettres).',
-      text: 'mormor',
-      explain: 'M-O-R-M-O-R : « mormor » (grand-mère, côté mère).'
-    },
-    {
-      id: 'm5-18', type: 'dictee',
-      prompt: 'Écoute et écris le mot (5 lettres).',
-      text: 'hemma',
-      explain: 'H-E-M-M-A : « hemma » (à la maison / chez soi).'
-    },
-    {
-      id: 'm5-19', type: 'translate',
-      fr: 'Voici ma sœur. Elle s’appelle Anna.',
-      answer: 'Det här är min syster. Hon heter Anna.',
-      accept: ['Det här är min syster. Hon heter Anna.'],
-      speakText: 'Det här är min syster. Hon heter Anna.',
-      explain: '« Det här är… » pour présenter, « hon heter » = elle s’appelle.'
-    },
-    {
-      id: 'm5-20', type: 'translate',
-      fr: 'Nos parents habitent à Stockholm.',
-      answer: 'Våra föräldrar bor i Stockholm.',
-      accept: ['Våra föräldrar bor i Stockholm.'],
-      speakText: 'Våra föräldrar bor i Stockholm.',
-      explain: '« Våra » = nos (pluriel de vår). « Föräldrar » = parents (déjà au pluriel).'
-    },
-    {
-      id: 'm5-21', type: 'translate',
-      fr: 'J’habite chez mon petit ami.',
-      answer: 'Jag bor hemma hos min pojkvän.',
-      accept: ['Jag bor hemma hos min pojkvän.'],
-      speakText: 'Jag bor hemma hos min pojkvän.',
-      explain: '« Hemma hos » + possessif : « bor hemma hos min pojkvän » = habite chez mon petit ami.'
+      id: 'm05-27', type: 'translate',
+      fr: 'Est-ce que le jeu est intéressant ? Oui, il est très amusant.',
+      answer: 'Är spelet intressant? Ja, det är jätteroligt.',
+      accept: ['Ar spelet intressant? Ja, det ar jatteroligt.', 'Är spelet intressant Ja, det är jätteroligt.'],
+      speakText: 'Är spelet intressant? Ja, det är jätteroligt.',
+      explain: '« ett spel » → défini « spelet ». Question : verbe en tête (« Är spelet…? »). Après « det » (impersonnel), l’adjectif prend -t : « jätteroligt ».'
     }
   ]
 };

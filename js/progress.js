@@ -2,7 +2,7 @@
    progress.js — suivi de progression (localStorage)
    ============================================================ */
 const Progress = {
-  KEY: 'suedois-progress-v1',
+  KEY: 'suedois-progress-v2', /* v2 : restructuration suivant la progression Rivstart A1+A2 */
   data: null,
 
   load() {

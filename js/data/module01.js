@@ -1,242 +1,371 @@
 /* ============================================================
-   Module 1 — Les bases : salutations, pronoms, nombres
+   Module 01 — Salutations & présentation (Kapitel 1)
    ============================================================ */
 window.Module01 = {
   id: '1',
-  title: 'Les bases',
-  intro: 'Saluer, se présenter, compter. Ce sont les briques de toutes tes premières conversations en suédois.',
+  title: 'Salutations & présentation',
+  intro: 'Premier contact : saluer, se présenter, dire d’où l’on vient et ce qu’on fait. L’équivalent du Kapitel 1 de Rivstart A1+A2.',
 
   vocab: [
+    { sv: 'hej', fr: 'salut' },
     { sv: 'god morgon', fr: 'bonjour (le matin)' },
-    { sv: 'god dag', fr: 'bonjour (la journée)' },
     { sv: 'god kväll', fr: 'bonsoir' },
     { sv: 'god natt', fr: 'bonne nuit' },
     { sv: 'tack så mycket', fr: 'merci beaucoup' },
-    { sv: 'välkommen', fr: 'bienvenue' },
-    { sv: 'förlåt', fr: 'pardon / excusez-moi' },
-    { sv: 'ursäkta', fr: 'excusez-moi (pour passer)' },
-    { sv: 'hur mår du?', fr: 'comment vas-tu ?' },
-    { sv: 'jag mår bra', fr: 'je vais bien' },
+    { sv: 'varsågod', fr: 'de rien, je t’en prie' },
+    { sv: 'ursäkta', fr: 'excusez-moi (pour attirer l’attention)' },
+    { sv: 'förlåt', fr: 'pardon (s’excuser)' },
     { sv: 'hej då', fr: 'au revoir' },
-    { sv: 'vi ses', fr: 'à bientôt' },
-    { sv: 'namn', fr: 'un nom' },
-    { sv: 'fransk', fr: 'français' },
+    { sv: 'vi ses', fr: 'à bientôt (on se voit)' },
+    { sv: 'välkommen', fr: 'bienvenue' },
+    { sv: 'namn', fr: 'nom' },
+    { sv: 'heter', fr: 's’appeler (heter)' },
+    { sv: 'kommer från', fr: 'venir de (komma från)' },
+    { sv: 'bor i', fr: 'habiter à (bo i)' },
+    { sv: 'talar', fr: 'parle (talar)' },
+    { sv: 'svenska', fr: 'le suédois (la langue)' },
     { sv: 'franska', fr: 'le français (la langue)' },
-    { sv: 'land', fr: 'un pays' },
-    { sv: 'stora', fr: 'grand' },
-    { sv: 'lilla', fr: 'petit' },
-    { sv: 'en', fr: 'un / une (commun)' },
-    { sv: 'ett', fr: 'un / une (neutre)' },
-    { sv: 'ett år', fr: 'un an' },
-    { sv: 'noll', fr: 'zéro' },
-    { sv: 'en (1)', fr: 'un / une' },
-    { sv: 'två', fr: 'deux' },
-    { sv: 'tre', fr: 'trois' },
-    { sv: 'fyra', fr: 'quatre' },
-    { sv: 'fem', fr: 'cinq' },
-    { sv: 'sex', fr: 'six' },
-    { sv: 'sju', fr: 'sept' },
-    { sv: 'åtta', fr: 'huit' },
-    { sv: 'nio', fr: 'neuf' },
-    { sv: 'tio', fr: 'dix' }
+    { sv: 'engelska', fr: 'l’anglais (la langue)' },
+    { sv: 'Sverige', fr: 'la Suède' },
+    { sv: 'Frankrike', fr: 'la France' },
+    { sv: 'Turkiet', fr: 'la Turquie' },
+    { sv: 'Brasilien', fr: 'le Brésil' },
+    { sv: 'Japan', fr: 'le Japon' },
+    { sv: 'lärare', fr: 'enseignant(e)' },
+    { sv: 'läkare', fr: 'médecin' },
   ],
 
   grammar: [
     {
-      title: 'Se présenter',
+      title: 'Saluer et prendre congé',
       html: `
-<p>La structure de base : <b>Jag heter + prénom</b> (« je m’appelle »).</p>
-<ul>
-  <li><i>Jag heter Marie.</i> — Je m’appelle Marie.</li>
-  <li><i>Vad heter du?</i> — Comment t’appelles-tu ?</li>
-  <li><i>Jag kommer från Frankrike.</i> — Je viens de France.</li>
-  <li><i>Jag bor i Paris.</i> — J’habite à Paris.</li>
-</ul>
-<p><b>Heter</b> (s’appeler) est un des verbes les plus utiles : il se conjugue <b>sans terminaison</b> au présent, comme tous les verbes suédois (on y revient au module 3).</p>`
+  <p>Les salutations de base, selon le moment de la journée :</p>
+  <table class="vocab-table">
+    <thead><tr><th>Suédois</th><th>Français</th><th>Quand ?</th></tr></thead>
+    <tbody>
+      <tr><td><b>Hej!</b></td><td>salut</td><td>tout le moment, familier</td></tr>
+      <tr><td><b>God morgon!</b></td><td>bonjour</td><td>le matin</td></tr>
+      <tr><td><b>God kväll!</b></td><td>bonsoir</td><td>le soir</td></tr>
+      <tr><td><b>God natt!</b></td><td>bonne nuit</td><td>avant de dormir</td></tr>
+      <tr><td><b>Hej då!</b></td><td>au revoir</td><td>en partant</td></tr>
+      <tr><td><b>Vi ses!</b></td><td>à bientôt !</td><td>congé amical</td></tr>
+    </tbody>
+  </table>
+  <p>Les formules polies : <em>tack</em> (merci), <em>tack så mycket</em> (merci beaucoup), <em>varsågod</em> (de rien), <em>ursäkta</em> (excusez-moi, pour attirer l’attention ou passer), <em>förlåt</em> (pardon, pour s’excuser), <em>välkommen</em> (bienvenue).</p>`
     },
     {
-      title: 'Les pronoms personnels',
+      title: 'Se présenter : heter',
       html: `
-<table class="vocab-table">
-  <thead><tr><th>Suédois</th><th>Français</th><th>Exemple</th></tr></thead>
-  <tbody>
-    <tr><td><b>jag</b></td><td>je</td><td>Jag heter Marie.</td></tr>
-    <tr><td><b>du</b></td><td>tu</td><td>Du heter Henrik.</td></tr>
-    <tr><td><b>han</b></td><td>il</td><td>Han är fransk.</td></tr>
-    <tr><td><b>hon</b></td><td>elle</td><td>Hon är svensk.</td></tr>
-    <tr><td><b>vi</b></td><td>nous</td><td>Vi är vänner.</td></tr>
-    <tr><td><b>ni</b></td><td>vous (pluriel)</td><td>Ni är från Paris.</td></tr>
-    <tr><td><b>de</b></td><td>ils / elles</td><td>De bor i Stockholm.</td></tr>
-  </tbody>
-</table>
-<p>Particularité : <b>« vous » de politesse n’existe pas vraiment</b> — on dit <i>du</i> à tout le monde (famille, amis, collègues, inconnus). La forme <i>ni</i> sert uniquement pour le pluriel.</p>`
+  <p>Le verbe <strong>heter</strong> (s’appeler) est invariable : il ne prend JAMAIS de terminaison, quelle que soit la personne :</p>
+  <ul>
+    <li><em>Jag heter Marie.</em> (Je m’appelle Marie.)</li>
+    <li><em>Vad heter du?</em> (Comment t’appelles-tu ?)</li>
+    <li><em>Han heter Erik.</em> (Il s’appelle Erik.)</li>
+  </ul>
+  <p>Pour compléter sa présentation :</p>
+  <ul>
+    <li><em>Jag kommer från Frankrike.</em> (Je viens de France.)</li>
+    <li><em>Jag bor i Paris.</em> (J’habite à Paris.)</li>
+    <li><em>Jag är lärare.</em> (Je suis enseignant.)</li>
+  </ul>
+  <p>💡 En arrivant quelque part, on dit : <em>Trevligt att träffas!</em> (Ravi de vous rencontrer !)</p>`
     },
     {
-      title: 'Compter de 0 à 100',
+      title: 'Les mots interrogatifs',
       html: `
-<p>De 0 à 10 : <i>noll, en, två, tre, fyra, fem, sex, sju, åtta, nio, tio</i>.</p>
-<p>De 11 à 19, la plupart ajoutent le mot « -ton » (un) au chiffre, avec quelques formes irrégulières :</p>
-<ul>
-  <li>11 <i>elva</i>, 12 <i>tolv</i>, 13 <i>trettio</i>, 14 <i>fjorton</i>, 15 <i>femton</i>, 16 <i>sextio</i>, 17 <i>sjutton</i>, 18 <i>arton</i>, 19 <i>nitton</i>.</li>
-</ul>
-<p>Les dizaines : 20 <i>tvåttio</i>, 30 <i>trettio</i>, 40 <i>fyrtio</i>, 50 <i>femtio</i>, 60 <i>sextio</i>, 70 <i>sjutio</i>, 80 <i>åttio</i>, 90 <i>nittio</i>, 100 <i>etthundra</i>.</p>
-<p>Les nombres composés se lisent <b>de la gauche vers la droite</b> : 34 = <i>trettiofyra</i> (« trente-quatre »), 102 = <i>etthundra två</i>.</p>`
+  <table class="vocab-table">
+    <thead><tr><th>Mot</th><th>Français</th><th>Exemple</th></tr></thead>
+    <tbody>
+      <tr><td><b>vad</b></td><td>que, quoi</td><td>Vad heter du?</td></tr>
+      <tr><td><b>vem</b></td><td>qui</td><td>Vem är du?</td></tr>
+      <tr><td><b>var</b></td><td>où (position)</td><td>Var bor du?</td></tr>
+      <tr><td><b>vart</b></td><td>où (direction)</td><td>Vart åker du?</td></tr>
+      <tr><td><b>hur</b></td><td>comment</td><td>Hur mår du?</td></tr>
+      <tr><td><b>när</b></td><td>quand</td><td>När kommer du?</td></tr>
+      <tr><td><b>varför</b></td><td>pourquoi</td><td>Varför lär du dig svenska?</td></tr>
+    </tbody>
+  </table>
+  <p>⚠️ Ne confonds pas <strong>var</strong> (où l’on est) et <strong>vart</strong> (où l’on va). Et « var » est aussi le passé de « vara » (être) !</p>`
     },
     {
-      title: 'Questions de base',
+      title: 'Ordre des mots : phrase vs question',
       html: `
-<p>Le suédois forme les questions de deux façons :</p>
-<ul>
-  <li><b>mot interrogatif</b> en tête : <i>Vad heter du? Hur mår du? Var bor du?</i></li>
-  <li><b>verbe en tête</b> (sans mot interrogatif) : <i>Är du fransk?</i> (Es-tu français ?) → le verbe <i>är</i> passe avant le sujet.</li>
-</ul>
-<p>Réponses courtes : <i>Ja, jag är det.</i> / <i>Nej, jag är inte det.</i> (Oui, je le suis. / Non, je ne le suis pas.)</p>`
-    }
+  <p>En suédois, le verbe se place en <strong>2ᵉ position</strong> dans une phrase affirmative (règle du V2) :</p>
+  <ul>
+    <li><em>Jag bor i Stockholm.</em> (1ᵉʳ : jag — 2ᵉ : bor)</li>
+    <li><em>Idag bor jag i Stockholm.</em> (même règle : le verbe reste 2ᵉ !)</li>
+  </ul>
+  <p>Deux types de questions :</p>
+  <ul>
+    <li><b>Mot interrogatif en tête</b> : <em>Vad heter du? Var kommer du från? Hur mår du?</em></li>
+    <li><b>Oui/non : verbe en 1ʳᵉ position</b> : <em>Är du svensk? Bor du i Paris? Talar du franska?</em></li>
+  </ul>
+  <p>Négation : <strong>inte</strong> après le verbe : <em>Jag bor <strong>inte</strong> i Paris.</em></p>`
+    },
+    {
+      title: 'Nationalités et langues',
+      html: `
+  <p>Deux mots à ne pas confondre :</p>
+  <ul>
+    <li>La <strong>nationalité</strong> = adjectif : <em>Jag är <strong>fransk</strong>.</em> (je suis français)</li>
+    <li>La <strong>langue</strong> = nom en -a : <em>Jag talar <strong>franska</strong>.</em> (je parle français)</li>
+  </ul>
+  <table class="vocab-table">
+    <thead><tr><th>Pays</th><th>Nationalité</th><th>Langue</th></tr></thead>
+    <tbody>
+      <tr><td>Sverige</td><td>svensk</td><td>svenska</td></tr>
+      <tr><td>Frankrike</td><td>fransk</td><td>franska</td></tr>
+      <tr><td>Tyskland</td><td>tysk</td><td>tyska</td></tr>
+      <tr><td>Spanien</td><td>spansk</td><td>spanska</td></tr>
+    </tbody>
+  </table>
+  <p>⚠️ Contrairement au français, <strong>pas de majuscule</strong> en suédois pour les langues et nationalités : <em>svenska, fransk</em>. Les pays, eux, prennent une majuscule : <em>Sverige, Frankrike</em>.</p>`
+    },
+    {
+      title: 'Les métiers sans article',
+      html: `
+  <p>Pour dire son métier, on n’emploie PAS d’article — comme en français :</p>
+  <ul>
+    <li><em>Jag är <strong>lärare</strong>.</em> (Je suis enseignant.) — PAS « en lärare »</li>
+    <li><em>Hon är <strong>läkare</strong>.</em> (Elle est médecin.)</li>
+    <li><em>Vi är <strong>studenter</strong>.</em> (Nous sommes étudiants.)</li>
+  </ul>
+  <p>Pour demander : <em>Vad jobbar du med?</em> (Qu’est-ce que tu fais dans la vie ?) — ou <em>Vad är du?</em></p>
+  <p>Quelques métiers : <em>kock</em> (cuisinier), <em>polis</em> (policier), <em>sjuksköterska</em> (infirmier/ère), <em>ingenjör</em> (ingénieur), <em>servitör</em> (serveur).</p>`
+    },
   ],
 
   exercises: [
     {
       id: 'm1-1', type: 'qcm',
       prompt: 'Comment dit-on « bonjour » le matin ?',
-      options: ['god natt', 'god morgon', 'god kväll', 'hej då'],
-      answer: 1,
-      speakText: 'god morgon',
-      explain: '« God morgon » = bonjour (le matin). « God kväll » = bonsoir, « god natt » = bonne nuit.'
+      options: ['God natt', 'God kväll', 'God morgon', 'Hej då'],
+      answer: 2,
+      speakText: 'God morgon',
+      explain: '« God morgon » = bonjour le matin. « God kväll » = bonsoir, « god natt » = bonne nuit.',
     },
     {
       id: 'm1-2', type: 'qcm',
-      prompt: '« Hur mår du? » veut dire…',
-      options: ['Comment t’appelles-tu ?', 'Où habites-tu ?', 'Comment vas-tu ?', 'À bientôt ?'],
-      answer: 2,
-      speakText: 'Hur mår du?',
-      explain: '« Må bra » = aller bien. « Hur mår du? » = comment vas-tu ?'
+      prompt: '« Var kommer du från ? » veut dire…',
+      options: ['Où habites-tu ?', 'D’où viens-tu ?', 'Comment vas-tu ?', 'Que fais-tu ?'],
+      answer: 1,
+      speakText: 'Var kommer du från ?',
+      explain: 'komma från = venir de ; var = où. « Var kommer du från ? » = d’où viens-tu ?',
     },
     {
       id: 'm1-3', type: 'qcm',
-      prompt: '« Jag mår bra. » veut dire…',
-      options: ['je vais bien', 'je suis bien', 'je suis grande', 'je suis ici'],
+      prompt: 'Choisissez la phrase correcte : « Je suis français. »',
+      options: ['Jag är Frankrike.', 'Jag är en fransk.', 'Jag är fransk.', 'Jag är franska.'],
+      answer: 2,
+      explain: 'La nationalité = adjectif sans article : Jag är fransk. (franska = la langue ; Frankrike = le pays)',
+    },
+    {
+      id: 'm1-4', type: 'qcm',
+      prompt: 'Comment demander le nom de quelqu’un ?',
+      options: ['Vad heter du ?', 'Hur heter du ?', 'Vad är du ?', 'Vem heter du ?'],
       answer: 0,
-      speakText: 'Jag mår bra.',
-      explain: 'La réponse classique à « hur mår du? » est « jag mår bra » (+ « tack »).'
+      speakText: 'Vad heter du ?',
+      explain: 'Vad heter du ? — heter ne se conjugue pas et reste entre « vad » et « du ».',
     },
     {
-      id: 'm1-4', type: 'match',
-      prompt: 'Associe chaque pronom à sa traduction.',
-      pairs: [['jag', 'je'], ['du', 'tu'], ['han', 'il'], ['hon', 'elle'], ['vi', 'nous'], ['de', 'ils / elles']]
-    },
-    {
-      id: 'm1-5', type: 'match',
-      prompt: 'Associe chaque chiffre à son écriture.',
-      pairs: [['noll', '0'], ['två', '2'], ['sju', '7'], ['åtta', '8'], ['tio', '10']]
-    },
-    {
-      id: 'm1-6', type: 'qcm', speakText: 'fem',
-      prompt: 'Quel chiffre entends-tu ?',
-      options: ['4', '5', '6', '15'],
+      id: 'm1-5', type: 'qcm',
+      prompt: 'Complétez : « Jag ___ från Japan. » (venir)',
+      options: ['bor', 'kommer', 'heter', 'talar'],
       answer: 1,
-      explain: '« Fem » = 5. Ne pas confondre avec « femtio » (50).'
+      explain: 'komma från = venir de : Jag kommer från Japan.',
     },
     {
-      id: 'm1-7', type: 'qcm', speakText: 'tvåttio',
-      prompt: 'Quel nombre entends-tu ?',
-      options: ['12', '20', '22', '102'],
-      answer: 1,
-      explain: '« Tvåttio » = 20 (« deux-dix »).'
+      id: 'm1-6', type: 'qcm',
+      prompt: 'Choisissez la phrase correcte : « Je parle suédois et français. »',
+      options: ['Jag talar svenska och franska.', 'Jag talar svensk och fransk.', 'Jag är svenska och franska.', 'Jag talar Sverige och Frankrike.'],
+      answer: 0,
+      speakText: 'Jag talar svenska och franska.',
+      explain: 'Les langues = des noms : svenska, franska. talar = parle.',
+    },
+    {
+      id: 'm1-7', type: 'qcm',
+      prompt: 'En Suède, pour dire « vous » (politesse), on utilise…',
+      options: ['ni', 'de', 'du', 'hon'],
+      answer: 2,
+      explain: 'On tutoie tout le monde : « du ». « ni » ne sert que pour le pluriel.',
     },
     {
       id: 'm1-8', type: 'qcm',
-      prompt: 'Comment écrit-on « 34 » en suédois ?',
-      options: ['fyrtiotre', 'trettiofyra', 'fyra-tre', 'trettio fyr'],
-      answer: 1,
-      explain: 'Dizaine + unité, écrit en un seul mot : « trettio » (30) + « fyra » (4) = trettiofyra.'
+      prompt: 'Que répond-on quand quelqu’un dit « varsågod » ?',
+      options: ['Ursäkta', 'Förlåt', 'Hej då', 'Tack'],
+      answer: 3,
+      explain: 'varsågod = de rien → on répond « tack » (merci).',
     },
     {
-      id: 'm1-9', type: 'fill',
-      prompt: 'Jag heter ___. (Marie)',
-      word: 'Marie',
-      bank: ['Marie', 'namn', 'land', 'fransk'],
-      explain: '« Jag heter Marie » = je m’appelle Marie.'
+      id: 'm1-9', type: 'match',
+      prompt: 'Associez les salutations.',
+      pairs: [
+        ['hej', 'salut'],
+        ['god morgon', 'bonjour (le matin)'],
+        ['god kväll', 'bonsoir'],
+        ['god natt', 'bonne nuit'],
+        ['hej då', 'au revoir'],
+      ],
     },
     {
-      id: 'm1-10', type: 'fill',
-      prompt: 'Vad heter ___.? (tu)',
+      id: 'm1-10', type: 'match',
+      prompt: 'Associez les pays.',
+      pairs: [
+        ['Sverige', 'la Suède'],
+        ['Frankrike', 'la France'],
+        ['Turkiet', 'la Turquie'],
+        ['Brasilien', 'le Brésil'],
+        ['Japan', 'le Japon'],
+      ],
+    },
+    {
+      id: 'm1-11', type: 'match',
+      prompt: 'Associez les langues.',
+      pairs: [
+        ['svenska', 'le suédois'],
+        ['franska', 'le français'],
+        ['engelska', 'l’anglais'],
+        ['tyska', 'l’allemand'],
+        ['spanska', 'l’espagnol'],
+      ],
+    },
+    {
+      id: 'm1-12', type: 'match',
+      prompt: 'Associez les métiers.',
+      pairs: [
+        ['lärare', 'enseignant(e)'],
+        ['läkare', 'médecin'],
+        ['kock', 'cuisinier'],
+        ['polis', 'policier'],
+        ['student', 'étudiant(e)'],
+      ],
+    },
+    {
+      id: 'm1-13', type: 'fill',
+      prompt: 'Complétez : Jag ___ i Stockholm. (habiter)',
+      word: 'bor',
+      bank: ['bor', 'kommer', 'heter', 'talar'],
+      explain: 'bo i + lieu = habiter à : Jag bor i Stockholm.',
+    },
+    {
+      id: 'm1-14', type: 'fill',
+      prompt: 'Complétez : Vad heter ___ ? (tu)',
       word: 'du',
-      bank: ['du', 'jag', 'vi', 'hon'],
-      explain: '« Vad heter du? » = comment t’appelles-tu ?'
+      bank: ['du', 'jag', 'ni', 'de'],
+      explain: 'Vad heter du ? = comment t’appelles-tu ?',
     },
     {
-      id: 'm1-11', type: 'fill',
-      prompt: 'Jag kommer från ___. (la France)',
-      word: 'Frankrike',
-      bank: ['Frankrike', 'Sverige', 'namn', 'ett år'],
-      explain: '« Frankrike » = la France (le pays), « franska » = le français (la langue).'
+      id: 'm1-15', type: 'fill',
+      prompt: 'Complétez : Jag talar svenska och ___. (anglais)',
+      word: 'engelska',
+      bank: ['engelska', 'Sverige', 'fransk', 'namn'],
+      explain: 'engelska = l’anglais (la langue). Les langues se disent sans article.',
     },
     {
-      id: 'm1-12', type: 'qcm',
-      prompt: 'En Suède, pour dire « vous » (politesse), on utilise…',
-      options: ['ni', 'du', 'hon', 'de'],
-      answer: 1,
-      explain: 'On tutoie tout le monde : « du ». « Ni » = vous pluriel.'
+      id: 'm1-16', type: 'fill',
+      prompt: 'Complétez : Hon ___ från Turkiet. (venir)',
+      word: 'kommer',
+      bank: ['kommer', 'bor', 'heter', 'är'],
+      explain: 'komma från = venir de : Hon kommer från Turkiet.',
     },
     {
-      id: 'm1-13', type: 'qcm',
-      prompt: '« Är du fransk? » — quelle est la bonne réponse NÉGATIVE ?',
-      options: ['Ja, jag är det.', 'Nej, jag är inte det.', 'Nej, jag är det.', 'Ja, jag inte är det.'],
-      answer: 1,
-      speakText: 'Är du fransk?',
-      explain: 'Négation : le « inte » se place APRÈS le verbe : « jag är INTE det ».'
-    },
-    {
-      id: 'm1-14', type: 'listen',
-      prompt: 'Que demande la personne ?',
-      sentence: 'Var bor du?',
-      options: ['Où habites-tu ?', 'Où vas-tu ?', 'Comment vas-tu ?', 'Qui es-tu ?'],
+      id: 'm1-17', type: 'listen',
+      prompt: 'Que dit la personne ?',
+      sentence: 'Hej! Jag heter Anna. Vad heter du?',
+      options: [
+        'Elle se présente et demande le nom de l’autre.',
+        'Elle demande l’heure.',
+        'Elle dit au revoir.',
+        'Elle parle de sa famille.',
+      ],
       answer: 0,
-      explain: '« Var bor du? » = où habites-tu ? (var = où, bor = habiter).'
+      explain: 'heter = s’appeler : « Jag heter Anna » = je m’appelle Anna.',
     },
     {
-      id: 'm1-15', type: 'listen',
-      prompt: 'Quel chiffre entends-tu ?',
-      sentence: 'femton',
-      options: ['5', '15', '50', '51'],
+      id: 'm1-18', type: 'listen',
+      prompt: 'Que dit la personne ?',
+      sentence: 'Jag kommer från Brasilien men jag bor i Sverige.',
+      options: [
+        'J’habite au Brésil et je viens de Suède.',
+        'Je suis brésilien et suédois.',
+        'Je viens du Brésil mais j’habite en Suède.',
+        'Je vais au Brésil demain.',
+      ],
+      answer: 2,
+      explain: 'kommer från = venir de ; bor i = habiter à.',
+    },
+    {
+      id: 'm1-19', type: 'listen',
+      prompt: 'Que dit la personne ?',
+      sentence: 'Hon talar franska, engelska och lite spanska.',
+      options: [
+        'Elle est française et anglaise.',
+        'Elle parle français, anglais et un peu espagnol.',
+        'Elle enseigne le suédois.',
+        'Elle vient d’Espagne.',
+      ],
       answer: 1,
-      explain: '« Femton » = 15.'
+      explain: 'talar = parle ; lite spanska = un peu espagnol.',
     },
     {
-      id: 'm1-16', type: 'dictee',
-      prompt: 'Écoute et écris le mot (4 lettres).',
-      text: 'namn',
-      explain: 'N-A-M-N : « nam » (un nom).'
+      id: 'm1-20', type: 'listen',
+      prompt: 'Que dit la personne ?',
+      sentence: 'Han är kock. Han jobbar på en restaurang.',
+      options: [
+        'Il est médecin. Il travaille à l’hôpital.',
+        'Il est enseignant. Il travaille à l’école.',
+        'Il est policier. Il travaille dans un commissariat.',
+        'Il est cuisinier. Il travaille dans un restaurant.',
+      ],
+      answer: 3,
+      explain: 'kock = cuisinier ; restaurang = restaurant.',
     },
     {
-      id: 'm1-17', type: 'dictee',
-      prompt: 'Écoute et écris le mot (6 lettres).',
-      text: 'fransk',
-      explain: 'F-R-A-N-S-K : « fran-shk » (français). Le SK se prononce « sh » + k.'
+      id: 'm1-21', type: 'dictee',
+      prompt: 'Dictée — écrivez la salutation du matin (2 mots).',
+      text: 'God morgon',
+      explain: 'G-O-D M-O-R-G-O-N : « god morgon » = bonjour le matin.',
     },
     {
-      id: 'm1-18', type: 'translate',
-      fr: 'Je m’appelle Louis.',
-      answer: 'Jag heter Louis.',
-      accept: ['Jag heter Louis.'],
-      speakText: 'Jag heter Louis.',
-      explain: '« Jag heter » + prénom.'
+      id: 'm1-22', type: 'dictee',
+      prompt: 'Dictée — écrivez la question (3 mots).',
+      text: 'Vad heter du?',
+      explain: 'V-A-D H-E-T-E-R D-U : « comment t’appelles-tu ? »',
     },
     {
-      id: 'm1-19', type: 'translate',
-      fr: 'Comment t’appelles-tu ?',
-      answer: 'Vad heter du?',
-      accept: ['Vad heter du?'],
-      speakText: 'Vad heter du?',
-      explain: '« Vad heter du? » — le verbe « heter » reste entre « vad » et « du ».'
+      id: 'm1-23', type: 'dictee',
+      prompt: 'Dictée — écrivez la phrase (4 mots).',
+      text: 'Jag kommer från Frankrike.',
+      explain: 'komma från = venir de ; Frankrike = la France.',
     },
     {
-      id: 'm1-20', type: 'translate',
-      fr: 'Je vais bien, merci !',
-      answer: 'Jag mår bra, tack.',
-      accept: ['Jag mår bra, tack.', 'Jag mår bra, tack så mycket.'],
-      speakText: 'Jag mår bra, tack.',
-      explain: '« Må bra » = aller bien.'
-    }
+      id: 'm1-24', type: 'translate',
+      fr: 'Je m’appelle Marie.',
+      answer: 'Jag heter Marie.',
+      accept: ['Jag heter Marie.'],
+      speakText: 'Jag heter Marie.',
+      explain: 'heter ne se conjugue pas : jag heter, du heter, han heter…',
+    },
+    {
+      id: 'm1-25', type: 'translate',
+      fr: 'D’où viens-tu ?',
+      answer: 'Var kommer du från ?',
+      accept: ['Var kommer du från?', 'Var kommer du ifrån?'],
+      explain: 'Var kommer du från ? = d’où viens-tu ?',
+    },
+    {
+      id: 'm1-26', type: 'translate',
+      fr: 'Je parle suédois et anglais.',
+      answer: 'Jag talar svenska och engelska.',
+      accept: ['Jag talar svenska och engelska.'],
+      explain: 'Les langues = noms sans article : svenska, engelska.',
+    },
+    {
+      id: 'm1-27', type: 'translate',
+      fr: 'Elle est étudiante. Elle habite à Paris.',
+      answer: 'Hon är student. Hon bor i Paris.',
+      accept: ['Hon är student. Hon bor i Paris.'],
+      explain: 'Pas d’article devant student ; bo i = habiter à.',
+    },
   ]
 };

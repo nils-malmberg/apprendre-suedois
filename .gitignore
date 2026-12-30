@@ -1,5 +1,6 @@
 # Matériel de référence (Rivstart : PDF/audio sous droits d'auteur) — jamais versionné.
-data/
+# Ancré à la racine (/data/) pour ne pas affecter js/data/ (contenu du site).
+/data/
 
 # Python
 __pycache__/

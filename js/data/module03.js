@@ -1,257 +1,379 @@
 /* ============================================================
-   Module 3 — Le présent : vara, ha, finnas et la négation
+   Module 03 — Nombres, heures & routine (Kapitel 3)
    ============================================================ */
 window.Module03 = {
   id: '3',
-  title: 'Le présent',
-  intro: 'Bonne nouvelle : le suédois ne conjugue presque pas. Une forme du présent pour toutes les personnes, quelques verbes irréguliers à retenir (vara, ha, finnas…), et une règle simple pour la négation.',
+  title: 'Nombres, heures & routine',
+  intro: 'Les nombres, dire l’heure, parler de ses jours et raconter sa journée, du réveil au coucher. L’équivalent du Kapitel 3 de Rivstart A1+A2.',
 
   vocab: [
-    { sv: 'vara', fr: 'être' },
-    { sv: 'är', fr: 'est (présent de vara)' },
-    { sv: 'ha', fr: 'avoir' },
-    { sv: 'har', fr: 'a (présent de ha)' },
-    { sv: 'finnas', fr: 'exister' },
-    { sv: 'finns', fr: 'existe (présent de finnas)' },
-    { sv: 'bo', fr: 'habiter' },
-    { sv: 'bor', fr: 'habite (présent de bo)' },
-    { sv: 'tala', fr: 'parler' },
-    { sv: 'prata', fr: 'parler / discuter' },
-    { sv: 'pratar', fr: 'parle (présent de prata)' },
-    { sv: 'förstå', fr: 'comprendre' },
-    { sv: 'förstår', fr: 'comprend (présent de förstå)' },
-    { sv: 'kunna', fr: 'pouvoir / savoir faire' },
-    { sv: 'kan', fr: 'peut / sait faire (présent de kunna)' },
-    { sv: 'vilja', fr: 'vouloir' },
-    { sv: 'vill', fr: 'veut (présent de vilja)' },
-    { sv: 'gilla', fr: 'aimer' },
-    { sv: 'äta', fr: 'manger' },
-    { sv: 'äter', fr: 'mange (présent de äta)' },
-    { sv: 'dricka', fr: 'boire' },
-    { sv: 'dricker', fr: 'boit (présent de dricka)' },
-    { sv: 'sova', fr: 'dormir' },
-    { sv: 'sover', fr: 'dort (présent de sova)' },
-    { sv: 'gå', fr: 'aller' },
-    { sv: 'går', fr: 'va (présent de gå)' },
-    { sv: 'komma', fr: 'venir' },
-    { sv: 'kommer', fr: 'vient (présent de komma)' },
-    { sv: 'leva', fr: 'vivre' },
-    { sv: 'inte', fr: 'ne… pas (négation)' },
-    { sv: 'aldrig', fr: 'jamais' },
-    { sv: 'ibland', fr: 'parfois' },
+    { sv: 'noll', fr: 'zéro' },
+    { sv: 'tjugo', fr: 'vingt' },
+    { sv: 'trettio', fr: 'trente' },
+    { sv: 'hundra', fr: 'cent' },
+    { sv: 'tusen', fr: 'mille' },
+    { sv: 'klockan', fr: 'l’heure (dans les expressions horaires)' },
+    { sv: 'en timme', fr: 'une heure (durée)' },
+    { sv: 'idag', fr: 'aujourd’hui' },
+    { sv: 'imorgon', fr: 'demain' },
+    { sv: 'måndag', fr: 'lundi' },
+    { sv: 'tisdag', fr: 'mardi' },
+    { sv: 'onsdag', fr: 'mercredi' },
+    { sv: 'torsdag', fr: 'jeudi' },
+    { sv: 'fredag', fr: 'vendredi' },
+    { sv: 'lördag', fr: 'samedi' },
+    { sv: 'söndag', fr: 'dimanche' },
+    { sv: 'vaknar', fr: 'se réveille (vaknar)' },
+    { sv: 'går upp', fr: 'se lève (går upp)' },
+    { sv: 'äter frukost', fr: 'prend le petit-déjeuner' },
+    { sv: 'duschar', fr: 'prend une douche' },
+    { sv: 'jobbar', fr: 'travaille (jobbar)' },
+    { sv: 'går och lägger sig', fr: 'se couche (går och lägger sig)' },
+    { sv: 'somnar', fr: 's’endort (somnar)' },
     { sv: 'alltid', fr: 'toujours' },
-    { sv: 'nu', fr: 'maintenant' },
-    { sv: 'hungrig', fr: 'affamé' }
+    { sv: 'ibland', fr: 'parfois' },
+    { sv: 'aldrig', fr: 'jamais' },
   ],
 
   grammar: [
     {
-      title: 'Le présent : une seule forme pour toutes les personnes',
+      title: 'Les nombres de 0 à 20',
       html: `
-<p>La conjugaison suédoise est d'une simplicité déconcertante : <b>le présent est identique pour toutes les personnes</b> (je, tu, il, elle, nous, vous, ils). Pas de -s, pas de -ons, rien.</p>
-<p>La plupart des verbes en <b>-a</b> ajoutent simplement <b>-r</b> au radical : <i>prata → pratar</i>. Les verbes courts changent de voyelle (umlaut) et ajoutent <b>-er</b> ou <b>-or</b> : <i>äta → äter</i>, <i>sova → sover</i>, <i>bo → bor</i>.</p>
-<table class="vocab-table">
-  <thead><tr><th>Infinitif</th><th>Présent (toutes les personnes)</th><th>Exemple</th></tr></thead>
-  <tbody>
-    <tr><td>prata</td><td><b>pratar</b></td><td>Jag pratar svenska. · Hon pratar svenska.</td></tr>
-    <tr><td>äta</td><td><b>äter</b></td><td>Jag äter bröd. · De äter bröd.</td></tr>
-    <tr><td>bo</td><td><b>bor</b></td><td>Jag bor i Paris. · Vi bor i Paris.</td></tr>
-    <tr><td>komma</td><td><b>kommer</b></td><td>Jag kommer från Frankrike. · Hon kommer från Frankrike.</td></tr>
-  </tbody>
-</table>
-<p>À retenir : <i>att</i> + infinitif exprime une action en général (« manger »), le présent exprime le fait ici et maintenant : <i>Att äta är bra. Jag äter nu.</i></p>`
+  <p>À connaître par cœur — attention, de 11 à 19, le suédois invente de nouveaux mots :</p>
+  <table class="vocab-table">
+    <thead><tr><th>Nombre</th><th>Mot</th><th>Nombre</th><th>Mot</th></tr></thead>
+    <tbody>
+      <tr><td>0</td><td>noll</td><td>11</td><td><b>elva</b></td></tr>
+      <tr><td>1</td><td>en</td><td>12</td><td><b>tolv</b></td></tr>
+      <tr><td>2</td><td>två</td><td>13</td><td><b>tretton</b></td></tr>
+      <tr><td>3</td><td>tre</td><td>14</td><td><b>fjorton</b></td></tr>
+      <tr><td>4</td><td>fyra</td><td>15</td><td><b>femton</b></td></tr>
+      <tr><td>5</td><td>fem</td><td>16</td><td><b>sexton</b></td></tr>
+      <tr><td>6</td><td>sex</td><td>17</td><td><b>sjutton</b></td></tr>
+      <tr><td>7</td><td>sju</td><td>18</td><td><b>arton</b></td></tr>
+      <tr><td>8</td><td>åtta</td><td>19</td><td><b>nitton</b></td></tr>
+      <tr><td>9</td><td>nio</td><td>20</td><td><b>tjugo</b></td></tr>
+      <tr><td>10</td><td>tio</td><td></td><td></td></tr>
+    </tbody>
+  </table>
+  <p>⚠️ Pièges classiques pour un francophone : 13 = <b>tretton</b> (pas « trettio », qui = 30 !), 16 = <b>sexton</b> (pas « sextio » = 60 !), 17 = <b>sjutton</b>, 20 = <b>tjugo</b> (pas « tvåttio »).</p>`
     },
     {
-      title: 'Les irréguliers à connaître par cœur : vara, ha, finnas',
+      title: 'Les dizaines et au-delà',
       html: `
-<table class="vocab-table">
-  <thead><tr><th>Infinitif</th><th>Présent</th><th>Exemple</th></tr></thead>
-  <tbody>
-    <tr><td>vara (être)</td><td><b>är</b></td><td>Jag är fransk. · Det är bra.</td></tr>
-    <tr><td>ha (avoir)</td><td><b>har</b></td><td>Jag har en bil. · Hon har två barn.</td></tr>
-    <tr><td>finnas (exister)</td><td><b>finns</b></td><td>Det finns en park. · Det finns ingen buss.</td></tr>
-    <tr><td>kunna (pouvoir)</td><td><b>kan</b></td><td>Jag kan simma. · Du kan hjälpa mig.</td></tr>
-    <tr><td>vilja (vouloir)</td><td><b>vill</b></td><td>Jag vill kaffe. · Hon vill gå.</td></tr>
-  </tbody>
-</table>
-<p><b>« Det finns… » = « il y a… / il existe… »</b> — c'est LA formule magique du suédois pour dire « il y a ». À retenir par cœur.</p>
-<ul>
-  <li><i>Det finns <b>en</b> park här.</i> — Il y a un parc ici.</li>
-  <li><i>Det finns <b>ingen</b> park här.</i> — Il n'y a pas de parc ici. (négation avec <i>ingen/inget</i> : aucun(e))</li>
-</ul>`
+  <p>Les dizaines se terminent en <b>-tio</b> : trettio (30), fyrtio (40), femtio (50), sextio (60), sjuttio (70), åttio (80), nittio (90).</p>
+  <p><b>Règle d’or</b> : dans un nombre composé, l’unité passe AVANT la dizaine — contrairement au français « vingt-deux » :</p>
+  <ul>
+    <li>21 = <b>tjugoen</b> (vingt-et-un → « vingt une »)</li>
+    <li>22 = <b>tjugotvå</b> · 31 = trettioett · 47 = fyrtiosju</li>
+    <li>102 = <b>hundratvå</b> · 1 000 = <b>tusen</b> · 1 000 000 = en miljon</li>
+  </ul>
+  <p>💡 Astuce : « tjugotvå » se lit « deux vingt » — imaginez les dix-sept à l’envers !</p>`
     },
     {
-      title: 'La négation : « inte » se place après le verbe',
+      title: 'Dire l’heure',
       html: `
-<p>Le suédois n'a pas de « ne…pas » en deux temps. Un seul mot : <b>inte</b>, qui se place <b>immédiatement après le verbe</b>.</p>
-<table class="vocab-table">
-  <thead><tr><th>Français</th><th>Suédois</th></tr></thead>
-  <tbody>
-    <tr><td>Je ne mange pas de poisson.</td><td>Jag äter <b>inte</b> fisk.</td></tr>
-    <tr><td>Elle ne dort pas.</td><td>Hon sover <b>inte</b>.</td></tr>
-    <tr><td>Je ne suis pas affamé.</td><td>Jag är <b>inte</b> hungrig.</td></tr>
-    <tr><td>Nous n'avons pas de voiture.</td><td>Vi har <b>inte</b> en bil.</td></tr>
-  </tbody>
-</table>
-<p>Deux pièges à éviter :</p>
-<ul>
-  <li>« inte » ne se met <b>jamais</b> devant le verbe : <s>Jag inte äter fisk</s> → <i>Jag äter inte fisk.</i></li>
-  <li>Avec « il y a » : <i>Det finns <b>ingen/inget</b>…</i> (aucun/aucune) plutôt que « finns inte en ».</li>
-</ul>`
-    }
+  <p>Pour demander : <em><strong>Vilken tid är det?</strong></em> (quelle heure est-il ?) — ou <em>Hur är klockan?</em></p>
+  <p>On annonce l’heure avec <b>klockan</b>, puis on compte <b>par rapport à l’heure qui arrive</b> :</p>
+  <table class="vocab-table">
+    <thead><tr><th>Heure</th><th>Suédois</th><th>À retenir</th></tr></thead>
+    <tbody>
+      <tr><td>9h15</td><td>Klockan är <b>kvart över</b> nio.</td><td>quart après neuf</td></tr>
+      <tr><td>9h20</td><td>Klockan är <b>tio över</b> nio.</td><td>dix après neuf</td></tr>
+      <tr><td>9h30</td><td>Klockan är <b>halv</b> tio.</td><td>« demi-dix » = 9h30 !</td></tr>
+      <tr><td>9h40</td><td>Klockan är <b>tio i</b> tio.</td><td>dix avant dix</td></tr>
+      <tr><td>9h45</td><td>Klockan är <b>kvart i</b> tio.</td><td>quart avant dix</td></tr>
+      <tr><td>9h55</td><td>Klockan är <b>fem i</b> tio.</td><td>cinq avant dix</td></tr>
+    </tbody>
+  </table>
+  <p>⚠️ <b>Halv</b> est un piège : « halv tio » = 9h30, PAS 10h30 ! On compte toujours vers l’heure qui <b>arrive</b>. Pour l’heure exacte, on peut aussi dire « klockan är nio och trettio », mais retiens d’abord <b>kvart över / halv / kvart i</b>.</p>`
+    },
+    {
+      title: 'Jours, mois et dates',
+      html: `
+  <p>Les jours : <em>måndag, tisdag, onsdag, torsdag, fredag, lördag, söndag</em>. Pour dire la date :</p>
+  <ul>
+    <li><b>Idag är det måndag.</b> (aujourd’hui, c’est lundi) — structure figée « det är » + jour</li>
+    <li><b>på</b> + jour : <em>Vi ses <b>på</b> fredag.</em> (on se voit vendredi)</li>
+    <li><b>i</b> + mois/année : <em>Jag föddes <b>i</b> mars.</em> · <em>i 2026</em></li>
+    <li><b>den</b> + nombre + mois : <em>den 12 mars</em> (le 12 mars)</li>
+  </ul>
+  <p>💡 Les jours et mois ne prennent PAS de majuscule en suédois : <em>måndag, juni</em> (contrairement au français).</p>`
+    },
+    {
+      title: 'Raconter sa journée : les verbes réflexifs',
+      html: `
+  <p>Beaucoup de verbes de routine sont <strong>réflexifs</strong> (avec <em>sig</em>, « se ») :</p>
+  <table class="vocab-table">
+    <thead><tr><th>Suédois</th><th>Français</th></tr></thead>
+    <tbody>
+      <tr><td><b>vakna</b> → jag vaknar</td><td>se réveiller</td></tr>
+      <tr><td><b>gå upp</b> → jag går upp</td><td>se lever</td></tr>
+      <tr><td><b>klä på sig</b> → jag klär på sig</td><td>s’habiller</td></tr>
+      <tr><td><b>lägga sig</b> → jag lägger <b>mig</b></td><td>se coucher (mig, dig, sig…)</td></tr>
+      <tr><td><b>somna</b> → jag somnar</td><td>s’endormir</td></tr>
+    </tbody>
+  </table>
+  <p>La journée type : <em>Jag vaknar klockan sju och går upp direkt. Jag duschar, äter frukost och går sedan till jobbet.</em> (au travail)</p>
+  <p>Les adverbes de fréquence : <b>alltid</b> (toujours), <b>ofta</b> (souvent), <b>ibland</b> (parfois), <b>aldrig</b> (jamais), <b>varje</b> (chaque) : <em>Jag somnar alltid klockan elva.</em> · <em>Jag äter frukost varje morgon.</em></p>`
+    },
+    {
+      title: 'L’impératif : donner des ordres',
+      html: `
+  <p>L’impératif = la forme de base du verbe, sans sujet. Pas de terminaison, comme au présent… mais on enlève le « -r » des verbes du 1ᵉʳ groupe :</p>
+  <table class="vocab-table">
+    <thead><tr><th>Verbe</th><th>Impératif</th><th>Présent</th></tr></thead>
+    <tbody>
+      <tr><td>att dricka (boire)</td><td><b>Drick!</b></td><td>dricker</td></tr>
+      <tr><td>att sova (dormir)</td><td><b>Sov!</b></td><td>sover</td></tr>
+      <tr><td>att äta (manger)</td><td><b>Ät!</b></td><td>äter</td></tr>
+      <tr><td>att ta (prendre)</td><td><b>Ta!</b></td><td>tar</td></tr>
+      <tr><td>att vila (se reposer)</td><td><b>Vila!</b></td><td>vilar</td></tr>
+    </tbody>
+  </table>
+  <p>Exemples : <em>Prata svenska!</em> (Parlez suédois !) · <em>Sov gott!</em> (Dors bien !) · <em>Krya på dig!</em> (Rétablis-toi vite ! — expression figée)</p>
+  <p>💡 À la négation : <em>Ta inte boken!</em> (Ne prends pas le livre !)</p>`
+    },
   ],
 
   exercises: [
     {
       id: 'm3-1', type: 'qcm',
-      prompt: 'Jag ___ från Frankrike.',
-      options: ['kommer', 'komma', 'kom', 'komme'],
-      answer: 0,
-      speakText: 'Jag kommer från Frankrike.',
-      explain: 'Présent de « komma » = « kommer », pareil pour toutes les personnes.'
+      prompt: 'Comment dit-on « 13 » ?',
+      options: ['totion', 'trettio', 'tretton', 'tjugotretton'],
+      answer: 2,
+      speakText: 'tretton',
+      explain: '13 = tretton. Attention : « trettio » = 30 !',
     },
     {
-      id: 'm3-2', type: 'qcm', speakText: 'är',
-      prompt: 'Hon ___ svensk.',
-      options: ['ar', 'är', 'vara', 'har'],
+      id: 'm3-2', type: 'qcm',
+      prompt: 'Comment dit-on « 16 » ?',
+      options: ['sextio', 'sexton', 'tjugosex', 'tiox'],
       answer: 1,
-      explain: 'Présent de « vara » = « är ». « Hon är svensk » = elle est suédoise.'
+      speakText: 'sexton',
+      explain: '16 = sexton. « sextio » = 60, « tjugosex » = 26.',
     },
     {
       id: 'm3-3', type: 'qcm',
-      prompt: 'Vi ___ en hund.',
-      options: ['har', 'vara', 'finns', 'är'],
-      answer: 0,
-      speakText: 'Vi har en hund.',
-      explain: '« Har » = avons. « Det finns » servirait pour « il y a », pas pour « nous avons ».'
+      prompt: 'Comment dit-on « 21 » ?',
+      options: ['en tjugo', 'tjugoen', 'tjugo och en', 'tjugotvå'],
+      answer: 1,
+      speakText: 'tjugoen',
+      explain: 'L’unité passe avant la dizaine : tjugoen (21), tjugotvå (22).',
     },
     {
       id: 'm3-4', type: 'qcm',
-      prompt: 'Det ___ en park nära mitt hus.',
-      options: ['finns', 'vara', 'har', 'är'],
-      answer: 0,
-      speakText: 'Det finns en park nära mitt hus.',
-      explain: '« Det finns » = il y a. Formule magique à retenir par cœur.'
+      prompt: 'Klockan är ___. (14h30)',
+      options: ['halv två', 'halv tre', 'kvart i tre', 'tre och halv'],
+      answer: 1,
+      speakText: 'Klockan är halv tre.',
+      explain: '« Halv tre » = demi-trois = 14h30 : on annonce toujours l’heure qui ARRIVE.',
     },
     {
       id: 'm3-5', type: 'qcm',
-      prompt: 'Han ___ svenska och franska.',
-      options: ['prata', 'pratar', 'prater', 'pratarne'],
-      answer: 1,
-      speakText: 'Han pratar svenska och franska.',
-      explain: 'Prata → pratar : on ajoute simplement -r au radical.'
+      prompt: 'Klockan är kvart i ___. (15h45)',
+      options: ['fyra', 'tre', 'fem', 'två'],
+      answer: 0,
+      speakText: 'Klockan är kvart i fyra.',
+      explain: '15h45 = un quart avant quatre → kvart i fyra.',
     },
     {
       id: 'm3-6', type: 'qcm',
-      prompt: 'Jag ___ kaffe till frukost.',
-      options: ['dricker', 'dricka', 'drick', 'drickar'],
-      answer: 0,
-      speakText: 'Jag dricker kaffe till frukost.',
-      explain: 'Dricka → dricker : on retire -a et on ajoute -er.'
+      prompt: 'Idag är det ___. (samedi)',
+      options: ['fredag', 'torsdag', 'lördag', 'söndag'],
+      answer: 2,
+      speakText: 'Idag är det lördag.',
+      explain: 'lördag = samedi. Structure figée : « idag är det » + jour.',
     },
     {
-      id: 'm3-7', type: 'match',
-      prompt: 'Associe chaque infinitif à son présent.',
-      pairs: [['vara', 'är'], ['ha', 'har'], ['finnas', 'finns'], ['kunna', 'kan'], ['vilja', 'vill']]
-    },
-    {
-      id: 'm3-8', type: 'match',
-      prompt: 'Associe chaque adverbe à sa traduction.',
-      pairs: [['aldrig', 'jamais'], ['ibland', 'parfois'], ['alltid', 'toujours'], ['nu', 'maintenant'], ['inte', 'ne… pas']]
-    },
-    {
-      id: 'm3-9', type: 'fill',
-      prompt: 'Jag ___ i Paris.',
-      word: 'bor',
-      bank: ['bor', 'bo', 'bär', 'bur'],
-      explain: '« Bor » = habite (présent de bo). « Jag bor i Paris ».'
-    },
-    {
-      id: 'm3-10', type: 'fill',
-      prompt: 'Vi ___ en liten katt.',
-      word: 'har',
-      bank: ['har', 'är', 'finns', 'var'],
-      explain: '« Har » = avons. « Vi har en liten katt » = nous avons un petit chat.'
-    },
-    {
-      id: 'm3-11', type: 'fill',
-      prompt: 'Hon ___ bröd och ost till frukost.',
-      word: 'äter',
-      bank: ['äter', 'äta', 'ater', 'ätar'],
-      explain: 'Äta → äter (voyelle modifiée : a → ä, + -er).'
-    },
-    {
-      id: 'm3-12', type: 'qcm',
-      prompt: 'Jag ___ inte hungrig.',
-      options: ['är', 'var', 'vara', 'har'],
-      answer: 0,
-      speakText: 'Jag är inte hungrig.',
-      explain: '« Je ne suis pas affamé » = jag är inte hungrig.'
-    },
-    {
-      id: 'm3-13', type: 'qcm',
-      prompt: 'Dans « Jag äter inte fisk », où se place « inte » ?',
-      options: ['avant le verbe', 'immédiatement après le verbe', 'tout à la fin de la phrase', 'avant le sujet'],
+      id: 'm3-7', type: 'qcm',
+      prompt: 'Vi ses ___ måndag.',
+      options: ['i', 'på', 'den', 'om'],
       answer: 1,
-      explain: 'Règle d’or : « inte » va juste après le verbe (ici : äter).'
+      speakText: 'Vi ses på måndag.',
+      explain: 'Devant un jour de la semaine : « på ». « i » c’est pour les mois et les années.',
     },
     {
-      id: 'm3-14', type: 'listen',
+      id: 'm3-8', type: 'qcm',
+      prompt: 'Quelle expression figée utilise-t-on pour souhaiter une bonne nuit ?',
+      options: ['Sov bra!', 'Sover gott!', 'Sova gott!', 'Sov gott!'],
+      answer: 3,
+      speakText: 'Sov gott!',
+      explain: 'Impératif de sova = « sov ». Expression figée : Sov gott ! (dors bien !)',
+    },
+    {
+      id: 'm3-9', type: 'match',
+      prompt: 'Associez les nombres de 11 à 20.',
+      pairs: [
+        ['elva', '11'],
+        ['tolv', '12'],
+        ['tretton', '13'],
+        ['fjorton', '14'],
+        ['femton', '15'],
+        ['sjutton', '17'],
+        ['tjugo', '20'],
+      ],
+    },
+    {
+      id: 'm3-10', type: 'match',
+      prompt: 'Associez les dizaines.',
+      pairs: [
+        ['trettio', '30'],
+        ['fyrtio', '40'],
+        ['femtio', '50'],
+        ['sextio', '60'],
+        ['sjuttio', '70'],
+        ['åttio', '80'],
+      ],
+    },
+    {
+      id: 'm3-11', type: 'match',
+      prompt: 'Associez les jours de la semaine.',
+      pairs: [
+        ['måndag', 'lundi'],
+        ['tisdag', 'mardi'],
+        ['onsdag', 'mercredi'],
+        ['torsdag', 'jeudi'],
+        ['fredag', 'vendredi'],
+        ['lördag', 'samedi'],
+        ['söndag', 'dimanche'],
+      ],
+    },
+    {
+      id: 'm3-12', type: 'match',
+      prompt: 'Associez les expressions de l’heure.',
+      pairs: [
+        ['kvart över', 'quart après'],
+        ['halv', 'demi (heure suivante)'],
+        ['kvart i', 'quart avant'],
+        ['fem i', 'cinq avant'],
+        ['tio över', 'dix après'],
+      ],
+    },
+    {
+      id: 'm3-13', type: 'fill',
+      prompt: 'Complétez : Klockan är halv ___. (17h30)',
+      word: 'fyra',
+      bank: ['fyra', 'fem', 'sex', 'två'],
+      explain: '17h30 = demi-dix-sept → on annonce l’heure qui arrive : halv fyra.',
+    },
+    {
+      id: 'm3-14', type: 'fill',
+      prompt: 'Complétez : Jag har födelsedagen den 15 ___. (juillet)',
+      word: 'juli',
+      bank: ['juli', 'juni', 'augusti', 'mars'],
+      explain: 'juli = juillet. Date : « den » + nombre + mois.',
+    },
+    {
+      id: 'm3-15', type: 'fill',
+      prompt: 'Complétez : ___ söndag vilar jag hemma. (Le dimanche)',
+      word: 'På',
+      bank: ['På', 'I', 'Den', 'Om'],
+      explain: 'Jour de la semaine → « på ». « På söndag » = le dimanche.',
+    },
+    {
+      id: 'm3-16', type: 'fill',
+      prompt: 'Complétez : Jag dricker kaffe ___ morgon. (chaque)',
+      word: 'varje',
+      bank: ['varje', 'en', 'alla', 'vissa'],
+      explain: 'varje = chaque (devant un nom singulier) : varje morgon.',
+    },
+    {
+      id: 'm3-17', type: 'listen',
+      prompt: 'Quelle heure est-il ?',
+      sentence: 'Klockan är kvart över nio.',
+      options: ['9h45', '9h15', '8h45', '9h30'],
+      answer: 1,
+      explain: 'kvart över nio = quart après neuf = 9h15.',
+    },
+    {
+      id: 'm3-18', type: 'listen',
       prompt: 'Que dit la personne ?',
-      sentence: 'Jag heter Marie och jag bor i Paris.',
-      options: ['Je m’appelle Marie et je vis à Paris.', 'Je m’appelle Marie et je vais à Paris.', 'Je m’appelle Marie et je travaille à Paris.', 'Marie s’appelle et je vis à Paris.'],
+      sentence: 'Jag vaknar klockan sju och äter frukost direkt.',
+      options: [
+        'Je me réveille à 7h et je prends le petit-déjeuner tout de suite.',
+        'Je me couche à 7h et je dîne.',
+        'Je me réveille à 19h et je prends le petit-déjeuner.',
+        'Je me réveille à 7h et je vais au lit.',
+      ],
       answer: 0,
-      explain: '« Bor » = habiter, pas « aller ».'
+      explain: 'vaknar = se réveille ; klockan sju = à 7h ; äter frukost = prend le petit-déjeuner.',
     },
     {
-      id: 'm3-15', type: 'listen',
+      id: 'm3-19', type: 'listen',
       prompt: 'Que dit la personne ?',
-      sentence: 'Han pratar franska och engelska.',
-      options: ['Il parle français et anglais.', 'Il parle français et suédois.', 'Il parle anglais et suédois.', 'Je parle français et anglais.'],
-      answer: 0,
-      explain: '« Han pratar franska och engelska » = il parle français et anglais.'
+      sentence: 'Imorgon är det onsdag, men idag är det tisdag.',
+      options: [
+        'Demain, c’est mardi, mais aujourd’hui c’est mercredi.',
+        'Demain, c’est mercredi, mais aujourd’hui c’est mardi.',
+        'Aujourd’hui, c’est mercredi.',
+        'Demain, c’est lundi.',
+      ],
+      answer: 1,
+      explain: 'imorgon = demain ; onsdag = mercredi ; tisdag = mardi.',
     },
     {
-      id: 'm3-16', type: 'dictee',
-      prompt: 'Écoute et écris le mot (3 lettres).',
-      text: 'har',
-      explain: 'H-A-R : « har » (a / avons, présent de ha).'
+      id: 'm3-20', type: 'listen',
+      prompt: 'Que dit la personne ?',
+      sentence: 'Hon somnar aldrig klockan elva på fredagar.',
+      options: [
+        'Elle s’endort toujours à 23h le vendredi.',
+        'Elle ne s’endort jamais à 23h le vendredi.',
+        'Elle se lève à 23h le vendredi.',
+        'Elle travaille le vendredi soir.',
+      ],
+      answer: 1,
+      explain: 'aldrig = jamais ; somnar = s’endort ; klockan elva = à 23h.',
     },
     {
-      id: 'm3-17', type: 'dictee',
-      prompt: 'Écoute et écris le mot (5 lettres).',
-      text: 'finns',
-      explain: 'F-I-N-N-S : « finns » (existe, présent de finnas).'
+      id: 'm3-21', type: 'dictee',
+      prompt: 'Dictée — écrivez le nombre (7 lettres).',
+      text: 'tretton',
+      explain: 'T-R-E-T-T-O-N : 13. Pas « trettio » (30) !',
     },
     {
-      id: 'm3-18', type: 'dictee',
-      prompt: 'Écoute et écris le mot (5 lettres).',
-      text: 'sover',
-      explain: 'S-O-V-E-R : « sover » (dort, présent de sova).'
+      id: 'm3-22', type: 'dictee',
+      prompt: 'Dictée — écrivez le jour (6 lettres).',
+      text: 'måndag',
+      explain: 'M-Å-N-D-A-G : lundi. Pas de majuscule en suédois !',
     },
     {
-      id: 'm3-19', type: 'translate',
-      fr: 'Il habite à Stockholm.',
-      answer: 'Han bor i Stockholm.',
-      accept: ['Han bor i Stockholm.'],
-      speakText: 'Han bor i Stockholm.',
-      explain: '« Han bor i » = il habite à.'
+      id: 'm3-23', type: 'dictee',
+      prompt: 'Dictée — écrivez la phrase (4 mots).',
+      text: 'Klockan är halv två.',
+      explain: 'K-L-O-C-K-A-N Ä-R H-A-L-V T-V-Å : « il est une heure et demie » — « halv två » = demi-deux = 1h30 !',
     },
     {
-      id: 'm3-20', type: 'translate',
-      fr: 'Je comprends le suédois.',
-      answer: 'Jag förstår svenska.',
-      accept: ['Jag förstår svenska.'],
-      speakText: 'Jag förstår svenska.',
-      explain: '« Förstå » (comprendre) → « förstår » au présent.'
+      id: 'm3-24', type: 'translate',
+      fr: 'Il est dix heures et demie.',
+      answer: 'Klockan är halv elva.',
+      accept: ['Klockan är halv elva'],
+      speakText: 'Klockan är halv elva.',
+      explain: '10h30 = « demi-onze » → halv elva. On compte toujours vers l’heure qui ARRIVE.',
     },
     {
-      id: 'm3-21', type: 'translate',
-      fr: 'Elle ne dort pas.',
-      answer: 'Hon sover inte.',
-      accept: ['Hon sover inte.'],
-      speakText: 'Hon sover inte.',
-      explain: 'Négation : « inte » après le verbe → « sover inte ».'
-    }
+      id: 'm3-25', type: 'translate',
+      fr: 'Je me lève à sept heures.',
+      answer: 'Jag går upp klockan sju.',
+      accept: ['Jag står upp klockan sju.'],
+      speakText: 'Jag går upp klockan sju.',
+      explain: 'gå upp / stå upp = se lever ; klockan sju = à 7h.',
+    },
+    {
+      id: 'm3-26', type: 'translate',
+      fr: 'Je travaille tous les jours.',
+      answer: 'Jag jobbar varje dag.',
+      accept: ['Jag arbetar varje dag.'],
+      speakText: 'Jag jobbar varje dag.',
+      explain: 'varje dag = chaque jour, tous les jours (devant un nom singulier).',
+    },
+    {
+      id: 'm3-27', type: 'translate',
+      fr: 'On se voit vendredi.',
+      answer: 'Vi ses på fredag.',
+      accept: ['Vi syns på fredag.'],
+      speakText: 'Vi ses på fredag.',
+      explain: 'på + jour de la semaine ; « vi ses » = on se voit.',
+    },
   ]
 };

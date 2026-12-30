@@ -1,283 +1,342 @@
 /* ============================================================
-   Module 11 — Le temps et les dates
+   Module 11 — Svenskar & leurs vanor (Kapitel 11)
    ============================================================ */
 window.Module11 = {
   id: '11',
-  title: 'Temps & dates',
-  intro: 'Dire l’heure, donner des rendez-vous, parler des jours de la semaine et des mois. Deux prépositions à retenir : « på » pour les jours, « i » pour les mois et les années.',
+  title: 'Svenskar & leurs vanor',
+  intro: 'Faits de société, traditions et habitudes nationales — plus les constructions « aussi / non plus » (också / heller). L’équivalent du Kapitel 11 de Rivstart A1+A2.',
 
   vocab: [
-    { sv: 'klockan', fr: 'l’heure (dans les expressions horaires)' },
-    { sv: 'en timme', fr: 'une heure' },
-    { sv: 'en halv timme', fr: 'une demi-heure' },
-    { sv: 'nu', fr: 'maintenant' },
-    { sv: 'idag', fr: 'aujourd’hui' },
-    { sv: 'imorgon', fr: 'demain' },
-    { sv: 'igår', fr: 'hier' },
-    { sv: 'måndag', fr: 'lundi' },
-    { sv: 'tisdag', fr: 'mardi' },
-    { sv: 'onsdag', fr: 'mercredi' },
-    { sv: 'torsdag', fr: 'jeudi' },
-    { sv: 'fredag', fr: 'vendredi' },
-    { sv: 'lördag', fr: 'samedi' },
-    { sv: 'söndag', fr: 'dimanche' },
-    { sv: 'i veckan', fr: 'cette semaine' },
-    { sv: 'nästa vecka', fr: 'la semaine prochaine' },
-    { sv: 'i förra veckan', fr: 'la semaine dernière' },
-    { sv: 'månad', fr: 'mois' },
-    { sv: 'år', fr: 'an' },
-    { sv: 'januari', fr: 'janvier' },
-    { sv: 'juni', fr: 'juin' },
-    { sv: 'augusti', fr: 'août' },
-    { sv: 'december', fr: 'décembre' },
-    { sv: 'födelsedag', fr: 'anniversaire (jour de naissance)' }
+    { sv: 'också', fr: 'aussi, également (après le verbe)' },
+    { sv: 'heller', fr: '(ne)…plus (dans « inte…heller »)' },
+    { sv: 'svensk', fr: 'suédois, suédoise' },
+    { sv: 'svenskar', fr: 'Suédois (pluriel)' },
+    { sv: 'fika', fr: 'la pause café et gâteau (institution !)' },
+    { sv: 'kanelbulle', fr: 'pain à la cannelle' },
+    { sv: 'kaffe', fr: 'café' },
+    { sv: 'te', fr: 'thé' },
+    { sv: 'midsommar', fr: 'la mi-été (fête du 21 juin environ)' },
+    { sv: 'lucia', fr: 'Saint Lucia (fête du 13 décembre)' },
+    { sv: 'jul', fr: 'Noël' },
+    { sv: 'påsk', fr: 'Pâques' },
+    { sv: 'nationaldag', fr: 'fête nationale (le 6 juni)' },
+    { sv: 'sommar', fr: 'été' },
+    { sv: 'vinter', fr: 'hiver' },
+    { sv: 'snö', fr: 'neige' },
+    { sv: 'sol', fr: 'soleil' },
+    { sv: 'mysigt', fr: 'cosy, agréable (det är mysigt)' },
+    { sv: 'lagom', fr: 'juste ce qu’il faut (l’idéal suédois)' },
+    { sv: 'tradition', fr: 'tradition' },
+    { sv: 'fest', fr: 'fête, soirée' },
+    { sv: 'glass', fr: 'glace (glacé)' },
+    { sv: 'helg', fr: 'week-end' },
+    { sv: 'fredagsmys', fr: 'soirée cosy à la maison le vendredi' },
   ],
 
   grammar: [
     {
-      title: 'Dire l’heure : klockan + nombre',
+      title: 'Aussi : le placement de « också »',
       html: `
-<p>En suédois, on annonce l’heure avec <b>klockan</b> (l’heure) :</p>
-<table class="vocab-table">
-  <thead><tr><th>Suédois</th><th>Français</th></tr></thead>
-  <tbody>
-    <tr><td>Klockan är <b>två</b>.</td><td>Il est deux heures.</td></tr>
-    <tr><td>Klockan är <b>två och fem</b>.</td><td>Il est deux heures cinq.</td></tr>
-    <tr><td>Klockan är <b>halv tre</b>.</td><td>Il est deux heures trente (demi-trois).</td></tr>
-    <tr><td>Klockan är <b>kvart i fyra</b>.</td><td>Il est trois heures quarante-cinq (un quart avant quatre).</td></tr>
-  </tbody>
-</table>
-<p>Pour poser la question :</p>
-<ul>
-  <li><i><b>Vilken tid är det?</b></i> — Quelle heure est-il ?</li>
-  <li><i><b>Är det klockan två?</b></i> — Sont-il deux heures ? (question oui/non : le verbe « är » passe en tête, inversion sujet/verbe)</li>
-</ul>`
+  <p><strong>också</strong> = aussi, également. Contrairement au français, il se place <strong>après le verbe</strong>, jamais en première position :</p>
+  <ul>
+    <li><em>Jag är <strong>också</strong> svensk.</em> (Je suis suédois aussi.)</li>
+    <li><em>Jag dricker <strong>också</strong> kaffe.</em> (Je bois du café aussi.)</li>
+    <li><em>Vi bor <strong>också</strong> i Malmö.</em> (Nous habitons à Malmö aussi.)</li>
+  </ul>
+  <p>⚠️ Jamais «<Också jag dricker kaffe>» — en suédois, la première position est réservée au sujet ou à un autre élément.</p>
+  <p>En réponse courte, on peut dire simplement : <em>Jag också.</em> (Moi aussi.)</p>`
     },
     {
-      title: 'Les jours, les mois et les dates : på / i / den',
+      title: 'Non plus : « heller » et la négation',
       html: `
-<p>Trois prépositions, trois situations — c’est tout :</p>
-<ul>
-  <li><b>på</b> + jour de la semaine : <i>Vi ses <b>på</b> måndag.</i> (On se voit lundi.)</li>
-  <li><b>i</b> + mois / saison / année : <i>Jag åker till Paris <b>i</b> augusti.</i> (Je pars à Paris en août.) · <i><b>i</b> 2026</i> (en 2026)</li>
-  <li><b>den</b> + nombre + mois = date : <i>Jag har födelsedagen <b>den</b> 12 mars.</i> (J’ai l’anniversaire le 12 mars.)</li>
-</ul>
-<p>« Idag är det måndag » = aujourd’hui, c’est lundi (structure « det är » + jour). « Imorgon är det fredag » = demain, c’est vendredi.</p>`
+  <p>Pour dire « moi non plus », on répond à une phrase négative :</p>
+  <ul>
+    <li><em>Jag är <strong>inte</strong> svensk. — <strong>Inte</strong> jag <strong>heller</strong>.</em> (Moi non plus.)</li>
+    <li><em>Jag dricker <strong>inte</strong> kaffe. — <strong>Inte</strong> jag <strong>heller</strong>.</em></li>
+  </ul>
+  <p>⚠️ « Jag inte heller » est <strong>FAUX</strong> : la réponse courte figée est <em>Inte jag heller.</em></p>
+  <p>Récapitulatif : phrase affirmative → <em>Jag också.</em> ; phrase négative → <em>Inte jag heller.</em></p>`
     },
     {
-      title: 'La fréquence : varje, alltid, ibland, aldrig',
+      title: 'Les fêtes et traditions',
       html: `
-<p>Pour parler de tes habitudes :</p>
-<table class="vocab-table">
-  <thead><tr><th>Suédois</th><th>Français</th><th>Exemple</th></tr></thead>
-  <tbody>
-    <tr><td><b>varje</b> (jour)</td><td>chaque</td><td>Jag dricker kaffe <b>varje</b> morgon.</td></tr>
-    <tr><td><b>alltid</b></td><td>toujours</td><td>Jag är där <b>alltid</b>.</td></tr>
-    <tr><td><b>ibland</b></td><td>parfois</td><td>Vi ses <b>ibland</b>.</td></tr>
-    <tr><td><b>ofta</b></td><td>souvent</td><td>Jag tränar <b>ofta</b>.</td></tr>
-    <tr><td><b>aldrig</b></td><td>jamais</td><td>Jag äter aldrig glass.</td></tr>
-  </tbody>
-</table>
-<p>Ces adverbes vont en fin de phrase, après le complément : <i>Jag träffar min mamma varje <b>söndag</b>.</i> (Je vois ma mère chaque dimanche.)</p>`
-    }
+  <p>Les Suédois et les Suédoises fêtent des fêtes spéciales toute l’année :</p>
+  <ul>
+    <li><strong>lucia</strong> (13 december) : chants et lumières — <em>Man firar lucia med sånger och ljus.</em></li>
+    <li><strong>midsommar</strong> (en juni) : la mi-été — <em>Man dansar runt midsommarstången.</em> (on danse autour du mât de mi-été)</li>
+    <li><strong>nationaldag</strong> (6 juni) : la fête nationale</li>
+    <li><strong>jul</strong> (december) : Noël — <em>Julen firas den 24 december.</em></li>
+    <li><strong>påsk</strong> (i våren) : Pâques</li>
+  </ul>
+  <p>Et tous les jours, il y a le <strong>fika</strong> : <em>Vi tar en fika klockan tre.</em> (On prend le café de quinze heures.) C’est une véritable institution nationale !</p>`
+    },
+    {
+      title: 'Le pluriel des noms (2)',
+      html: `
+  <p>Le Kapitel 11 présente des mots très suédois. Voici leur pluriel :</p>
+  <table>
+    <tr><th>Singulier</th><th>Pluriel</th><th>Français</th></tr>
+    <tr><td>en sambo</td><td>sambor</td><td>un・e conjoints(e) (on vit ensemble)</td></tr>
+    <tr><td>en singel</td><td>singlar</td><td>célibataire</td></tr>
+    <tr><td>en vän</td><td>vänner</td><td>ami(e)</td></tr>
+    <tr><td>en middag</td><td>middagar</td><td>dîner</td></tr>
+    <tr><td>en krog</td><td>krogar</td><td>restaurant</td></tr>
+    <tr><td>ett barn</td><td>barn</td><td>un enfant</td></tr>
+    <tr><td>en familj</td><td>familjer</td><td>une famille</td></tr>
+    <tr><td>en idé</td><td>idéer</td><td>une idée</td></tr>
+    <tr><td>en hund</td><td>hundar</td><td>un chien</td></tr>
+  </table>
+  <p>⚠️ <strong>barn</strong> est invariable au pluriel : <em>ett barn → två barn</em> (le défini : <em>barnen</em>). Et <strong>idé → idéer</strong> : après une voyelle, on ajoute simplement -r.</p>`
+    },
+    {
+      title: 'Le pronom « man »',
+      html: `
+  <p><strong>man</strong> = « on » (pronom impersonal). Il se conjugue toujours à la 3ᵉ personne du singulier :</p>
+  <ul>
+    <li><em>I Sverige dricker <strong>man</strong> mycket kaffe.</em> (En Suède, on boit beaucoup de café.)</li>
+    <li><em><strong>Man</strong> firar lucia den 13 december.</em></li>
+    <li><em>Hur säger <strong>man</strong> det på svenska?</em> (Comment dit-on cela en suédois ?)</li>
+  </ul>
+  <p>⚠️ Attention : <em>en man</em> = un homme (une personne masculine). Même orthographe, mais sens différent ! Le contexte tranchera toujours.</p>`
+    },
   ],
 
   exercises: [
     {
       id: 'm11-1', type: 'qcm',
-      prompt: 'Klockan är ___. (14h30)',
-      options: ['halv tre', 'halv två', 'kvart i två', 'två'],
-      answer: 0,
-      speakText: 'Klockan är halv tre.',
-      explain: '« Halv tre » = demi-trois = 14h30. En suédois, on compte par rapport à l’heure qui arrive.'
+      prompt: 'Où place-t-on « också » (aussi) ?',
+      options: [
+        'Avant le verbe : Jag också är svensk.',
+        'Après le verbe : Jag är också svensk.',
+        'En première position : Också jag är svensk.',
+        'Nulle part : Jag är svensk.',
+      ],
+      answer: 1,
+      explain: 'också se place après le verbe : Jag är också svensk.',
+      hint: 'Pensez à la position après le verbe.',
     },
     {
       id: 'm11-2', type: 'qcm',
-      prompt: 'Klockan är kvart i ___. (15h45)',
-      options: ['fyra', 'tre', 'fem', 'två'],
-      answer: 0,
-      speakText: 'Klockan är kvart i fyra.',
-      explain: '« Kvart i fyra » = un quart avant quatre = 15h45.'
+      prompt: 'Votre ami dit : « Jag gillar inte jul. » Vous répondez : « Moi non plus. »',
+      options: ['Jag också.', 'Jag inte heller.', 'Inte jag heller.', 'Också inte jag.'],
+      answer: 2,
+      explain: 'Face à une phrase NÉGATIVE, la réponse figée est : Inte jag heller.',
     },
     {
       id: 'm11-3', type: 'qcm',
-      prompt: 'Idag är det ___. (samedi)',
-      options: ['lördag', 'söndag', 'måndag', 'torsdag'],
-      answer: 0,
-      speakText: 'Idag är det lördag.',
-      explain: '« Lördag » = samedi. Structure : « idag är det » + jour.'
+      prompt: 'Votre ami dit : « Jag bor i Stockholm. » Vous répondez : « Moi aussi. »',
+      options: ['Inte jag heller.', 'Jag också.', 'Jag inte också.', 'Också inte jag.'],
+      answer: 1,
+      explain: 'Face à une phrase AFFIRMATIVE, la réponse figée est : Jag också.',
     },
     {
       id: 'm11-4', type: 'qcm',
-      prompt: 'Jag har födelsedagen den 5 ___. (juin)',
-      options: ['juni', 'juli', 'augusti', 'månad'],
-      answer: 0,
-      speakText: 'Jag har födelsedagen den femte juni.',
-      explain: '« Den » + nombre + mois = une date. « Juni » = juin.'
+      prompt: 'Quel est le pluriel de « ett barn » ?',
+      options: ['barnar', 'barn', 'barna', 'barne'],
+      answer: 1,
+      explain: 'ett barn → två barn : le pluriel est invariable. Le défini pluriel est barnen.',
     },
     {
       id: 'm11-5', type: 'qcm',
-      prompt: 'Vi ses ___ måndag. (préposition devant un jour)',
-      options: ['på', 'i', 'den', 'om'],
+      prompt: 'Le pluriel de « en vän » est…',
+      options: ['vänner', 'vänar', 'väner', 'vener'],
       answer: 0,
-      speakText: 'Vi ses på måndag.',
-      explain: 'Avant un jour de la semaine : « på ». « Vi ses på måndag » = on se voit lundi.'
+      explain: 'en vän → vänner : le pluriel change le vanne en ö.',
     },
     {
       id: 'm11-6', type: 'qcm',
-      prompt: 'Jag dricker kaffe ___ morgon. (chaque)',
-      options: ['varje', 'en', 'alla', 'vissa'],
-      answer: 0,
-      speakText: 'Jag dricker kaffe varje morgon.',
-      explain: '« Varje » = chaque (avant un nom singulier). « Varje morgon » = chaque matin.'
+      prompt: 'Que signifie « man » dans « Man firar lucia » ?',
+      options: ['un homme (en particulier)', 'on (pronom impersonal)', 'mais (conjonction)', 'peut (verbe pouvoir)'],
+      answer: 1,
+      explain: 'man = « on » : un pronom impersonal, toujours suivi d’un verbe à la 3ᵉ personne du singulier.',
     },
     {
       id: 'm11-7', type: 'qcm',
-      prompt: 'Jag var på semester ___ veckan. (dernière)',
-      options: ['i förra', 'i nästa', 'på', 'den'],
-      answer: 0,
-      speakText: 'Jag var på semester i förra veckan.',
-      explain: '« I förra veckan » = la semaine dernière (passé). « Nästa vecka » = la semaine prochaine.'
+      prompt: 'Quand est Suédoises nationaldag ?',
+      options: ['den 6 januari', 'den 6 juni', 'den 13 december', 'den 24 december'],
+      answer: 1,
+      explain: 'Sveriges nationaldag firas den 6 juni.',
     },
     {
       id: 'm11-8', type: 'qcm',
-      prompt: 'Jag ska till Paris ___ augusti. (préposition devant un mois)',
-      options: ['i', 'på', 'den', 'om'],
+      prompt: 'Complétez : I Sverige ___ man mycket kaffe.',
+      options: ['dricker', 'drickit', 'dricka', 'dricks'],
       answer: 0,
-      speakText: 'Jag ska till Paris i augusti.',
-      explain: 'Avant un mois (ou une année) : « i ». « I augusti » = en août.'
+      explain: 'man + verbe au présent (3ᵉ personne du singulier) : man dricker = on boit.',
     },
     {
       id: 'm11-9', type: 'match',
-      prompt: 'Associe chaque jour de la semaine à sa traduction.',
-      pairs: [['måndag', 'lundi'], ['tisdag', 'mardi'], ['onsdag', 'mercredi'], ['torsdag', 'jeudi'], ['fredag', 'vendredi'], ['lördag', 'samedi'], ['söndag', 'dimanche']]
+      prompt: 'Associez les fêtes à leur date ou période.',
+      pairs: [
+        ['lucia', '13 december'],
+        ['nationaldag', '6 juni'],
+        ['midsommar', 'en juni (la mi-été)'],
+        ['jul', 'december (Noël)'],
+        ['påsk', 'i våren (Pâques)'],
+      ],
     },
     {
       id: 'm11-10', type: 'match',
-      prompt: 'Associe chaque mois à sa traduction.',
-      pairs: [['januari', 'janvier'], ['mars', 'mars'], ['maj', 'mai'], ['augusti', 'août'], ['oktober', 'octobre'], ['december', 'décembre']]
+      prompt: 'Associez les personnes.',
+      pairs: [
+        ['en sambo', 'un・e conjoint・e (on vit ensemble)'],
+        ['en singel', 'célibataire'],
+        ['en vän', 'ami(e)'],
+        ['ett barn', 'un enfant'],
+        ['en familj', 'une famille'],
+      ],
     },
     {
       id: 'm11-11', type: 'match',
-      prompt: 'Associe chaque expression de temps à sa traduction.',
-      pairs: [['nu', 'maintenant'], ['idag', 'aujourd’hui'], ['imorgon', 'demain'], ['igår', 'hier'], ['varje dag', 'chaque jour'], ['ibland', 'parfois'], ['alltid', 'toujours'], ['aldrig', 'jamais']]
+      prompt: 'Associez la culture suédoise.',
+      pairs: [
+        ['fika', 'la pause café et gâteau'],
+        ['kanelbulle', 'le pain à la cannelle'],
+        ['fredagsmys', 'le soirée cosy du vendredi'],
+        ['mysigt', 'cosy, chaleureux'],
+        ['lagom', 'juste ce qu’il faut'],
+      ],
     },
     {
-      id: 'm11-12', type: 'fill',
-      prompt: 'Klockan är halv ___. (17h30)',
-      word: 'fyra',
-      bank: ['fyra', 'fem', 'sex', 'två'],
-      explain: '« Halv fyra » = demi-quatre = 17h30. On vise toujours l’heure suivante.'
+      id: 'm11-12', type: 'match',
+      prompt: 'Associez les saisons et les boissons.',
+      pairs: [
+        ['sommar', 'été'],
+        ['vinter', 'hiver'],
+        ['snö', 'neige'],
+        ['sol', 'soleil'],
+        ['kaffe', 'café'],
+        ['te', 'thé'],
+      ],
     },
     {
       id: 'm11-13', type: 'fill',
-      prompt: 'Jag har födelsedagen den 15 ___. (juillet)',
-      word: 'juli',
-      bank: ['juli', 'juni', 'augusti', 'mars'],
-      explain: '« Juli » = juillet. Date : « den » + nombre + mois.'
+      prompt: 'Complétez : Jag är ___ svensk.',
+      word: 'också',
+      bank: ['också', 'heller', 'inte', 'aldrig'],
+      explain: 'också = aussi, après le verbe : Jag är också svensk.',
+      hint: 'Ce mot signifie « aussi ».',
     },
     {
       id: 'm11-14', type: 'fill',
-      prompt: '___ söndag ska jag städa. (Le)',
-      word: 'På',
-      bank: ['På', 'I', 'Den', 'Om'],
-      explain: 'Jour de la semaine → « på ». « På söndag » = le dimanche (prochain, en général).'
+      prompt: 'Complétez : Inte jag ___.',
+      word: 'heller',
+      bank: ['heller', 'också', 'bara', 'vet'],
+      explain: 'La réponse figée « moi non plus » : Inte jag heller.',
     },
     {
       id: 'm11-15', type: 'fill',
-      prompt: 'Jag tränar ___ vecka. (chaque)',
-      word: 'varje',
-      bank: ['varje', 'en', 'alla', 'vissa'],
-      explain: '« Varje vecka » = chaque semaine. « Alla » serait pour le pluriel : « alla veckor ».'
+      prompt: 'Complétez : Vi har två ___. (des enfants)',
+      word: 'barn',
+      bank: ['barn', 'barnen', 'barns', 'barnar'],
+      explain: 'ett barn → två barn : pluriel invariable. « barnen » = les enfants (forme définie).',
     },
     {
-      id: 'm11-16', type: 'listen',
-      prompt: 'Que dit la personne ?',
-      sentence: 'Klockan är två och fem.',
-      options: [
-        'Il est deux heures cinq.',
-        'Il est deux heures trente.',
-        'Il est cinq heures deux.',
-        'Il est deux heures moins cinq.'
-      ],
-      answer: 0,
-      explain: '« Två och fem » = deux heures cinq.'
+      id: 'm11-16', type: 'fill',
+      prompt: 'Complétez : Hon har två ___. (des amis)',
+      word: 'vänner',
+      bank: ['vänner', 'vänar', 'väner', 'vener'],
+      explain: 'en vän → vänner : pluriel avec ö.',
     },
     {
       id: 'm11-17', type: 'listen',
-      prompt: 'Que dit la personne ?',
-      sentence: 'Imorgon är det fredag.',
+      prompt: 'Écoutez la phrase, puis choisissez sa traduction.',
+      sentence: 'Jag dricker också kaffe.',
       options: [
-        'Demain, c’est vendredi.',
-        'Hier, c’était vendredi.',
-        'Aujourd’hui, c’est vendredi.',
-        'Après-demain, c’est vendredi.'
+        'Je bois du café aussi.',
+        'Je ne bois pas de café.',
+        'Je bois du thé aussi.',
+        'Je veux du café.',
       ],
       answer: 0,
-      explain: '« Imorgon » = demain. « Det är fredag » = c’est vendredi.'
+      explain: 'också = aussi, après le verbe dricker.',
     },
     {
       id: 'm11-18', type: 'listen',
-      prompt: 'Que dit la personne ?',
-      sentence: 'Jag har födelsedagen i juni.',
+      prompt: 'Écoutez la phrase, puis choisissez sa traduction.',
+      sentence: 'Inte jag heller.',
+      options: ['Moi aussi.', 'Moi non plus.', 'Je non plus.', 'Moi, oui.'],
+      answer: 1,
+      explain: 'Réponse figée à une phrase négative : Inte jag heller. = Moi non plus.',
+    },
+    {
+      id: 'm11-19', type: 'listen',
+      prompt: 'Écoutez la phrase, puis choisissez sa traduction.',
+      sentence: 'I Sverige firar man lucia den 13 december.',
       options: [
-        'Mon anniversaire est en juin.',
-        'Mon anniversaire est en juillet.',
-        'Je suis né en juin.',
-        'Mon anniversaire est le 6 juin.'
+        'En Suède, on fête Lucia le 13 décembre.',
+        'En Suède, on fête la nationaldag le 6 juin.',
+        'Au Danemark, on fête Lucia le 13 décembre.',
+        'En Suède, Lucia fête Noël.',
       ],
       answer: 0,
-      explain: '« Födelsedag » = anniversaire. « I juni » = en juin.'
+      explain: 'firar = fête (celebrates) ; man = on ; den 13 december = le 13 décembre.',
     },
     {
-      id: 'm11-19', type: 'dictee',
-      prompt: 'Écoute et écris le mot (6 lettres).',
-      text: 'måndag',
-      explain: 'M-Å-N-D-A-G : « måndag » (lundi).'
-    },
-    {
-      id: 'm11-20', type: 'dictee',
-      prompt: 'Écoute et écris le mot (6 lettres).',
-      text: 'lördag',
-      explain: 'L-Ö-R-D-A-G : « lördag » (samedi).'
+      id: 'm11-20', type: 'listen',
+      prompt: 'Écoutez la phrase, puis choisissez sa traduction.',
+      sentence: 'Vi umgås ofta med våra vänner.',
+      options: [
+        'Nous habitons souvent avec nos amis.',
+        'Nous nous fréquentons souvent avec nos amis.',
+        'Nous jouons souvent aux cartes.',
+        'Nous voyageons souvent en été.',
+      ],
+      answer: 1,
+      explain: 'umgås med = fréquenter, voir qqn ; ofta = souvent.',
     },
     {
       id: 'm11-21', type: 'dictee',
-      prompt: 'Écoute et écris le mot (8 lettres).',
-      text: 'december',
-      explain: 'D-E-C-E-M-B-E-R : « december » (décembre).'
+      prompt: 'Dictée — écrivez la phrase en suédois.',
+      text: 'Jag är också svensk.',
+      explain: 'också se place après le verbe : Jag är också svensk.',
     },
     {
-      id: 'm11-22', type: 'translate',
-      fr: 'Il est deux heures trente.',
-      answer: 'Klockan är halv tre.',
-      accept: ['Klockan är halv tre.', 'Klockan är två och trettio.'],
-      speakText: 'Klockan är halv tre.',
-      explain: '« Halv tre » = demi-trois = 14h30. On peut aussi dire « två och trettio ».'
+      id: 'm11-22', type: 'dictee',
+      prompt: 'Dictée — écrivez la phrase en suédois.',
+      text: 'Inte jag heller.',
+      explain: 'Forme figée : inte + sujet + heller. « Inte jag heller. » = Moi non plus.',
     },
     {
-      id: 'm11-23', type: 'translate',
-      fr: 'Demain, c’est lundi.',
-      answer: 'Imorgon är det måndag.',
-      accept: ['Imorgon är det måndag.'],
-      speakText: 'Imorgon är det måndag.',
-      explain: '« Imorgon » = demain. Structure « det är » + jour de la semaine.'
+      id: 'm11-23', type: 'dictee',
+      prompt: 'Dictée — écrivez la phrase en suédois.',
+      text: 'Vi tar en fika klockan tre.',
+      explain: 'ta en fika = prendre le café ; klockan tre = à quinze heures.',
     },
     {
       id: 'm11-24', type: 'translate',
-      fr: 'Je travaille le lundi et le vendredi.',
-      answer: 'Jag arbetar på måndag och fredag.',
-      accept: ['Jag arbetar på måndag och fredag.'],
-      speakText: 'Jag arbetar på måndag och fredag.',
-      explain: 'Jours de la semaine → « på ». Le « och » suffit pour le deuxième jour.'
+      fr: 'Moi aussi.',
+      answer: 'Jag också.',
+      accept: ['Jag också.'],
+      explain: 'Réponse courte à une phrase affirmative : Jag också.',
     },
     {
       id: 'm11-25', type: 'translate',
-      fr: 'Mon anniversaire est le 12 mars.',
-      answer: 'Jag har födelsedagen den 12 mars.',
-      accept: ['Jag har födelsedagen den 12 mars.', 'Min födelsedag är den 12 mars.'],
-      speakText: 'Jag har födelsedagen den tolfte mars.',
-      explain: 'Date : « den » + nombre + mois. « Födelsedag » = anniversaire.'
-    }
+      fr: 'Moi non plus.',
+      answer: 'Inte jag heller.',
+      accept: ['Inte jag heller.'],
+      explain: 'Réponse courte à une phrase négative : Inte jag heller.',
+    },
+    {
+      id: 'm11-26', type: 'translate',
+      fr: 'Je bois aussi du thé.',
+      answer: 'Jag dricker också te.',
+      accept: ['Jag dricker också te.'],
+      explain: 'Te = du thé ; också après le verbe.',
+    },
+    {
+      id: 'm11-27', type: 'translate',
+      fr: 'Elle a deux enfants.',
+      answer: 'Hon har två barn.',
+      accept: ['Hon har två barn.'],
+      explain: 'Två barn : pluriel de « barn » invariable (pas de -ar).',
+    },
+    {
+      id: 'm11-28', type: 'translate',
+      fr: 'En Suède, on parle suédois.',
+      answer: 'I Sverige talar man svenska.',
+      accept: ['I Sverige snackar man svenska.', 'Man talar svenska i Sverige.'],
+      explain: 'man + verbe à la 3ᵉ personne du singulier : man talar. Svenska (la langue) sans article.',
+    },
   ]
 };

@@ -22,12 +22,12 @@ Le dossier `data/` (matériel de référence Rivstart : PDF et audio sous droits
 
 ## Ce qu'il y a dedans
 
-- **18 modules** progressifs (A0 → A2/B1), suivant la progression Rivstart A1+A2 : sons de départ, bases, noms & articles, présent, ordre des mots (SVO / V2), famille & maison, nourriture & restaurants, ville & shopping, passé, futur & modaux, adjectifs & comparaisons, temps & dates, voyage & météo, grande revue finale, puis le bloc avancé : présent parfait (har + supin), santé & corps, travail & opinions, raconter & décrire (som, man, passif).
-- Chaque module : **vocabulaire** (20–35 mots avec traduction), **points de grammaire expliqués en français**, **20–28 exercices**.
+- **21 modules** progressifs (A0 → A2/B1), suivant la progression Rivstart A1+A2 : **M00** = prononciation (les sons du suédois), puis **M01–M20** = les chapitres 1 à 20 : salutations & présentation, « Hur mår du ? », nombres & routine, le futur avec « ska », nöje & hobbies, la famille, à table !, le passé (har + supinum), transports, « Sverige i korthet », les Suédois & leurs vanor, « Vad gillar du ? », hemma/ute & resor, discours rapporté & météo, « Alla, några, ingen & sin », skolan & studierna, boende & comparaisons, jobb & arbetsliv, « Kroppen & hälsan » et « Nyheter & media » (A2/B1).
+- Chaque module : **vocabulaire** (20–35 mots avec traduction), **points de grammaire expliqués en français**, **27 exercices** (M00 : 20 exercices de prononciation).
 - **6 types d'exercices** : QCM, mot manquant (avec banque de mots), association, dictée, compréhension orale, traduction FR → SV.
 - **Prononciation** : MP3 générés (voix suédoise edge-tts) avec repli automatique sur la synthèse vocale du navigateur (Web Speech API, `sv-SE`) si le MP3 est absent. Boutons 🔊 sur le vocabulaire, les questions audio et les dictées, bouton « lent » (vitesse ×0,65). Compatible iPhone / iOS Safari (lecture démarrée directement dans le geste utilisateur).
 - **Cartes mémoire** : « je savais / je revois », avec révisions globales aléatoires.
-- **Tableau de bord** : progression et scores par module, sauvegardés dans `localStorage` (clé `suedois-progress-v1`).
+- **Tableau de bord** : progression et scores par module, sauvegardés dans `localStorage` (clé `suedois-progress-v2`).
 - **Navigation clavier** et mise en page **responsive** (mobile / desktop).
 - **Mode sombre** : bascule dans la barre de titre, mémorisée (`localStorage`), respecte `prefers-color-scheme` par défaut, sans flash au chargement.
 
@@ -36,7 +36,7 @@ Le dossier `data/` (matériel de référence Rivstart : PDF et audio sous droits
 ```
 index.html              page unique (SPA, routage par hash)
 css/style.css           styles
-js/data/module00.js … module17.js   contenu des 18 modules
+js/data/module00.js … module20.js   contenu des 21 modules
 js/app.js               routeur, enregistrement des modules, revue, tableau de bord
 js/quiz.js              moteur des 6 types d'exercices
 js/flashcards.js        cartes mémoire
@@ -71,5 +71,5 @@ Voix essayées : `sv-SE-Sofie3Neural`, `sv-SE-SofiaNeural`, `sv-SE-Gert3Neural` 
 ## Développement
 
 - Les fichiers de données suivent ce schéma : `window.ModuleNN = { id, title, intro, vocab: [{sv, fr}], grammar: [{title, html}], exercises: [{id, type, …}] }`.
-- `app.js` construit le registre `MODULES` à partir de `window.Module00` … `window.Module17` (boucle `i < 18`) ; chaque nouveau module doit aussi avoir son `<script>` dans `index.html`.
+- `app.js` construit le registre `MODULES` à partir de `window.Module00` … `window.Module20` (boucle `i < 21`, avec garde `if (M)`) ; chaque nouveau module doit aussi avoir son `<script>` dans `index.html`.
 - Validation syntaxique rapide (pas de `node` requis) : `python3 tools/check_js.py js/data/moduleNN.js`.

@@ -1,286 +1,352 @@
 /* ============================================================
-   Module 12 — Voyage et météo
+   Module 12 — Vad gillar du ? (Kapitel 12)
    ============================================================ */
 window.Module12 = {
   id: '12',
-  title: 'Voyage & météo',
-  intro: 'Parler du temps qu’il fait, de l’avion, du train, de l’hôtel. Tout le vocabulaire pour voyager en Suède : aéroport, billets, bagages, et les classiques du suédois « det är varmt » et « det regnar ».',
+  title: 'Vad gillar du ?',
+  intro: 'Goûts alimentaires, fréquence (alltid…aldrig) et subordonnées (att, när, eftersom, om). L’équivalent du Kapitel 12 de Rivstart A1+A2.',
 
   vocab: [
-    { sv: 'pass', fr: 'passeport' },
-    { sv: 'biljett', fr: 'billet' },
-    { sv: 'bagage', fr: 'bagages' },
-    { sv: 'handbagage', fr: 'bagage cabine' },
-    { sv: 'avgång', fr: 'départ' },
-    { sv: 'ankomst', fr: 'arrivée' },
-    { sv: 'terminal', fr: 'terminal' },
-    { sv: 'flyg', fr: 'avion / vol' },
-    { sv: 'hyrbil', fr: 'voiture de location' },
-    { sv: 'hotell', fr: 'hôtel' },
-    { sv: 'rum', fr: 'chambre' },
-    { sv: 'säng', fr: 'lit' },
-    { sv: 'toalett', fr: 'toilettes' },
-    { sv: 'väder', fr: 'temps / météo' },
-    { sv: 'sol', fr: 'soleil' },
-    { sv: 'regn', fr: 'pluie' },
-    { sv: 'snö', fr: 'neige' },
-    { sv: 'moln', fr: 'nuages' },
-    { sv: 'vind', fr: 'vent' },
-    { sv: 'varmt', fr: 'chaud (il fait)' },
-    { sv: 'kallt', fr: 'froid (il fait)' },
-    { sv: 'soligt', fr: 'ensoleillé' },
-    { sv: 'regnigt', fr: 'pluvieux' },
-    { sv: 'molnigt', fr: 'nuageux' },
-    { sv: 'det regnar', fr: 'il pleut' },
-    { sv: 'det snöar', fr: 'il neige' },
-    { sv: 'resa', fr: 'voyage' },
-    { sv: 'åka på resa', fr: 'partir en voyage' }
+    { sv: 'gillar', fr: 'aime (verbe gilla)' },
+    { sv: 'tycker om', fr: 'aimer, apprécier' },
+    { sv: 'glass', fr: 'glace (glacé)' },
+    { sv: 'jordgubbar', fr: 'fraises (pluriel)' },
+    { sv: 'pannkakor', fr: 'pannes (pluriel)' },
+    { sv: 'köttbullar', fr: 'boulettes de viande (pluriel)' },
+    { sv: 'köttfärssås', fr: 'sauce bolognaise' },
+    { sv: 'spagetti', fr: 'spaghetti' },
+    { sv: 'sushi', fr: 'sushi' },
+    { sv: 'lax', fr: 'saumon' },
+    { sv: 'sill', fr: 'hareng (mariné)' },
+    { sv: 'korv', fr: 'saucisse' },
+    { sv: 'grönsaker', fr: 'légumes (pluriel)' },
+    { sv: 'potatis', fr: 'pomme de terre' },
+    { sv: 'fisk', fr: 'poisson' },
+    { sv: 'älg', fr: 'élan (d’Europe)' },
+    { sv: 'lingonsylt', fr: 'confiture d’airelles' },
+    { sv: 'råg', fr: 'seigle (pain de seigle)' },
+    { sv: 'godis', fr: 'bonbons, confiseries' },
+    { sv: 'ost', fr: 'fromage' },
+    { sv: 'alltid', fr: 'toujours' },
+    { sv: 'ofta', fr: 'souvent' },
+    { sv: 'ibland', fr: 'parfois' },
+    { sv: 'sällan', fr: 'rarement' },
+    { sv: 'aldrig', fr: 'jamais (ne…jamais)' },
   ],
 
   grammar: [
     {
-      title: 'Parler de la météo : det är + adjectif',
+      title: 'Exprimer ses goûts : gillar / tycker om',
       html: `
-<p>Comme « det » (ce) est neutre, les adjectifs météo prennent la <b>forme ett- (-t)</b> :</p>
-<table class="vocab-table">
-  <thead><tr><th>Suédois</th><th>Français</th></tr></thead>
-  <tbody>
-    <tr><td>Det är <b>varmt</b>.</td><td>Il fait chaud.</td></tr>
-    <tr><td>Det är <b>kallt</b>.</td><td>Il fait froid.</td></tr>
-    <tr><td>Det är <b>soligt</b>.</td><td>Il fait du soleil / c’est ensoleillé.</td></tr>
-    <tr><td>Det är <b>regnigt</b>.</td><td>Il fait pluvieux.</td></tr>
-    <tr><td>Det är <b>molnigt</b>.</td><td>Il est nuageux.</td></tr>
-    <tr><td>Vädret är <b>fint</b>.</td><td>Il fait beau.</td></tr>
-  </tbody>
-</table>
-<p>Pour demander : <i><b>Hur är vädret?</b></i> (Comment est le temps ?) · <i>Hur är vädret <b>idag</b>?</i> (Comment est le temps aujourd’hui ?)</p>`
+  <p>Deux verbes très courants pour parler de ses goûts :</p>
+  <ul>
+    <li><strong>gilla</strong> : <em>Jag gillar glass.</em> (J’aime la glace.) — <em>Jag gillar <strong>inte</strong> fisk.</em></li>
+    <li><strong>tycker om</strong> : <em>Jag tycker om lax.</em> (J’aime le saumon.) — <em>Jag tycker <strong>inte</strong> om sushi.</em></li>
+  </ul>
+  <p>Au interrogatif, le verbe passe en premier : <em><strong>Gillar</strong> du glass?</em> / <em><strong>Tycker</strong> du om fisk?</em></p>
+  <p>Avec un autre verbe, on emploie <strong>att + infinitif</strong> : <em>Jag gillar <strong>att äta</strong> pannkakor.</em> (J’aime manger des crêpes.)</p>`
     },
     {
-      title: 'Il pleut, il neige, il vente : les verbes météo',
+      title: 'La fréquence : alltid, ofta, ibland, sällan, aldrig',
       html: `
-<p>Avec un sujet « det », les verbes météo sont très simples :</p>
-<ul>
-  <li><i>Det <b>regnar</b>.</i> — Il pleut.</li>
-  <li><i>Det <b>snöar</b>.</i> — Il neige.</li>
-  <li><i>Det <b>blåser</b>.</i> — Il vente.</li>
-</ul>
-<p>Le substantif est utile aussi : « <b>sol</b> » (soleil), « <b>regn</b> » (pluie), « <b>snö</b> » (neige), « <b>moln</b> » (nuages), « <b>vind</b> » (vent) :</p>
-<ul>
-  <li><i>Vi väntar på <b>sol</b>.</i> — Nous attendons le soleil.</li>
-  <li><i>Det är mycket <b>regn</b> i november.</i> — Il pleut beaucoup en novembre.</li>
-</ul>`
+  <p>Les mots de fréquence se placent <strong>après le verbe</strong> :</p>
+  <ul>
+    <li><em>Jag äter <strong>alltid</strong> frukost.</em> (Je mange toujours le petit-déjeuner.)</li>
+    <li><em>Vi gillar <strong>ofta</strong> sushi.</em></li>
+    <li><em>Hon dricker kaffe <strong>ibland</strong>.</em></li>
+    <li><em>Jag äter <strong>sällan</strong> kött.</em></li>
+    <li><em>Jag äter <strong>aldrig</strong> godis.</em> (Je ne mange jamais de bonbons.)</li>
+  </ul>
+  <p>⚠️ <strong>aldrig</strong> contient déjà la négation : jamais de « inte » avec ! On dit <em>Jag äter aldrig fisk.</em> — et NON « Jag äter inte aldrig fisk ».</p>`
+    },    {
+      title: 'La subordonnée avec « att »',
+      html: `
+  <p>Après <strong>att</strong> (que), le verbe se place <strong>à la fin</strong> de sa proposition :</p>
+  <ul>
+    <li><em>Jag tror <strong>att</strong> han <strong>kommer</strong>.</em> (Je pense qu’il vient.)</li>
+    <li><em>Jag vet <strong>att</strong> hon <strong>gillar</strong> inte fisk.</em></li>
+    <li><em>Jag tycker <strong>att</strong> maten <strong>är</strong> god.</em> (Je trouve que la nourriture est bonne.)</li>
+  </ul>
+  <p>⚠️ Ne pas confondre : <strong>tycker om</strong> = aimer qqch, mais <strong>tycker att</strong> = trouver que / être d’avis que.</p>`
     },
     {
-      title: 'À l’aéroport et à l’hôtel',
+      title: 'Les subordonnées : när, eftersom, om',
       html: `
-<p>Les phrases indispensables :</p>
-<ul>
-  <li><i><b>Jag vill ha</b> ett rum med två sängar.</i> — Je voudrais une chambre avec deux lits.</li>
-  <li><i>Jag vill <b>checka in</b> mitt bagage.</i> — Je voudrais enregistrer mes bagages.</li>
-  <li><i><b>Var är</b> toaletten?</i> — Où sont les toilettes ?</li>
-  <li><i>Min biljett <b>kostar</b> 500 kronor.</i> — Mon billet coûte 500 couronnes.</li>
-  <li><i>Tåget har <b>avgång</b> kl. 14.30.</i> — Le train part à 14h30.</li>
-</ul>
-<p>« <b>Avgång</b> » = départ, « <b>ankomst</b> » = arrivée : tu les verras partout sur les panneaux. « <b>Handbagage</b> » = bagage cabine (le bagage que tu gardes avec toi).</p>`
-    }
+  <p>Trois conjonctions très utiles, avec le verbe en fin de proposition :</p>
+  <ul>
+    <li><strong>när</strong> (quand) : <em>Jag äter frukost <strong>när</strong> jag kommer hem.</em></li>
+    <li><strong>eftersom</strong> (parce que) : <em>Jag äter inte kött <strong>eftersom</strong> jag är vegetarian.</em></li>
+    <li><strong>om</strong> (si) : <em><strong>Om</strong> det regnar, stannar vi hemma.</em> (S’il pleut, nous restons à la maison.)</li>
+  </ul>
+  <p>💡 <strong>eftersom</strong> introduit la CAUSE : <em>Jag stannar hemma eftersom det regnar.</em> (Je reste à la maison parce qu’il pleut.)</p>`
+    },
+    {
+      title: 'Proposition subordonnée en premier : le verbe d’abord',
+      html: `
+  <p>Quand la phrase commence par la subordonnée, la principale commence par le <strong>verbe</strong> (règle du V2) :</p>
+  <ul>
+    <li><em><strong>När</strong> Lena kommer hem, <strong>dricker</strong> hon kaffe.</em></li>
+    <li><em><strong>Om</strong> du är hungrig, <strong>ta</strong> en pannkaka!</em></li>
+  </ul>
+  <p>Comparez : <em>Jag dricker kaffe när Lena kommer hem.</em> (subordonnée après → ordre normal).</p>
+  <p>⚠️ « När Lena kommer hem, hon dricker kaffe » est FAUX : le verbe doit précéder le sujet.</p>`
+    },
+    {
+      title: 'Préférer : hellre / föredrar',
+      html: `
+  <ul>
+    <li><strong>föredrar … framför …</strong> : <em>Jag föredrar te framför kaffe.</em> (Je préfère le thé au café.)</li>
+    <li><strong>hellre</strong> (plutôt) : <em>Jag vill hellre stanna hemma.</em> (Je préfère rester à la maison.)</li>
+    <li><em>Vad vill du hellre äta — fisk eller kött?</em></li>
+  </ul>
+  <p>💡 <strong>hellre</strong> se place après le verbe : <em>jag vill hellre</em>, <em>jag dricker hellre te</em>.</p>`
+    },
   ],
 
   exercises: [
     {
       id: 'm12-1', type: 'qcm',
-      prompt: 'I Sverige är det ___ i juli. (ensoleillé)',
-      options: ['soligt', 'kallt', 'regnigt', 'molnigt'],
+      prompt: 'Choisissez la phrase correcte : « J’aime le saumon. »',
+      options: ['Jag gillar lax.', 'Jag gillar till lax.', 'Jag tycker lax.', 'Jag gillar att lax.'],
       answer: 0,
-      speakText: 'I Sverige är det soligt i juli.',
-      explain: '« Soligt » = ensoleillé. Forme ett- après « är » (sujet « det » neutre).'
+      explain: 'gillar + nom : Jag gillar lax. (att ne s’emploie qu’avec un infinitif : gillar att äta…)',
     },
     {
       id: 'm12-2', type: 'qcm',
-      prompt: 'Det ___ just nu. (il pleut)',
-      options: ['regnar', 'snöar', 'blåser', 'solar'],
+      prompt: 'Où place-t-on « ofta » (souvent) ?',
+      options: [
+        'Après le verbe : Jag äter ofta fisk.',
+        'Avant le verbe : Jag ofta äter fisk.',
+        'En première position : Ofta jag äter fisk.',
+        'À la fin : Jag äter fisk ofta.',
+      ],
       answer: 0,
-      speakText: 'Det regnar just nu.',
-      explain: '« Det regnar » = il pleut. Le verbe météo prend la marque -ar au présent.'
+      explain: 'Le mot de fréquence se place après le verbe : Jag äter ofta fisk.',
     },
     {
       id: 'm12-3', type: 'qcm',
-      prompt: 'På vintern är det ___ i Stockholm. (froid)',
-      options: ['kallt', 'varmt', 'soligt', 'varma'],
-      answer: 0,
-      speakText: 'På vintern är det kallt i Stockholm.',
-      explain: '« Kallt » = froid (forme ett-). « Vintern » = l’hiver.'
+      prompt: 'Choisissez la phrase correcte : « Je ne mange jamais de viande. »',
+      options: ['Jag äter inte aldrig kött.', 'Jag äter aldrig kött.', 'Jag aldrig äter kött.', 'Jag inte äter aldrig kött.'],
+      answer: 1,
+      explain: 'aldrig contient déjà la négation : jamais de « inte » avec !',
+      hint: 'aldrig = ne…jamais (toute seule).',
     },
     {
       id: 'm12-4', type: 'qcm',
-      prompt: '___ rum är stort. (Ma chambre — « rum » est ett-)',
-      options: ['Mitt', 'Min', 'Mina', 'Mitte'],
+      prompt: 'Choisissez la phrase correcte : « Je pense qu’il vient. »',
+      options: ['Jag tror att han kommer.', 'Jag tror att kommer han.', 'Jag tror han att kommer.', 'Jag tror kommer han.'],
       answer: 0,
-      speakText: 'Mitt rum är stort.',
-      explain: '« Rum » est un nom ett- → possessif « mitt » (pas « min » qui est pour les noms en-).'
+      explain: 'Après « att », le verbe va à la fin : …att han kommer.',
     },
     {
       id: 'm12-5', type: 'qcm',
-      prompt: 'Var är ___? (le passeport, défini)',
-      options: ['passet', 'passen', 'pass', 'passa'],
+      prompt: 'Complétez : « När bussen kommer, ___ vi. »',
+      options: ['går', 'vi går', 'att går', 'kommer'],
       answer: 0,
-      speakText: 'Var är passet?',
-      explain: '« Pass » est ett- → forme définie « passet ». « Var är passet? » = Où est le passeport ?'
+      explain: 'Subordonnée en premier → la principale commence par le verbe : går vi (pas « vi går »).',
+      hint: 'Règle du V2 : le verbe en 2ᵉ position.',
     },
     {
       id: 'm12-6', type: 'qcm',
-      prompt: 'Tåget har ___ kl. 14.30. (départ)',
-      options: ['avgång', 'ankomst', 'resa', 'biljett'],
+      prompt: 'Complétez : « Nisse äter inte kött ___ han är vegetarian. »',
+      options: ['eftersom', 'när', 'om', 'att'],
       answer: 0,
-      speakText: 'Tåget har avgång klockan fjorton trettio.',
-      explain: '« Avgång » = départ, « ankomst » = arrivée. « Har avgång » = part.'
+      explain: 'eftersom = parce que : on donne la cause (il est végétarien).',
     },
     {
       id: 'm12-7', type: 'qcm',
-      prompt: 'Comment dit-on « Comment est le temps ? »',
-      options: ['Hur är vädret?', 'Vad är vädret?', 'Hur väder är det?', 'Var är vädret?'],
+      prompt: 'Complétez : « Jag ___ om lax. » (j’aime le saumon)',
+      options: ['tycker', 'tror', 'gillar', 'vet'],
       answer: 0,
-      speakText: 'Hur är vädret?',
-      explain: '« Hur är vädret? » = Comment est le temps ? Question en « hur » + verbe + sujet.'
+      explain: 'tycker om = aimer. Avec « om », on ne peut pas employer gillar (gillar se construit sans préposition).',
     },
     {
       id: 'm12-8', type: 'qcm',
-      prompt: 'Jag vill ___ mitt bagage. (enregistrer)',
-      options: ['checka in', 'checka ut', 'köpa', 'sova'],
+      prompt: 'Choisissez la phrase correcte : « Je préfère le thé au café. »',
+      options: ['Jag föredrar te framför kaffe.', 'Jag hellre te än kaffe.', 'Jag föredrar te till kaffe.', 'Jag preferring te framför kaffe.'],
       answer: 0,
-      speakText: 'Jag vill checka in mitt bagage.',
-      explain: '« Checka in » = enregistrer (bagages) / faire sa valise d’enregistrement. « Checka ut » = défaire / sortir.'
+      explain: 'föredrar X framför Y = préférer X à Y.',
     },
     {
       id: 'm12-9', type: 'match',
-      prompt: 'Associe chaque élément météo à sa traduction.',
-      pairs: [['sol', 'soleil'], ['regn', 'pluie'], ['snö', 'neige'], ['moln', 'nuages'], ['vind', 'vent']]
+      prompt: 'Associez la cuisine suédoise.',
+      pairs: [
+        ['glass', 'glacé'],
+        ['köttbullar', 'boulettes de viande'],
+        ['lax', 'saumon'],
+        ['sill', 'hareng mariné'],
+        ['korv', 'saucisse'],
+        ['godis', 'bonbons'],
+      ],
     },
     {
       id: 'm12-10', type: 'match',
-      prompt: 'Associe chaque adjectif météo à sa traduction.',
-      pairs: [['varmt', 'chaud'], ['kallt', 'froid'], ['soligt', 'ensoleillé'], ['regnigt', 'pluvieux'], ['molnigt', 'nuageux']]
+      prompt: 'Associez encore de la nourriture.',
+      pairs: [
+        ['pannkakor', 'crêpes'],
+        ['lingonsylt', 'confiture d’airelles'],
+        ['jordgubbar', 'fraises'],
+        ['älg', 'élan'],
+        ['potatis', 'pomme de terre'],
+        ['ost', 'fromage'],
+      ],
     },
     {
       id: 'm12-11', type: 'match',
-      prompt: 'Associe chaque mot du voyage à sa traduction.',
-      pairs: [['pass', 'passeport'], ['biljett', 'billet'], ['bagage', 'bagages'], ['avgång', 'départ'], ['ankomst', 'arrivée'], ['hotell', 'hôtel']]
+      prompt: 'Associez les mots de fréquence.',
+      pairs: [
+        ['alltid', 'toujours'],
+        ['ofta', 'souvent'],
+        ['ibland', 'parfois'],
+        ['sällan', 'rarement'],
+        ['aldrig', 'jamais'],
+      ],
     },
     {
-      id: 'm12-12', type: 'fill',
-      prompt: 'Det är ___ i mars. (froid)',
-      word: 'kallt',
-      bank: ['kallt', 'varmt', 'soligt', 'kalla'],
-      explain: '« Kallt » = froid (forme ett- après « det är »).'
+      id: 'm12-12', type: 'match',
+      prompt: 'Associez les mots de liaison et d’opinion.',
+      pairs: [
+        ['att', 'que'],
+        ['eftersom', 'parce que'],
+        ['när', 'quand'],
+        ['om', 'si'],
+        ['tycker om', 'aimer qqch'],
+      ],
     },
     {
       id: 'm12-13', type: 'fill',
-      prompt: 'Jag har ___ bagage. (léger)',
-      word: 'lätt',
-      bank: ['lätt', 'lätta', 'lättare', 'lättast'],
-      explain: 'Devant un nom sans article, l’adjectif reste à la base : « lätt bagage » = bagage léger.'
+      prompt: 'Complétez : Jag gillar ___ och jordgubbar. (glace)',
+      word: 'glass',
+      bank: ['glass', 'fisk', 'ost', 'sill'],
+      explain: 'glass = glace ; « Jag gillar glass. » — attention, gillar s’écrit avec deux l.',
+      hint: 'Ce mot commence par g et se prononce « gille ».',
     },
     {
       id: 'm12-14', type: 'fill',
-      prompt: 'Jag åker ___ tåg till Göteborg. (en train)',
-      word: 'med',
-      bank: ['med', 'till', 'på', 'om'],
-      explain: '« Åka med tåg » = aller en train. « Med » = avec / en (moyen de transport).'
+      prompt: 'Complétez : Jag äter ___ frukost. (toujours)',
+      word: 'alltid',
+      bank: ['alltid', 'aldrig', 'sällan', 'när'],
+      explain: 'alltid = toujours, après le verbe : Jag äter alltid frukost.',
     },
     {
       id: 'm12-15', type: 'fill',
-      prompt: 'Vädret är ___ i augusti. (ensoleillé)',
-      word: 'soligt',
-      bank: ['soligt', 'solig', 'soliga', 'soligast'],
-      explain: '« Vädret » est ett- (défini) → « soligt ». « Sol » = soleil.'
+      prompt: 'Complétez : Jag äter inte fisk ___ jag inte gillar den.',
+      word: 'eftersom',
+      bank: ['eftersom', 'att', 'och', 'men'],
+      explain: 'eftersom = parce que ; le verbe de la subordonnée va à la fin.',
+      hint: 'Cette conjonction introduit la cause.',
     },
     {
-      id: 'm12-16', type: 'listen',
-      prompt: 'Que dit la personne ?',
-      sentence: 'Det är varmt och soligt idag.',
-      options: [
-        'Il fait chaud et ensoleillé aujourd’hui.',
-        'Il fait froid et nuageux aujourd’hui.',
-        'Il pleut aujourd’hui.',
-        'Il fait doux ce soir.'
-      ],
-      answer: 0,
-      explain: '« Varmt och soligt » = chaud et ensoleillé. « Idag » = aujourd’hui.'
+      id: 'm12-16', type: 'fill',
+      prompt: 'Complétez : ___ du gillar sushi ?',
+      word: 'Gillar',
+      bank: ['Gillar', 'Tycker', 'Tror', 'Gör'],
+      explain: 'Question avec gillar → verbe en premier : Gillar du…? (Tycker demanderait « om ».)',
     },
     {
       id: 'm12-17', type: 'listen',
-      prompt: 'Que dit la personne ?',
-      sentence: 'Var är toaletten?',
+      prompt: 'Écoutez la phrase, puis choisissez sa traduction.',
+      sentence: 'Jag tycker om lax men jag gillar inte sill.',
       options: [
-        'Où sont les toilettes ?',
-        'Où est la billetterie ?',
-        'Où est le terminal ?',
-        'Où est la chambre ?'
+        'J’aime le saumon mais je n’aime pas le hareng.',
+        'Je n’aime pas le saumon mais j’aime le hareng.',
+        'J’aime le saumon et le hareng.',
+        'Je préfère le hareng au saumon.',
       ],
       answer: 0,
-      explain: '« Toalett » = toilettes (forme définie « toaletten »). « Var är…? » = Où est… ?'
+      explain: 'tycker om = aimer ; gillar inte = ne pas aimer ; men = mais.',
     },
     {
       id: 'm12-18', type: 'listen',
-      prompt: 'Que dit la personne ?',
-      sentence: 'Det regnar mycket i november.',
+      prompt: 'Écoutez la phrase, puis choisissez sa traduction.',
+      sentence: 'När det regnar, stannar vi hemma.',
       options: [
-        'Il pleut beaucoup en novembre.',
-        'Il neige beaucoup en novembre.',
-        'Il fait beau en novembre.',
-        'Il vente beaucoup en novembre.'
+        'Quand il pleut, nous restons à la maison.',
+        'Quand il pleut, nous sortons.',
+        'S’il pleut, nous jouons au football.',
+        'Parce qu’il pleut, nous partons.',
       ],
       answer: 0,
-      explain: '« Det regnar » = il pleut. « Mycket » = beaucoup. « I november » = en novembre.'
+      explain: 'Subordonnée en premier → la principale commence par le verbe : stannar vi.',
     },
     {
-      id: 'm12-19', type: 'dictee',
-      prompt: 'Écoute et écris le mot (4 lettres).',
-      text: 'säng',
-      explain: 'S-Ä-N-G : « säng » (lit).'
+      id: 'm12-19', type: 'listen',
+      prompt: 'Écoutez la phrase, puis choisissez sa traduction.',
+      sentence: 'Jag tror att hon gillar sushi.',
+      options: [
+        'Je pense qu’elle aime les sushis.',
+        'Je sais qu’elle aime le poisson.',
+        'Elle pense que j’aime les sushis.',
+        'Je pense qu’elle aime le hareng.',
+      ],
+      answer: 0,
+      explain: 'tror att = penser que ; après « att », le verbe va à la fin.',
     },
     {
-      id: 'm12-20', type: 'dictee',
-      prompt: 'Écoute et écris le mot (4 lettres).',
-      text: 'regn',
-      explain: 'R-E-G-N : « regn » (pluie).'
+      id: 'm12-20', type: 'listen',
+      prompt: 'Écoutez la phrase, puis choisissez sa traduction.',
+      sentence: 'Jag äter aldrig godis på morgonen.',
+      options: [
+        'Je ne mange jamais de bonbons le matin.',
+        'Je mange toujours des bonbons le matin.',
+        'Je mange parfois des bonbons le soir.',
+        'Je mange des bonbons parce que j’ai faim.',
+      ],
+      answer: 0,
+      explain: 'aldrig = ne…jamais (sans « inte ») ; på morgonen = le matin.',
     },
     {
       id: 'm12-21', type: 'dictee',
-      prompt: 'Écoute et écris le mot (6 lettres).',
-      text: 'bagage',
-      explain: 'B-A-G-A-G-E : « bagage » (bagages).'
+      prompt: 'Dictée — écrivez la phrase en suédois.',
+      text: 'Jag gillar inte fisk.',
+      explain: 'inte se place après le verbe : gillar inte. « fisk » = poisson.',
     },
     {
-      id: 'm12-22', type: 'translate',
-      fr: 'Il fait froid aujourd’hui.',
-      answer: 'Det är kallt idag.',
-      accept: ['Det är kallt idag.'],
-      speakText: 'Det är kallt idag.',
-      explain: '« Det är kallt » = il fait froid. Forme ett- de « kall ».'
+      id: 'm12-22', type: 'dictee',
+      prompt: 'Dictée — écrivez la phrase en suédois.',
+      text: 'Jag tror att hon gillar sushi.',
+      explain: 'Après « att », le verbe va à la fin de sa proposition : …att hon gillar sushi.',
     },
     {
-      id: 'm12-23', type: 'translate',
-      fr: 'Où est le terminal de départ ?',
-      answer: 'Var är avgångsterminalen?',
-      accept: ['Var är avgångsterminalen?'],
-      speakText: 'Var är avgångsterminalen?',
-      explain: '« Avgång » = départ + « terminal » = « avgångsterminal », défini : « avgångsterminalen ».'
+      id: 'm12-23', type: 'dictee',
+      prompt: 'Dictée — écrivez la phrase en suédois.',
+      text: 'Vi äter alltid frukost hemma.',
+      explain: 'alltid (toujours) se place après le verbe : äter alltid.',
     },
     {
       id: 'm12-24', type: 'translate',
-      fr: 'Mes bagages sont lourds.',
-      answer: 'Mitt bagage är tungt.',
-      accept: ['Mitt bagage är tungt.'],
-      speakText: 'Mitt bagage är tungt.',
-      explain: '« Bagage » est ett- → « mitt » (mes, neutre) et « tungt » (forme ett-).'
+      fr: 'J’aime la glace.',
+      answer: 'Jag gillar glass.',
+      accept: ['Jag gillar glass.'],
+      explain: 'gillar + nom (sans préposition ni att).',
     },
     {
       id: 'm12-25', type: 'translate',
-      fr: 'Je voudrais une chambre avec deux lits.',
-      answer: 'Jag vill ha ett rum med två sängar.',
-      accept: ['Jag vill ha ett rum med två sängar.'],
-      speakText: 'Jag vill ha ett rum med två sängar.',
-      explain: '« Jag vill ha » = je voudrais. « Rum » est ett- → « ett rum ». « Sängar » = lits (pluriel).'
-    }
+      fr: 'Je n’aime pas le poisson.',
+      answer: 'Jag gillar inte fisk.',
+      accept: ['Jag gillar inte fisk.', 'Jag tycker inte om fisk.'],
+      explain: 'Négation avec inte après le verbe — ou avec tycker om : tycker inte om.',
+    },
+    {
+      id: 'm12-26', type: 'translate',
+      fr: 'Je pense qu’elle aime les boulettes de viande.',
+      answer: 'Jag tror att hon gillar köttbullar.',
+      accept: ['Jag tror att hon gillar köttbullar.'],
+      explain: 'tror att + subordonnée : le verbe va à la fin.',
+    },
+    {
+      id: 'm12-27', type: 'translate',
+      fr: 'Je ne mange jamais de bonbons.',
+      answer: 'Jag äter aldrig godis.',
+      accept: ['Jag äter aldrig godis.'],
+      explain: 'aldrig = ne…jamais, sans « inte » avec.',
+    },
+    {
+      id: 'm12-28', type: 'translate',
+      fr: 'Quand je suis affamé, je mange.',
+      answer: 'När jag är hungrig, äter jag.',
+      accept: ['När jag är hungrig äter jag.', 'När jag är hungrig så äter jag.'],
+      explain: 'Subordonnée en premier → la principale commence par le verbe : äter jag.',
+    },
   ]
 };

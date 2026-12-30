@@ -1,10 +1,10 @@
 /* ============================================================
-   Module 0 — Préparer l'oreille : alphabet et prononciation
+   Module 0 — Préparer l’oreille : alphabet et prononciation (Uttal)
    ============================================================ */
 window.Module00 = {
   id: '0',
   title: 'Préparer l’oreille',
-  intro: 'Avant de parler, il faut savoir écouter. Ce module te donne l’alphabet suédois, les trois voyelles spéciales (å, ä, ö), la différence voyelles longues/courtes, et les sons qui piègent les francophones.',
+  intro: 'Avant de parler, il faut savoir écouter. Ce module — l’équivalent de la section « Uttal » (prononciation) de la méthode Rivstart A1+A2 — te donne l’alphabet suédois, les trois voyelles spéciales (å, ä, ö), la différence voyelles longues/courtes, et les sons qui piègent les francophones. On y reviendra tout au long de la méthode : la prononciation suédoise s’entraîne chaque jour.',
 
   vocab: [
     { sv: 'hej', fr: 'bonjour / salut' },
@@ -39,7 +39,8 @@ window.Module00 = {
  <table class="vocab-table">
    <thead><tr><th>Lettre</th><th>Se lit comme…</th><th>Exemple</th></tr></thead>
    <tbody>
-     <tr><td>A–Z (usuels)</td><td>presque comme en français</td><td>a, b, c (s), d, e, f, g (g doux de « garage »), h, i, j (y), k, l, m, n, o, p, r, s, t, u, v, w (v), x, y, z</tr></tbody>
+     <tr><td>A–Z (usuels)</td><td>presque comme en français</td><td>a, b, c (s), d, e, f, g (g doux de « garage »), h, i, j (y), k, l, m, n, o, p, r, s, t, u, v, w (v), x, y, z</td></tr>
+    </tbody>
  </table>
  <p>Particularités à retenir : <b>C</b> se prononce « s » (<i>cirkel</i> = cercle « sir-kel »), <b>G</b> se prononce toujours comme le « g » doux de « garage » (<i>gata</i> = rue « GA-ta »), <b>J</b> se prononce « y » (<i>jag</i> = je « YAG »), et le son « j » de « jour » s’écrit <b>dj</b> (<i>djur</i> = animal « djœr »).</p>`
     },
@@ -74,7 +75,7 @@ window.Module00 = {
    <thead><tr><th>Graphie</th><th>Prononciation</th><th>Exemple</th></tr></thead>
    <tbody>
      <tr><td><b>ch</b></td><td>« ch » (comme « chat »)</td><td><i>tjej</i> (fille) « tchéy »</td></tr>
-     <tr><td><b>c</b></td><td>« s » (comme « son »)</td><td><i>cirkel</i> (cercle) « sir-kel »</td></tr>
+     <tr><td><b>c</b></td><td>« s » devant e/i/y/ä/ö ; « k » ailleurs</td><td><i>cirkel</i> (cercle) « sir-kel », <i>class</i> « klass »</td></tr>
      <tr><td><b>sj, sc</b></td><td>« ch » (comme « char »)</td><td><i>sju</i> (sept) « chou », <i>scen</i> (scène)</td></tr>
      <tr><td><b>sk</b></td><td>« sh » + k</td><td><i>skola</i> (école) « shko-la »</td></tr>
      <tr><td><b>tj</b></td><td>« tch »</td><td><i>tjugo</i> (vingt) « tchou-go »</td></tr>

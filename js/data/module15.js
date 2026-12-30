@@ -1,350 +1,352 @@
 /* ============================================================
-   Module 15 — Santé et corps  [A2]
+   Module 15 — Alla, några, ingen & sin  [A2]
    ============================================================ */
 window.Module15 = {
   id: '15',
-  title: 'Santé & corps',
-  intro: 'Parler du corps, décrire une douleur, raconter une maladie et demander de l’aide : « jag har ont i huvudet » (j’ai mal à la tête), « jag mår illa » (je me sens mal), « jag behöver en läkare » (j’ai besoin d’un médecin). Le vocabulaire du corps, des maladies et du docteur, avec la structure essentielle « har ont i… ».',
+  title: 'Alla, några, ingen & sin',
+  intro: 'Parler de quantités : « alla personer » (toutes les personnes), « inga böcker » (pas de livres), « några vänner » (quelques amis), « mycket mat » (beaucoup de nourriture). Et le possessif qui piège tout le monde : « sin/sitt/sina » (propre, renvoie au sujet) contre « hans/hennes » (à un autre).',
 
   vocab: [
-    { sv: 'huvud', fr: 'tête' },
-    { sv: 'öga', fr: 'œil (pluriel : ögon)' },
-    { sv: 'näsa', fr: 'nez' },
-    { sv: 'mun', fr: 'bouche' },
-    { sv: 'tand', fr: 'dent (pluriel : tänder)' },
-    { sv: 'öra', fr: 'oreille' },
-    { sv: 'hals', fr: 'gorge / cou' },
-    { sv: 'arm', fr: 'bras' },
-    { sv: 'hand', fr: 'main' },
-    { sv: 'mage', fr: 'ventre' },
-    { sv: 'rygg', fr: 'dos' },
-    { sv: 'knä', fr: 'genou' },
-    { sv: 'ben', fr: 'jambe' },
-    { sv: 'fot', fr: 'pied (pluriel : fötter)' },
-    { sv: 'feber', fr: 'fièvre' },
-    { sv: 'förkylning', fr: 'rhume' },
-    { sv: 'huvudvärk', fr: 'mal de tête' },
-    { sv: 'hosta', fr: 'toux' },
-    { sv: 'illamående', fr: 'nausée / malaise' },
-    { sv: 'allergi', fr: 'allergie' },
-    { sv: 'läkare', fr: 'médecin' },
-    { sv: 'apotek', fr: 'pharmacie' },
-    { sv: 'medicin', fr: 'médicament' },
-    { sv: 'recept', fr: 'ordonnance' }
+    { sv: 'alla', fr: 'tous, toutes (pluriel)' },
+    { sv: 'allt', fr: 'tout (singulier, abstrait)' },
+    { sv: 'ingen', fr: 'pas de, aucun (en-word)' },
+    { sv: 'inget', fr: 'pas de, aucun (ett-word)' },
+    { sv: 'inga', fr: 'pas de, aucun (pluriel)' },
+    { sv: 'någon', fr: 'quelque, quelqu’un (en-word)' },
+    { sv: 'något', fr: 'quelque chose (ett-word)' },
+    { sv: 'några', fr: 'quelques, quelques-uns (pluriel)' },
+    { sv: 'många', fr: 'beaucoup de (+ pluriel)' },
+    { sv: 'flera', fr: 'plusieurs, davantage' },
+    { sv: 'lite', fr: 'peu, un peu (+ non comptable)' },
+    { sv: 'mycket', fr: 'beaucoup, beaucoup de (+ non comptable)' },
+    { sv: 'en person', fr: 'une personne' },
+    { sv: 'ett barn', fr: 'un enfant' },
+    { sv: 'en vän', fr: 'un·e ami·e' },
+    { sv: 'en bok', fr: 'un livre' },
+    { sv: 'ett hus', fr: 'une maison' },
+    { sv: 'pengar', fr: 'de l’argent' },
+    { sv: 'mat', fr: 'de la nourriture, à manger' },
+    { sv: 'en dag', fr: 'un jour' },
+    { sv: 'en blomma', fr: 'une fleur' },
+    { sv: 'sin', fr: 'son, sa, ses (propre, en-word)' },
+    { sv: 'sitt', fr: 'son, sa, ses (propre, ett-word)' },
+    { sv: 'sina', fr: 'ses (propre, pluriel)' },
+    { sv: 'hans', fr: 'son, à lui (à un autre)' },
+    { sv: 'hennes', fr: 'sa, à elle (à une autre)' }
   ],
 
   grammar: [
     {
-      title: '« Jag har ont i… » : j’ai mal à…',
+      title: '« Alla » (tous) contre « allt » (tout)',
       html: `
-<p>Pour dire <b>j’ai mal à la tête / au ventre / à la gorge</b>, on utilise <b>« ont i »</b> + la partie du corps <b>à l’article défini</b> (la forme « -t / -en ») :</p>
-<ul>
-  <li><i>Jag har ont i <b>huvudet</b>.</i> — J’ai mal à la tête.</li>
-  <li><i>Jag har ont i <b>magen</b>.</i> — J’ai mal au ventre.</li>
-  <li><i>Jag har ont i <b>halsen</b>.</i> — J’ai mal à la gorge.</li>
-  <li><i>Jag har ont i <b>knäet</b>.</i> — J’ai mal au genou.</li>
-</ul>
-<p>« Ont » = mal, et il ne change jamais. C’est LA structure à retenir pour tous les rendez-vous chez le médecin !</p>`
-    },
-    {
-      title: '« Må bra / illa / dåligt » : se sentir bien / mal',
-      html: `
-<p>Le verbe <b>må</b> (aller, se sentir) + un adverbe :</p>
+<p><b>Alla</b> = tous, toutes — pour les <b>pluriels</b> (personnes, böcker, vänner). <b>Allt</b> = tout — pour le <b>singulier abstrait</b> ou les masses (mat, tid, vatten).</p>
 <table class="vocab-table">
-  <thead><tr><th>Suédois</th><th>Français</th></tr></thead>
+  <thead><tr><th>Mot</th><th>Emploi</th><th>Exemple</th></tr></thead>
   <tbody>
-    <tr><td>Jag <b>mår bra</b>.</td><td>Je me sens bien / Ça va bien.</td></tr>
-    <tr><td>Jag <b>mår illa</b>.</td><td>Je me sens mal.</td></tr>
-    <tr><td>Jag <b>mår dåligt</b>.</td><td>Je vais mal (un peu plus fort que « illa »).</td></tr>
-    <tr><td>Hur <b>mår du</b>?</td><td>Comment te sens-tu ?</td></tr>
+    <tr><td><b>alla</b></td><td>pluriel</td><td><i><b>Alla</b> personer kom.</i> — Toutes les personnes sont venues.</td></tr>
+    <tr><td><b>alla</b></td><td>pluriel</td><td><i><b>Alla</b> böcker är bra.</i> — Tous les livres sont bons.</td></tr>
+    <tr><td><b>allt</b></td><td>singulier abstrait</td><td><i><b>Allt</b> är bra.</i> — Tout est bien.</td></tr>
+    <tr><td><b>allt</b></td><td>singulier abstrait</td><td><i> Hon har ätit <b>allt</b>.</i> — Elle a tout mangé.</td></tr>
   </tbody>
 </table>
-<p>« Illa » est un adverbe (mal), et il reste identique quel que soit le sujet. Attention : « illamående » (nausée) est un mot différent — « jag känner mig illamående » = j’ai la nausée.</p>`
+<p>Avec un nom défini au singulier, on dit <b>allt + nom + -et</b> : <i>allt vattnet</i> (toute l’eau), <i>allt köttet</i> (toute la viande). Et « alla » tout seul = tout le monde : <i>Alla är välkomna!</i> (Tout le monde est invité !)</p>`
     },
     {
-      title: '« Vara sjuk / frisk » et « ha feber »',
+      title: '« Ingen / inget / inga » : négation de « pas de »',
       html: `
-<p>Être malade ou en bonne santé :</p>
-<ul>
-  <li><i>Jag är <b>sjuk</b>.</i> — Je suis malade.</li>
-  <li><i>Hon är <b>frisk</b>.</i> — Elle est en bonne santé.</li>
-</ul>
-<p>Pour la fièvre, on utilise <b>« ha feber »</b> (avoir de la fièvre) — sans article, comme en français :</p>
-<ul>
-  <li><i>Jag har <b>feber</b>.</i> — J’ai de la fièvre.</li>
-</ul>
-<p>Autres expressions : « jag har <b>hosta</b> » (j’ai la toux), « jag är <b>förkyld</b> » (j’ai un rhume), « jag har <b>huvudvärk</b> » (j’ai un mal de tête).</p>`
-    },
-    {
-      title: 'Chez le médecin : phrases utiles',
-      html: `
-<p>Le vocabulaire pour l’urgence et le cabinet :</p>
+<p>Pour dire « je n’ai pas de… », « il y a aucun… », on utilise <b>ingen</b>, qui s’accorde avec le genre du nom :</p>
 <table class="vocab-table">
-  <thead><tr><th>Suédois</th><th>Français</th></tr></thead>
+  <thead><tr><th>Genre</th><th>Forme</th><th>Exemple</th></tr></thead>
   <tbody>
-    <tr><td>Jag behöver en <b>läkare</b>.</td><td>J’ai besoin d’un médecin.</td></tr>
-    <tr><td>Jag ska till <b>läkaren</b>.</td><td>Je vais chez le médecin.</td></tr>
-    <tr><td>Jag måste <b>vila</b>.</td><td>Je dois me reposer.</td></tr>
-    <tr><td>Jag köper <b>medicin</b> på <b>apoteket</b>.</td><td>J’achète des médicaments à la pharmacie.</td></tr>
-    <tr><td>Behöver du ett <b>recept</b>?</td><td>Avez-vous besoin d’une ordonnance ?</td></tr>
+    <tr><td>en-word</td><td><b>ingen</b></td><td><i>Jag har <b>ingen</b> bil.</i> — Je n’ai pas de voiture.</td></tr>
+    <tr><td>ett-word</td><td><b>inget</b></td><td><i>Jag har <b>inget</b> hus.</i> — Je n’ai pas de maison.</td></tr>
+    <tr><td>pluriel</td><td><b>inga</b></td><td><i>Jag har <b>inga</b> böcker.</i> — Je n’ai pas de livres.</td></tr>
   </tbody>
 </table>
-<p>« Läkaren » (le médecin, défini) dans « till läkaren » = chez le médecin. « Apoteket » = la pharmacie (défini), « på apoteket » = à la pharmacie.</p>`
+<p><b>ingen</b> remplace « inte någon » : <i>Jag har ingen bok</i> = <i>Jag har inte någon bok</i>. Et tout seul, « ingen » = « personne » : <i><b>Ingen</b> kom.</i> (Personne n’est venu.)</p>`
+    },
+    {
+      title: '« Någon / något / några » : quelque, quelqu’un',
+      html: `
+<p><b>Någon/något/några</b> = quelque, quelque chose, quelques. Même accord que « ingen » :</p>
+<table class="vocab-table">
+  <thead><tr><th>Genre</th><th>Forme</th><th>Exemple</th></tr></thead>
+  <tbody>
+    <tr><td>en-word</td><td><b>någon</b></td><td><i>Är det <b>någon</b> som kan svenska?</i> — Quelqu’un qui connaît le suédois ?</td></tr>
+    <tr><td>ett-word</td><td><b>något</b></td><td><i>Har du <b>något</b> fråga?</i> — Tu as une question ?</td></tr>
+    <tr><td>pluriel</td><td><b>några</b></td><td><i>Har du <b>några</b> böcker?</i> — Tu as des livres ?</td></tr>
+  </tbody>
+</table>
+<p><b>Något</b> tout seul = « quelque chose » : <i>Vi vill ha <b>något</b> att äta.</i> (Nous voulons quelque chose à manger.) Et « några » = « quelques-uns » : <i>Jag har <b>några</b> vänner i Stockholm.</i></p>`
+    },
+    {
+      title: '« Många / flera / mycket / lite » : les quantités',
+      html: `
+<p>Le choix dépend du nom : <b>comptable</b> (on peut compter) ou <b>non comptable</b> (mat, tid, argent…) :</p>
+<table class="vocab-table">
+  <thead><tr><th>Quantificateur</th><th>Avec</th><th>Exemple</th></tr></thead>
+  <tbody>
+    <tr><td><b>många</b> (beaucoup)</td><td>pluriel comptable</td><td><i><b>Många</b> böcker.</i> — Beaucoup de livres.</td></tr>
+    <tr><td><b>flera</b> (plusieurs)</td><td>pluriel comptable</td><td><i><b>Flera</b> gånger.</i> — Plusieurs fois.</td></tr>
+    <tr><td><b>mycket</b> (beaucoup)</td><td>singulier non comptable</td><td><i><b>Mycket</b> mat.</i> — Beaucoup de nourriture.</td></tr>
+    <tr><td><b>lite</b> (peu)</td><td>singulier non comptable</td><td><i><b>Lite</b> vatten.</i> — Peu d’eau.</td></tr>
+  </tbody>
+</table>
+<p>Avec « pengar » (argent, toujours pluriel) on dit <i>många pengar</i> ; avec « tid » (temps, non comptable) on dit <i>mycket tid</i> ou <i>lite tid</i>. Attention : pour dire « peu de » avec un pluriel comptable, on utilise <b>få</b> : <i>få böcker</i> (peu de livres), <i>få vänner</i> (peu d’amis).</p>`
+    },
+    {
+      title: '« Sin / sitt / sina » : le possessif réfléchi',
+      html: `
+<p>C’est LE piège du suédois pour les francophones. <b>Sin/sitt/sina</b> = « son/sa/ses <b>propre</b> » : le possessif renvoie au <b>sujet</b> de la phrase. Le choix de la forme dépend du <b>nom possessé</b> (pas du possesseur !)</p>
+<table class="vocab-table">
+  <thead><tr><th>Nom possessé</th><th>Forme</th><th>Exemple</th></tr></thead>
+  <tbody>
+    <tr><td>en-word</td><td><b>sin</b></td><td><i>Hon älskar <b>sin</b> man.</i> — Elle aime son (propre) mari.</td></tr>
+    <tr><td>ett-word</td><td><b>sitt</b></td><td><i>Hon gillar <b>sitt</b> hus.</i> — Elle aime sa (propre) maison.</td></tr>
+    <tr><td>pluriel</td><td><b>sina</b></td><td><i>Hon tvättar <b>sina</b> händer.</i> — Elle se lave les mains.</td></tr>
+  </tbody>
+</table>
+<p>« Sin » convient à toutes les personnes du sujet : <i>Jag tar <b>min</b> bok</i> mais <i>Han tar <b>sin</b> bok</i> (son propre livre). Le réflexe : demande-toi « est-ce que c’est <b>à lui/sa propre</b> ? » → sin/sitt/sina.</p>`
+    },
+    {
+      title: '« Hans / hennes / deras » contre « sin »',
+      html: `
+<p><b>Hans</b> (à lui), <b>hennes</b> (à elle), <b>deras</b> (à eux) désignent le possessif d’<b>une autre personne</b> que le sujet. Le contraste classique :</p>
+<table class="vocab-table">
+  <thead><tr><th>Phrase</th><th>Sens</th></tr></thead>
+  <tbody>
+    <tr><td><i>Hon älskar <b>sin</b> man.</i></td><td>Elle aime son propre mari.</td></tr>
+    <tr><td><i>Hon älskar <b>hans</b> man.</i></td><td>Elle aime le mari d’un autre.</td></tr>
+    <tr><td><i>Anna gillar <b>sin</b> katt.</i></td><td>Anna aime son propre chat.</td></tr>
+    <tr><td><i>Anna gillar <b>hennes</b> katt.</i></td><td>Anna aime le chat d’une autre.</td></tr>
+  </tbody>
+</table>
+<p>Astuce : si le possesseur = le sujet → <b>sin/sitt/sina</b>. Si le possesseur = quelqu’un d’autre → <b>hans/hennes/deras</b>. Et « deras » (à eux) ne change jamais : <i>De gillar <b>deras</b> hus</i> (la maison d’autres personnes) vs <i>De gillar <b>sitt</b> hus</i> (leur propre maison).</p>`
     }
   ],
 
   exercises: [
     {
       id: 'm15-1', type: 'qcm',
-      prompt: 'Jag har ___ i huvudet. (mal)',
-      options: ['ont', 'sjuk', 'feber', 'bra'],
-      answer: 0,
-      speakText: 'Jag har ont i huvudet.',
-      explain: '« Jag har ont i huvudet » = j’ai mal à la tête. « Ont i » + partie du corps définie.'
+      prompt: 'Vi har ___ frågor imorgon.',
+      options: ['mycket', 'många', 'lite', 'nog'],
+      answer: 1,
+      speakText: 'Vi har många frågor imorgon.',
+      explain: '« Frågor » = pluriel comptable → « många » (beaucoup de).'
     },
     {
       id: 'm15-2', type: 'qcm',
-      prompt: 'Jag har ___ (fièvre).',
-      options: ['feber', 'förkylning', 'hosta', 'säng'],
-      answer: 0,
-      speakText: 'Jag har feber.',
-      explain: '« Jag har feber » = j’ai de la fièvre (sans article). « Förkylning » = rhume, « hosta » = toux.'
+      prompt: 'Hon har ___ hus – hon bor i lägenhet.',
+      options: ['ingen', 'inget', 'inga', 'inte'],
+      answer: 1,
+      speakText: 'Hon har inget hus.',
+      explain: '« Hus » = ett-word → « inget » (pas de). « Ingen » serait pour un en-word.'
     },
     {
       id: 'm15-3', type: 'qcm',
-      prompt: 'Jag mår ___. (mal)',
-      options: ['illa', 'bra', 'kanske', 'ont'],
-      answer: 0,
-      speakText: 'Jag mår illa.',
-      explain: '« Må illa » = se sentir mal. « Må bra » = se sentir bien. « Ont » ne va pas avec « må ».'
+      prompt: '___ personer kom till festen.',
+      options: ['Allt', 'Alla', 'Ingen', 'Varje'],
+      answer: 1,
+      speakText: 'Alla personer kom till festen.',
+      explain: '« Personer » = pluriel → « alla » (tous). « Allt » serait pour un singulier abstrait.'
     },
     {
       id: 'm15-4', type: 'qcm',
-      prompt: 'Jag är ___. (malade)',
-      options: ['sjuk', 'frisk', 'feber', 'ont'],
-      answer: 0,
-      speakText: 'Jag är sjuk.',
-      explain: '« Vara sjuk » = être malade. « Vara frisk » = être en bonne santé (contraire !).'
+      prompt: 'Jag har köpt ___ godis.',
+      options: ['små', 'många', 'lite', 'flera'],
+      answer: 2,
+      speakText: 'Jag har köpt lite godis.',
+      explain: '« Godis » = non comptable → « lite » (peu de). « Små » et « många » exigeraient un pluriel.'
     },
     {
       id: 'm15-5', type: 'qcm',
-      prompt: 'Jag har ___ (mal de tête).',
-      options: ['huvudvärk', 'feber', 'hosta', 'ont'],
-      answer: 0,
-      speakText: 'Jag har huvudvärk.',
-      explain: '« Huvudvärk » = mal de tête (huvud = tête, värk = douleur). On peut aussi dire « jag har ont i huvudet ».'
+      prompt: 'Han tvättar ___ händer.',
+      options: ['sitt', 'sin', 'hans', 'sina'],
+      answer: 3,
+      speakText: 'Han tvättar sina händer.',
+      explain: '« Händer » = pluriel → « sina » (ses propres mains). Possessif réfléchi : il les lave à LUI-MÊME.'
     },
     {
       id: 'm15-6', type: 'qcm',
-      prompt: 'Jag behöver en ___. (médecin)',
-      options: ['läkare', 'apotek', 'biljett', 'säng'],
-      answer: 0,
-      speakText: 'Jag behöver en läkare.',
-      explain: '« Jag behöver en läkare » = j’ai besoin d’un médecin. « Läkare » est un nom en-.'
+      prompt: 'Maria gillar ___ katt. (sa propre)',
+      options: ['sitt', 'sina', 'hennes', 'sin'],
+      answer: 3,
+      speakText: 'Maria gillar sin katt.',
+      explain: '« Katt » = en-word → « sin » (son propre). « Hennes » serait le chat d’une autre.'
     },
     {
       id: 'm15-7', type: 'qcm',
-      prompt: 'Jag ska till ___. (chez le médecin)',
-      options: ['läkaren', 'apoteket', 'hotellen', 'bussen'],
-      answer: 0,
-      speakText: 'Jag ska till läkaren.',
-      explain: '« Till läkaren » = chez le médecin (forme définie). « Apoteket » = à la pharmacie.'
+      prompt: 'Har du ___ frågor? – Ja, jag har några.',
+      options: ['någon', 'något', 'några', 'ingenting'],
+      answer: 2,
+      speakText: 'Har du några frågor?',
+      explain: '« Frågor » = pluriel → « några » (quelques). La réponse « jag har några » confirme.'
     },
     {
       id: 'm15-8', type: 'qcm',
-      prompt: 'Jag har ont i ___. (le ventre)',
-      options: ['magen', 'halsen', 'knäet', 'ryggen'],
+      prompt: 'Vi vill ha ___ att äta.',
+      options: ['något', 'någon', 'några', 'ingenting'],
       answer: 0,
-      speakText: 'Jag har ont i magen.',
-      explain: '« Mage » = ventre, défini : « magen ». « Halsen » = la gorge, « knäet » = le genou.'
+      speakText: 'Vi vill ha något att äta.',
+      explain: '« Något » tout seul = « quelque chose ». « Någon » = quelqu’un (une personne).'
     },
     {
       id: 'm15-9', type: 'match',
-      prompt: 'Associe chaque partie du corps à sa traduction.',
+      prompt: 'Associe chaque quantificateur à sa traduction.',
       pairs: [
-        ['huvud', 'tête'],
-        ['näsa', 'nez'],
-        ['mun', 'bouche'],
-        ['öra', 'oreille'],
-        ['arm', 'bras'],
-        ['hand', 'main'],
-        ['knä', 'genou'],
-        ['fot', 'pied']
+        ['alla', 'tous, toutes'],
+        ['allt', 'tout'],
+        ['ingen', 'pas de, aucun (en)'],
+        ['någon', 'quelque, quelqu’un'],
+        ['många', 'beaucoup (+ pluriel)'],
+        ['lite', 'peu (+ non comptable)']
       ]
     },
     {
       id: 'm15-10', type: 'match',
-      prompt: 'Associe chaque maladie / symptôme à sa traduction.',
+      prompt: 'Associe chaque possessif à sa traduction.',
       pairs: [
-        ['feber', 'fièvre'],
-        ['förkylning', 'rhume'],
-        ['huvudvärk', 'mal de tête'],
-        ['hosta', 'toux'],
-        ['illamående', 'nausée / malaise'],
-        ['allergi', 'allergie']
+        ['sin', 'son, sa, ses (propre, en)'],
+        ['sitt', 'son, sa, ses (propre, ett)'],
+        ['sina', 'ses (propre, pluriel)'],
+        ['hans', 'son, à lui'],
+        ['hennes', 'sa, à elle'],
+        ['deras', 'leur, à eux']
       ]
     },
     {
       id: 'm15-11', type: 'match',
-      prompt: 'Associe chaque mot du monde médical à sa traduction.',
+      prompt: 'Associe chaque nom à sa forme de négation.',
       pairs: [
-        ['läkare', 'médecin'],
-        ['apotek', 'pharmacie'],
-        ['medicin', 'médicament'],
-        ['recept', 'ordonnance'],
-        ['säng', 'lit'],
-        ['vila', 'repos']
+        ['en bil', 'ingen'],
+        ['ett tåg', 'inget'],
+        ['bilar', 'inga'],
+        ['en fråga', 'ingen'],
+        ['ett svar', 'inget'],
+        ['frågor', 'inga']
       ]
     },
     {
       id: 'm15-12', type: 'match',
-      prompt: 'Associe chaque phrase à sa traduction.',
+      prompt: 'Associe chaque nom à sa traduction.',
       pairs: [
-        ['Jag har ont i halsen.', 'J’ai mal à la gorge.'],
-        ['Jag mår illa.', 'Je me sens mal.'],
-        ['Jag är sjuk.', 'Je suis malade.'],
-        ['Jag har feber.', 'J’ai de la fièvre.'],
-        ['Jag behöver en läkare.', 'J’ai besoin d’un médecin.'],
-        ['Jag måste vila.', 'Je dois me reposer.']
+        ['en person', 'une personne'],
+        ['ett barn', 'un enfant'],
+        ['en vän', 'un·e ami·e'],
+        ['en blomma', 'une fleur'],
+        ['pengar', 'de l’argent'],
+        ['mat', 'de la nourriture']
       ]
     },
     {
       id: 'm15-13', type: 'fill',
-      prompt: 'Jag har ___ i magen. (mal)',
-      word: 'ont',
-      bank: ['ont', 'sjuk', 'feber', 'bra'],
-      explain: '« Jag har ont i magen » = j’ai mal au ventre. « Ont » ne se conjugue pas.'
+      prompt: 'Jag har ___ (pas de) bil.',
+      word: 'ingen',
+      bank: ['ingen', 'inget', 'inga', 'inte'],
+      explain: '« Bil » = en-word → « ingen » (pas de). « Inget » serait pour un ett-word.'
     },
     {
       id: 'm15-14', type: 'fill',
-      prompt: 'Jag mår ___. (bien)',
-      word: 'bra',
-      bank: ['bra', 'illa', 'ont', 'då'],
-      explain: '« Må bra » = se sentir bien. « Illa » = mal, « dåligt » = mal (plus fort).'
+      prompt: 'Vi har ___ (pas de) barn.',
+      word: 'inga',
+      bank: ['inga', 'ingen', 'inget', 'några'],
+      explain: '« Barn » est le pluriel de « ett barn » (un enfant) → « inga » (pas de).'
     },
     {
       id: 'm15-15', type: 'fill',
-      prompt: 'Jag har ___. (fièvre)',
-      word: 'feber',
-      bank: ['feber', 'hosta', 'säng', 'ont'],
-      explain: '« Jag har feber » = j’ai de la fièvre (ha + feber, sans article).'
+      prompt: 'Hon bor med ___ (son propre) man. (man = mari)',
+      word: 'sin',
+      bank: ['sin', 'sitt', 'sina', 'hennes'],
+      explain: 'Le possessif renvoie au sujet « hon » → « sin » (son propre mari). « Hennes man » serait le mari d’une autre femme.'
     },
     {
       id: 'm15-16', type: 'fill',
-      prompt: 'Jag är ___. (malade)',
-      word: 'sjuk',
-      bank: ['sjuk', 'frisk', 'feber', 'ont'],
-      explain: '« Vara sjuk » = être malade. « Frisk » (en bonne santé) est le piège !'
+      prompt: 'De gillar ___ (leur propre) hus.',
+      word: 'sitt',
+      bank: ['sitt', 'sin', 'sina', 'deras'],
+      explain: '« Hus » = ett-word → « sitt » (leur propre maison). « Deras hus » serait la maison d’autres personnes.'
     },
     {
       id: 'm15-17', type: 'listen',
       prompt: 'Que dit la personne ?',
-      sentence: 'Jag har ont i huvudet.',
-      options: [
-        'J’ai mal à la tête.',
-        'J’ai mal au ventre.',
-        'Je suis en bonne santé.',
-        'J’ai de la fièvre.'
-      ],
+      sentence: 'Alla i klassen gillar matematik.',
+      options: ['Tous dans la classe aiment les maths.', 'Quelqu’un dans la classe aime les maths.', 'Personne dans la classe n’aime les maths.', 'Plusieurs dans la classe aiment les maths.'],
       answer: 0,
-      explain: '« Har ont i huvudet » = j’ai mal à la tête (huvud = tête).'
+      explain: '« Alla » = tous. « I klassen » = dans la classe.'
     },
     {
       id: 'm15-18', type: 'listen',
       prompt: 'Que dit la personne ?',
-      sentence: 'Jag mår illa.',
-      options: [
-        'Je me sens mal.',
-        'Je me sens bien.',
-        'J’ai mal à la tête.',
-        'Je suis content.'
-      ],
+      sentence: 'Jag har inga syskon.',
+      options: ['Je n’ai pas de frères et sœurs.', 'J’ai quelques frères et sœurs.', 'J’ai beaucoup de frères et sœurs.', 'Je n’ai pas d’enfants.'],
       answer: 0,
-      explain: '« Må illa » = se sentir mal. « Må bra » = se sentir bien.'
+      explain: '« Inga syskon » = pas de frères et sœurs (pluriel → inga).'
     },
     {
       id: 'm15-19', type: 'listen',
       prompt: 'Que dit la personne ?',
-      sentence: 'Jag har feber.',
-      options: [
-        'J’ai de la fièvre.',
-        'J’ai la toux.',
-        'J’ai un rhume.',
-        'J’ai besoin d’un médecin.'
-      ],
+      sentence: 'Hon tvättar sina händer.',
+      options: ['Elle se lave les mains.', 'Elle lave les mains de quelqu’un d’autre.', 'Elle sèche ses mains.', 'Elle montre ses mains.'],
       answer: 0,
-      explain: '« Jag har feber » = j’ai de la fièvre.'
+      explain: '« Sina händer » = ses propres mains (réfléchi : elle les lave à elle-même).'
     },
     {
       id: 'm15-20', type: 'listen',
       prompt: 'Que dit la personne ?',
-      sentence: 'Jag behöver en läkare.',
-      options: [
-        'J’ai besoin d’un médecin.',
-        'Je vais à la pharmacie.',
-        'J’ai un rendez-vous.',
-        'Je dois me reposer.'
-      ],
+      sentence: 'Vi har mycket att göra i dag.',
+      options: ['Nous avons beaucoup de travail aujourd’hui.', 'Nous avons peu de travail aujourd’hui.', 'Nous avons beaucoup d’amis aujourd’hui.', 'Nous n’avons rien à faire aujourd’hui.'],
       answer: 0,
-      explain: '« Jag behöver en läkare » = j’ai besoin d’un médecin (behöva = avoir besoin de).'
+      explain: '« Mycket att göra » = beaucoup de chose à faire (beaucoup de travail).'
     },
     {
       id: 'm15-21', type: 'dictee',
-      prompt: 'Écoute et écris le mot (5 lettres).',
-      text: 'feber',
-      explain: 'F-E-B-E-R : « feber » (fièvre).'
+      prompt: 'Écoute et écris le mot : « mycket » (6 lettres).',
+      text: 'mycket',
+      explain: 'M-Y-C-K-E-T : « mycket » (beaucoup). Le « y » se prononce comme un « u » français.'
     },
     {
       id: 'm15-22', type: 'dictee',
-      prompt: 'Écoute et écris le mot (5 lettres).',
-      text: 'hosta',
-      explain: 'H-O-S-T-A : « hosta » (toux).'
+      prompt: 'Écoute et écris le mot : « några » (5 lettres).',
+      text: 'några',
+      explain: 'N-Å-G-R-A : « några » (quelques). Attention au « å ».'
     },
     {
       id: 'm15-23', type: 'dictee',
-      prompt: 'Écoute et écris le mot (5 lettres).',
-      text: 'huvud',
-      explain: 'H-U-V-U-D : « huvud » (tête). Attention aux deux « u ».'
+      prompt: 'Écoute et écris la phrase complète.',
+      text: 'Alla är här.',
+      explain: '« Alla är här. » (Tout le monde est là.)'
     },
     {
       id: 'm15-24', type: 'translate',
-      fr: 'J’ai mal à la tête.',
-      answer: 'Jag har ont i huvudet.',
-      accept: ['Jag har ont i huvudet.'],
-      speakText: 'Jag har ont i huvudet.',
-      explain: '« Har ont i » = avoir mal à + forme définie (huvudet = la tête).'
+      fr: 'Tous mes amis viennent.',
+      answer: 'Alla mina vänner kommer.',
+      accept: ['Alla mina vänner kommer.'],
+      speakText: 'Alla mina vänner kommer.',
+      explain: '« Alla » + pluriel. « Mina vänner » = mes amis (pluriel → mina).'
     },
     {
       id: 'm15-25', type: 'translate',
-      fr: 'Je me sens mal.',
-      answer: 'Jag mår illa.',
-      accept: ['Jag mår illa.'],
-      speakText: 'Jag mår illa.',
-      explain: '« Må » = se sentir / aller, « illa » = mal (adverbe).'
+      fr: 'Je n’ai pas de temps.',
+      answer: 'Jag har ingen tid.',
+      accept: ['Jag har ingen tid.'],
+      speakText: 'Jag har ingen tid.',
+      explain: '« Tid » = en-word → « ingen » (pas de). « Tid » est indénombrable mais grammaticalement en-word.'
     },
     {
       id: 'm15-26', type: 'translate',
-      fr: 'J’ai de la fièvre.',
-      answer: 'Jag har feber.',
-      accept: ['Jag har feber.'],
-      speakText: 'Jag har feber.',
-      explain: '« Jag har feber » = j’ai de la fièvre (sans article).'
+      fr: 'Elle parle avec son (propre) frère.',
+      answer: 'Hon pratar med sin bror.',
+      accept: ['Hon pratar med sin bror.'],
+      speakText: 'Hon pratar med sin bror.',
+      explain: 'Le frère = le sien propre → « sin » (en-word). « Hennes bror » serait le frère d’une autre.'
     },
     {
       id: 'm15-27', type: 'translate',
-      fr: 'Je suis malade.',
-      answer: 'Jag är sjuk.',
-      accept: ['Jag är sjuk.'],
-      speakText: 'Jag är sjuk.',
-      explain: '« Vara sjuk » = être malade.'
-    },
-    {
-      id: 'm15-28', type: 'translate',
-      fr: 'J’ai besoin d’un médecin.',
-      answer: 'Jag behöver en läkare.',
-      accept: ['Jag behöver en läkare.'],
-      speakText: 'Jag behöver en läkare.',
-      explain: '« Behöva » = avoir besoin de, « en läkare » = un médecin.'
+      fr: 'Il a beaucoup de livres.',
+      answer: 'Han har många böcker.',
+      accept: ['Han har många böcker.'],
+      speakText: 'Han har många böcker.',
+      explain: '« Böcker » = pluriel comptable → « många » (beaucoup de).'
     }
   ]
 };

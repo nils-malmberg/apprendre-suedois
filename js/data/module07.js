@@ -1,248 +1,361 @@
 /* ============================================================
-   Module 7 — Ville & shopping
+   Module 7 — À table !
    ============================================================ */
 window.Module07 = {
   id: '7',
-  title: 'Ville & shopping',
-  intro: 'Se repérer dans la ville, demander son chemin, faire ses courses et magasiner. Le grand classique : « Hur mycket kostar det? » (Combien ça coûte ?).',
+  title: 'À table !',
+  intro: 'La nourriture, les repas, faire les courses et commander au restaurant : tout le vocabulaire pour parler de ce qu’on mange et de ce qu’on boit, du marché à la table du dîner.',
 
   vocab: [
-    { sv: 'stad', fr: 'ville' },
-    { sv: 'gata', fr: 'rue' },
-    { sv: 'torg', fr: 'place' },
-    { sv: 'bro', fr: 'pont' },
-    { sv: 'tåg', fr: 'train' },
-    { sv: 'buss', fr: 'bus' },
-    { sv: 'cykel', fr: 'vélo' },
-    { sv: 'bil', fr: 'voiture' },
-    { sv: 'butik', fr: 'boutique / magasin' },
-    { sv: 'affär', fr: 'magasin (en général)' },
-    { sv: 'market', fr: 'supermarché' },
-    { sv: 'apotek', fr: 'pharmacie' },
-    { sv: 'bank', fr: 'banque' },
-    { sv: 'post', fr: 'bureau de poste' },
-    { sv: 'bibliotek', fr: 'bibliothèque' },
-    { sv: 'skola', fr: 'école' },
-    { sv: 'sjukhus', fr: 'hôpital' },
-    { sv: 'köpa', fr: 'acheter (inf.)' },
-    { sv: 'pris', fr: 'prix' },
-    { sv: 'billigt', fr: 'pas cher' },
-    { sv: 'dyrt', fr: 'cher' },
-    { sv: 'pengar', fr: 'argent' },
-    { sv: 'röd', fr: 'rouge' },
-    { sv: 'blå', fr: 'bleu' },
-    { sv: 'grön', fr: 'vert' },
-    { sv: 'svart', fr: 'noir' },
-    { sv: 'vit', fr: 'blanc' },
-    { sv: 'jacka', fr: 'veste / manteau' },
-    { sv: 'skjorta', fr: 'chemise' },
-    { sv: 'byxor', fr: 'pantalon (pluriel en suédois !)' }
+    { sv: 'frukost', fr: 'petit-déjeuner' },
+    { sv: 'lunch', fr: 'déjeuner (le midi)' },
+    { sv: 'middag', fr: 'dîner (le soir)' },
+    { sv: 'kvällsmat', fr: 'repas du soir' },
+    { sv: 'fika', fr: 'pause café (tradition suédoise !)' },
+    { sv: 'frukt', fr: 'fruit (nom collectif)' },
+    { sv: 'bär', fr: 'baie / fruits rouges (pluriel)' },
+    { sv: 'grönsaker', fr: 'légumes (pluriel)' },
+    { sv: 'kött', fr: 'viande' },
+    { sv: 'kyckling', fr: 'poulet' },
+    { sv: 'fisk', fr: 'poisson' },
+    { sv: 'potatis', fr: 'pomme de terre' },
+    { sv: 'ris', fr: 'riz' },
+    { sv: 'bröd', fr: 'pain' },
+    { sv: 'smör', fr: 'beurre' },
+    { sv: 'ost', fr: 'fromage' },
+    { sv: 'mjölk', fr: 'lait' },
+    { sv: 'ägg', fr: 'œuf' },
+    { sv: 'vatten', fr: 'eau' },
+    { sv: 'juice', fr: 'jus' },
+    { sv: 'kaffe', fr: 'café' },
+    { sv: 'te', fr: 'thé' },
+    { sv: 'handla', fr: 'faire les courses' },
+    { sv: 'affär', fr: 'magasin' },
+    { sv: 'kassa', fr: 'caisse' },
+    { sv: 'laga mat', fr: 'préparer à manger' }
   ],
 
   grammar: [
     {
-      title: 'Demander le prix : « Hur mycket kostar det? »',
+      title: 'Les repas de la journée',
       html: `
-<p>Le dialogue du magasin, à connaître par cœur :</p>
+<p>En suédois, il y a trois repas principaux : <b>frukost</b> (petit-déjeuner), <b>lunch</b> (déjeuner) et <b>middag</b> (dîner). Attention : <b>middag</b> est le repas du <b>soir</b>, pas celui du midi !</p>
 <ul>
-  <li><i><b>Hur mycket kostar det?</b></i> — Combien ça coûte ?</li>
-  <li><i>Det <b>kostar 199 kronor</b>.</i> — Ça coûte 199 couronnes.</li>
-  <li><i><b>Det är dyrt!</b></i> — C’est cher !</li>
-  <li><i><b>Det är billigt.</b></i> — C’est pas cher.</li>
-  <li><i>Jag <b>köper</b> den.</i> — Je l’achète. (familièrement : « den » = « celle-là »)</li>
+  <li><i>Jag <b>äter frukost</b> klockan sju.</i> — Je prends le petit-déjeuner à sept heures.</li>
+  <li><i>Vi <b>äter</b> tillsammans.</i> — On mange ensemble.</li>
+  <li><i>Jag <b>lagar mat</b> till middag.</i> — Je prépare à manger pour le dîner.</li>
+  <li><i>Till frukost dricker jag kaffe.</i> — Au petit-déjeuner, je bois du café.</li>
 </ul>
-<p>« <b>Kronor</b> » (pluriel de krona) est la monnaie suédoise. On dit « 199 kronor », pas « 199 couronnes » en suédois.</p>
-<p>« Pengar » = argent, « kontanter » = espèces, « kort » = carte. « Jag har inte pengar » = je n’ai pas d’argent.</p>`
+<p>Pour parler des repas, on utilise <b>äta</b> (manger) et <b>dricka</b> (boire), ou directement <i>äta frukost / äta lunch / äta middag</i>. Et ne pas oublier le <b>fika</b> : la pause café avec un gâteau, un moment sacré en Suède !</p>`
     },
     {
-      title: 'Vêtements & couleurs : les adjectifs',
+      title: 'Le genre en/ett et les accords avec la nourriture',
       html: `
-<p>Les couleurs se posent <b>devant</b> le nom, comme en français, et s’accordent avec le genre :</p>
+<p>Chaque nom suédois est <b>en</b> ou <b>ett</b> : il faut apprendre le mot avec son article. Pour la nourriture :</p>
 <table class="vocab-table">
-  <thead><tr><th>en- (un…)</th><th>ett- (un…)</th><th>exemples</th></tr></thead>
+  <thead><tr><th>Noms en- (un/une…)</th><th>Noms ett- (un…)</th></tr></thead>
   <tbody>
-    <tr><td>röd, blå, grön, svart, vit</td><td>rött, blått, grönt, svart, vitt</td><td>en <b>blå</b> jacka · ett <b>rött</b> äpple</td></tr>
+    <tr><td>en potatis (une pomme de terre)</td><td>ett ägg (un œuf)</td></tr>
+    <tr><td>en tomat (une tomate)</td><td>ett äpple (une pomme)</td></tr>
+    <tr><td>en morot (une carotte)</td><td>ett glas (un verre)</td></tr>
+    <tr><td>en banan (une banane)</td><td>ett paket (un paquet)</td></tr>
   </tbody>
 </table>
-<p>« <b>Ny</b> » (nouveau) → « nya » (pluriel), « <b>gammal</b> » (vieux) → « gamla » (pluriel) :</p>
-<ul>
-  <li><i>Jag köper <b>nya</b> skor.</i> — J’achète des chaussures neuves.</li>
-  <li><i>Min bil är <b>gammal</b>.</i> — Ma voiture est vieille.</li>
-</ul>
-<p>« <b>Byxor</b> » = pantalon : un mot qui se met <b>toujours au pluriel</b> (comme « chaussures » en français). « Jag köper nya byxor » = j’achète un pantalon neuf.</p>`
+<p>Au pluriel : les noms en- prennent souvent <b>-ar</b> (<i>en potatis → två potatisar</i>), les noms ett- <b>-en</b> (<i>ett äpple → två äpplen</i>), et certains restent invariables (<i>två ägg</i>, <i>två glas</i>).</p>
+<p>L’adjectif s’accorde avec le nom : nom <b>en</b> → base (<i>en <b>god</b> kaka</i>), nom <b>ett</b> → +t (<i>ett <b>gott</b> bröd</i>), pluriel et forme définie → +a (<i><b>goda</b> frukter</i>, <i>den <b>goda</b> kakan</i>).</p>`
     },
     {
-      title: 'Essayer et se repérer : prova, gå, åka',
+      title: 'Faire les courses : lite, mycket, inga…',
       html: `
-<p>Essayer un vêtement :</p>
+<p>Pour les quantités, pas d’article indéfini devant la nourriture :</p>
 <ul>
-  <li><i><b>Kan jag prova det här?</b></i> — Est-ce que je peux essayer ça ?</li>
-  <li><i><b>Det passar</b> mig. / <b>Det passar inte.</b></i> — Ça me va / Ça ne me va pas.</li>
+  <li><i>Jag köper <b>lite</b> ost.</i> — J’achète un peu de fromage. (<b>lite</b> = un peu, avec les noms indénombrables)</li>
+  <li><i>Vi behöver <b>mycket</b> frukt.</i> — Il nous faut beaucoup de fruits.</li>
+  <li><i>Det finns <b>inte</b> mer mjölk.</i> — Il n’y a plus de lait.</li>
+  <li><i>Jag har <b>inga</b> ägg.</i> — Je n’ai pas d’œufs. (<b>inga</b> = pas de / aucun, avec un nom en)</li>
 </ul>
-<p>Se déplacer en ville : <b>gå</b> = aller (à pied), <b>åka</b> = aller (en véhicule) :</p>
+<p>Pour aller acheter : <i>Jag <b>handlar</b> i affären.</i> — Je fais les courses au magasin. À la caisse : <i><b>Kassan</b> är där borta.</i> — La caisse est là-bas. Mots utiles : <b>handla</b> (faire des courses), <b>affär</b> (magasin), <b>kassa</b> (caisse).</p>`
+    },
+    {
+      title: 'Commander au restaurant',
+      html: `
+<p>Les formules magiques du restaurant :</p>
+<ul>
+  <li><i><b>Vad vill du ha?</b></i> — Que veux-tu ? / Que désirez-vous ? (le serveur)</li>
+  <li><i><b>Jag vill ha</b> en kyckling och ris.</i> — Je voudrais un poulet et du riz.</li>
+  <li><i><b>Jag tar</b> en kaffe, tack.</i> — Je prends un café, merci. (familier, très courant)</li>
+  <li><i><b>Kan jag få räkningen?</b></i> — L’addition, s’il vous plaît ?</li>
+  <li><i><b>Maten</b> var <b>god</b>!</i> — C’était bon ! (on complimente le serveur)</li>
+</ul>
+<p>« <b>Vill ha</b> » = vouloir avoir ; « <b>tar</b> » = prendre (présent du verbe « ta »). Les deux marchent parfaitement au restaurant.</p>`
+    },
+    {
+      title: 'Les adjectifs de goût : god, söt, salt…',
+      html: `
+<p>Pour décrire la nourriture :</p>
 <table class="vocab-table">
-  <thead><tr><th>Suédois</th><th>Français</th></tr></thead>
+  <thead><tr><th>Adjectif</th><th>Français</th><th>Exemple</th></tr></thead>
   <tbody>
-    <tr><td>Jag <b>går</b> till butiken.</td><td>Je vais à la boutique (à pied).</td></tr>
-    <tr><td>Jag <b>åker buss</b> till stan.</td><td>Je vais en ville en bus.</td></tr>
-    <tr><td>Jag <b>åker cykel</b> till jobbet.</td><td>Je vais au travail à vélo.</td></tr>
+    <tr><td><b>god / gott / goda</b></td><td>bon / bonne / bons</td><td>en god kaka · ett gott bröd · goda frukter</td></tr>
+    <tr><td><b>söt / sött / söta</b></td><td>sucré / sucrée</td><td>ett sött äpple</td></tr>
+    <tr><td><b>salt / salt / salta</b></td><td>salé / salée</td><td>en salt potatis</td></tr>
+    <tr><td><b>varm / varmt / varma</b></td><td>chaud / chaude</td><td>en varm middag</td></tr>
   </tbody>
 </table>
-<p>Règle : <b>gå</b> (à pied), <b>åka</b> (bus, tåg, bil, cykel…). « Stan » (informel) = le centre-ville.</p>`
+<p>Les formes changent selon le genre et le nombre : en → base, ett → +t, pluriel et défini → +a. La même logique que pour les couleurs !</p>`
+    },
+    {
+      title: 'La négation : inte, aldrig…',
+      html: `
+<p>Pour dire ce qu’on ne mange pas ou ce qu’on n’aime pas, on place <b>inte</b> après le verbe :</p>
+<ul>
+  <li><i>Jag <b>äter inte</b> kött.</i> — Je ne mange pas de viande.</li>
+  <li><i>Jag <b>gillar inte</b> fisk.</i> — Je n’aime pas le poisson.</li>
+  <li><i>Vi <b>dricker inte</b> kaffe på kvällen.</i> — Nous ne buvons pas de café le soir.</li>
+</ul>
+<p>Pour insister : <b>aldrig</b> (jamais) se place après le verbe aussi : <i>Jag <b>äter aldrig</b> godis.</i> — Je ne mange jamais de bonbons. (<b>godis</b> = bonbons, sucreries)</p>`
     }
   ],
 
   exercises: [
     {
       id: 'm7-1', type: 'qcm',
-      prompt: '___ mycket kostar det?',
-      options: ['Hur', 'Var', 'Vad', 'Vem'],
+      prompt: 'Till ___ dricker jag kaffe och äter bröd. (petit-déjeuner)',
+      options: ['frukost', 'middag', 'kvällsmat', 'lunch'],
       answer: 0,
-      speakText: 'Hur mycket kostar det?',
-      explain: '« Hur mycket kostar det? » = Combien ça coûte ? Formule magique du shopping.'
+      speakText: 'Till frukost dricker jag kaffe och äter bröd.',
+      explain: '« Frukost » = petit-déjeuner. « Middag » = dîner (le soir), « lunch » = déjeuner (le midi).'
     },
     {
       id: 'm7-2', type: 'qcm',
-      prompt: 'Det kostar 100 ___. (monnaie suédoise)',
-      options: ['kronor', 'pengar', 'kort', 'priser'],
+      prompt: 'Jag köper två ___ i affären. (pommes)',
+      options: ['äpplen', 'äpple', 'äpplet', 'äpplena'],
       answer: 0,
-      speakText: 'Det kostar hundra kronor.',
-      explain: '« Kronor » (pluriel de krona) = couronnes. C’est la monnaie de la Suède.'
+      speakText: 'Jag köper två äpplen i affären.',
+      explain: '« Äpple » est un nom ett- → pluriel « äpplen » (-en). « Två » = deux.'
     },
     {
       id: 'm7-3', type: 'qcm',
-      prompt: 'Min bil är ___. (vieille)',
-      options: ['gammal', 'ny', 'billig', 'stor'],
+      prompt: '___ kyckling är god med ris. (le poulet, défini)',
+      options: ['Kycklingen', 'Kyckling', 'Kycklingar', 'Kycklinget'],
       answer: 0,
-      speakText: 'Min bil är gammal.',
-      explain: '« Gammal » = vieux / vieille. « Ny » = nouveau / nouvelle.'
+      speakText: 'Kycklingen är god med ris.',
+      explain: '« Kyckling » est un nom en- → forme définie « kycklingen ».'
     },
     {
       id: 'm7-4', type: 'qcm',
-      prompt: 'Jag köper ___ skor. (neuves, pluriel de ny)',
-      options: ['nya', 'ny', 'nytt', 'nyare'],
+      prompt: 'Jag vill ha ___ glas vatten. (un verre)',
+      options: ['ett', 'en', 'den', 'mina'],
       answer: 0,
-      speakText: 'Jag köper nya skor.',
-      explain: '« Skor » (chaussures) est un nom pluriel → l’adjectif prend la forme plurielle « nya » : « nya skor » = des chaussures neuves.'
+      speakText: 'Jag vill ha ett glas vatten.',
+      explain: '« Glas » est un nom ett- → « ett glas ». C’est un mot-mesure pour les boissons.'
     },
     {
       id: 'm7-5', type: 'qcm',
-      prompt: 'Jag ___ buss till stan.',
-      options: ['åker', 'går', 'köper', 'äter'],
+      prompt: 'Vi handlar ___ affären på lördag. (au magasin)',
+      options: ['i', 'till', 'på', 'vid'],
       answer: 0,
-      speakText: 'Jag åker buss till stan.',
-      explain: '« Åka » = aller en véhicule (bus, tåg, cykel…). « Gå » serait pour marcher.'
+      speakText: 'Vi handlar i affären på lördag.',
+      explain: '« Handla i affären » = faire les courses au magasin.'
     },
     {
       id: 'm7-6', type: 'qcm',
-      prompt: 'Jag ___ till jobbet till fots.',
-      options: ['går', 'åker', 'kör', 'tar'],
+      prompt: 'Hon gillar ___ fisk. (ne… pas)',
+      options: ['inte', 'ingen', 'ingenting', 'inget'],
       answer: 0,
-      speakText: 'Jag går till jobbet till fots.',
-      explain: '« Gå » = aller à pied. « Åka » demanderait un véhicule.'
+      speakText: 'Hon gillar inte fisk.',
+      explain: '« Inte » = ne… pas, après le verbe : « gillar inte » = n’aime pas.'
     },
     {
       id: 'm7-7', type: 'qcm',
-      prompt: 'Det passar ___. (ça ne me va pas)',
-      options: ['inte', 'aldrig', 'nej'],
+      prompt: '___ potatis är god. (la pomme de terre, défini)',
+      options: ['Potatisen', 'Potatis', 'Potatisar', 'Potatiset'],
       answer: 0,
-      speakText: 'Det passar inte.',
-      explain: '« Inte » = ne… pas, après le verbe : « passar inte » = ne va pas.'
+      speakText: 'Potatisen är god.',
+      explain: '« Potatis » est un nom en- → forme définie « potatisen ».'
     },
     {
-      id: 'm7-8', type: 'fill',
-      prompt: 'Hur ___ kostar den här tröjan?',
-      word: 'mycket',
-      bank: ['mycket', 'många', 'lång', 'stor'],
-      explain: '« Hur mycket » = combien (de / cher). Pour le prix, on utilise toujours « hur mycket ».'
+      id: 'm7-8', type: 'qcm',
+      prompt: 'På kvällen ___ vi middag. (préparons)',
+      options: ['lagar', 'lagade', 'lagat', 'laga'],
+      answer: 0,
+      speakText: 'På kvällen lagar vi middag.',
+      explain: '« Laga mat » = préparer à manger. « Lagar » = présent (vi lagar = nous préparons).'
     },
     {
-      id: 'm7-9', type: 'fill',
-      prompt: 'Jag köper en ___ jacka. (bleue)',
-      word: 'blå',
-      bank: ['blå', 'blått', 'röd', 'rött'],
-      explain: '« Jacka » est un nom en- → adjectif « blå » (bleue). « Blått » serait avec un nom ett-.'
+      id: 'm7-9', type: 'match',
+      prompt: 'Associe chaque repas ou moment à sa traduction.',
+      pairs: [
+        ['frukost', 'le petit-déjeuner'],
+        ['lunch', 'le déjeuner'],
+        ['middag', 'le dîner'],
+        ['kvällsmat', 'le repas du soir'],
+        ['fika', 'la pause café']
+      ]
     },
     {
-      id: 'm7-10', type: 'fill',
-      prompt: 'Min skjorta är ___. (rouge)',
-      word: 'röd',
-      bank: ['röd', 'rött', 'svart', 'vitt'],
-      explain: '« Skjorta » est un nom en- → « röd » (rouge). Après « är », l’adjectif reste à sa forme de base (pas de terminaison).'
+      id: 'm7-10', type: 'match',
+      prompt: 'Associe chaque aliment à sa traduction.',
+      pairs: [
+        ['bröd', 'pain'],
+        ['ost', 'fromage'],
+        ['smör', 'beurre'],
+        ['mjölk', 'lait'],
+        ['ägg', 'œuf'],
+        ['potatis', 'pomme de terre']
+      ]
     },
     {
       id: 'm7-11', type: 'match',
-      prompt: 'Associe chaque couleur à sa traduction.',
-      pairs: [['röd', 'rouge'], ['blå', 'bleu'], ['grön', 'vert'], ['svart', 'noir'], ['vit', 'blanc']]
+      prompt: 'Associe chaque boisson à sa traduction.',
+      pairs: [
+        ['kaffe', 'café'],
+        ['te', 'thé'],
+        ['vatten', 'eau'],
+        ['juice', 'jus'],
+        ['mjölk', 'lait']
+      ]
     },
     {
       id: 'm7-12', type: 'match',
-      prompt: 'Associe chaque lieu à sa traduction.',
-      pairs: [['market', 'supermarché'], ['apotek', 'pharmacie'], ['bank', 'banque'], ['post', 'bureau de poste'], ['bibliotek', 'bibliothèque']]
+      prompt: 'Associe chaque mot de courses à sa traduction.',
+      pairs: [
+        ['handla', 'faire les courses'],
+        ['affär', 'magasin'],
+        ['kassa', 'caisse'],
+        ['köpa', 'acheter'],
+        ['frukt', 'fruit']
+      ]
     },
     {
-      id: 'm7-13', type: 'listen',
+      id: 'm7-13', type: 'fill',
+      prompt: 'Jag ___ kött. (ne pas manger)',
+      word: 'äter inte',
+      bank: ['äter inte', 'dricker inte', 'gillar inte', 'handlar inte'],
+      explain: '« Äter inte » = ne mange pas. « Inte » se place après le verbe.'
+    },
+    {
+      id: 'm7-14', type: 'fill',
+      prompt: 'Vi behöver ___ frukt. (beaucoup de)',
+      word: 'mycket',
+      bank: ['mycket', 'lite', 'inga', 'två'],
+      explain: '« Mycket » = beaucoup (avec les noms indénombrables). « Lite » = un peu.'
+    },
+    {
+      id: 'm7-15', type: 'fill',
+      prompt: 'Hon vill ha ___ te, tack. (une tasse)',
+      word: 'en kopp',
+      bank: ['en kopp', 'ett glas', 'en skiva', 'ett paket'],
+      explain: '« En kopp » = une tasse (nom en-). « Ett glas » = un verre (nom ett-).'
+    },
+    {
+      id: 'm7-16', type: 'fill',
+      prompt: 'På middagen ___ vi kyckling och potatis. (mangeons)',
+      word: 'äter',
+      bank: ['äter', 'dricker', 'handlar', 'lagar'],
+      explain: '« Äta » → « äter » au présent. « Vi äter » = nous mangeons.'
+    },
+    {
+      id: 'm7-17', type: 'listen',
       prompt: 'Que dit la personne ?',
-      sentence: 'Det kostar 249 kronor.',
-      options: ['Ça coûte 249 couronnes.', 'Ça coûte 429 couronnes.', 'Ça coûte 294 couronnes.', 'Ça coûte 24 couronnes.'],
+      sentence: 'Jag vill ha en kyckling och ris.',
+      options: [
+        'Je voudrais un poulet et du riz.',
+        'Je voudrais du poisson et des légumes.',
+        'Je mange un poulet et du riz.',
+        'Je voudrais un bœuf et du riz.'
+      ],
       answer: 0,
-      explain: '« Tvåhundra fyrtio nio kronor » = 249 couronnes.'
+      explain: '« Jag vill ha… » = je voudrais… ; « kyckling » = poulet, « ris » = riz.'
     },
     {
-      id: 'm7-14', type: 'listen',
+      id: 'm7-18', type: 'listen',
       prompt: 'Que dit la personne ?',
-      sentence: 'Kan jag prova den här jackan?',
-      options: ['Est-ce que je peux essayer cette veste ?', 'Est-ce que je peux acheter cette veste ?', 'Où est la cabine d’essayage ?', 'Cette veste est-elle rouge ?'],
+      sentence: 'Vi handlar mat i affären på lördag.',
+      options: [
+        'Nous faisons les courses au magasin samedi.',
+        'Nous mangeons au magasin samedi.',
+        'Nous allons au restaurant samedi.',
+        'Nous faisons les courses au marché samedi.'
+      ],
       answer: 0,
-      explain: '« Prova » = essayer (un vêtement). « Kan jag…? » = est-ce que je peux… ?'
+      explain: '« Handlar mat » = faisons les courses à manger ; « i affären » = au magasin.'
     },
     {
-      id: 'm7-15', type: 'dictee',
-      prompt: 'Écoute et écris le mot (5 lettres).',
-      text: 'butik',
-      explain: 'B-U-T-I-K : « butik » (boutique / magasin).'
+      id: 'm7-19', type: 'listen',
+      prompt: 'Que dit la personne ?',
+      sentence: 'Till frukost äter jag bröd och ost.',
+      options: [
+        'Au petit-déjeuner, je mange du pain et du fromage.',
+        'Au dîner, je mange du pain et du fromage.',
+        'Au petit-déjeuner, je mange du poisson et du lait.',
+        'Au déjeuner, je bois du café et du thé.'
+      ],
+      answer: 0,
+      explain: '« Till frukost » = au petit-déjeuner ; « bröd » = pain, « ost » = fromage.'
     },
     {
-      id: 'm7-16', type: 'dictee',
-      prompt: 'Écoute et écris le mot (6 lettres).',
-      text: 'pengar',
-      explain: 'P-E-N-G-A-R : « pengar » (argent).'
+      id: 'm7-20', type: 'listen',
+      prompt: 'Que dit la personne ?',
+      sentence: 'Kaffet är varmt och gott.',
+      options: [
+        'Le café est chaud et bon.',
+        'Le café est froid et mauvais.',
+        'Le café est sucré et bon.',
+        'Le thé est chaud et bon.'
+      ],
+      answer: 0,
+      explain: '« Varmt » = chaud, « gott » = bon. « Kaffet » = le café (forme définie).'
     },
     {
-      id: 'm7-17', type: 'dictee',
-      prompt: 'Écoute et écris le mot (5 lettres).',
-      text: 'krona',
-      explain: 'K-R-O-N-A : « krona » (couronne, la monnaie suédoise).'
+      id: 'm7-21', type: 'dictee',
+      prompt: 'Écoute et écris le mot (3 lettres).',
+      text: 'ost',
+      explain: 'O-S-T : « ost » (fromage).'
     },
     {
-      id: 'm7-18', type: 'dictee',
+      id: 'm7-22', type: 'dictee',
       prompt: 'Écoute et écris le mot (4 lettres).',
-      text: 'buss',
-      explain: 'B-U-S-S : « buss » (bus).'
+      text: 'smör',
+      explain: 'S-M-Ö-R : « smör » (beurre). Le « ö » se prononce comme un « eu ».'
     },
     {
-      id: 'm7-19', type: 'translate',
-      fr: 'Combien ça coûte ?',
-      answer: 'Hur mycket kostar det?',
-      accept: ['Hur mycket kostar det?', 'Hur mycket kostar det'],
-      speakText: 'Hur mycket kostar det?',
-      explain: '« Hur mycket kostar det? » = Combien ça coûte ?'
+      id: 'm7-23', type: 'dictee',
+      prompt: 'Écoute et écris le mot (7 lettres).',
+      text: 'frukost',
+      explain: 'F-R-U-K-O-S-T : « frukost » (petit-déjeuner).'
     },
     {
-      id: 'm7-20', type: 'translate',
-      fr: 'C’est trop cher !',
-      answer: 'Det är för dyrt!',
-      accept: ['Det är för dyrt!', 'Det är för dyrt.'],
-      speakText: 'Det är för dyrt.',
-      explain: '« För » = trop. « Dyrt » = cher (forme ett-).'
+      id: 'm7-24', type: 'translate',
+      fr: 'Je voudrais un café, merci.',
+      answer: 'Jag vill ha en kaffe, tack.',
+      accept: ['Jag vill ha en kaffe, tack.', 'Jag vill ha en kaffe.'],
+      speakText: 'Jag vill ha en kaffe, tack.',
+      explain: '« Jag vill ha… » = je voudrais… ; « en kaffe » = un café (nom en-).'
     },
     {
-      id: 'm7-21', type: 'translate',
-      fr: 'J’achète des chaussures neuves.',
-      answer: 'Jag köper nya skor.',
-      accept: ['Jag köper nya skor.'],
-      speakText: 'Jag köper nya skor.',
-      explain: '« Köpa » → « köper » au présent. « Skor » (chaussures) est un pluriel → « nya ».'
+      id: 'm7-25', type: 'translate',
+      fr: 'Nous achetons du pain et du fromage.',
+      answer: 'Vi köper bröd och ost.',
+      accept: ['Vi köper bröd och ost.'],
+      speakText: 'Vi köper bröd och ost.',
+      explain: '« Köpa » → « köper » au présent. Pas d’article devant « bröd » et « ost » (noms indénombrables).'
+    },
+    {
+      id: 'm7-26', type: 'translate',
+      fr: 'Elle ne mange pas de viande.',
+      answer: 'Hon äter inte kött.',
+      accept: ['Hon äter inte kött.'],
+      speakText: 'Hon äter inte kött.',
+      explain: 'Négation : « inte » après le verbe → « äter inte ». « Kött » = viande.'
+    },
+    {
+      id: 'm7-27', type: 'translate',
+      fr: 'Le dîner est prêt à sept heures.',
+      answer: 'Middagen är klar klockan sju.',
+      accept: ['Middagen är klar klockan sju.'],
+      speakText: 'Middagen är klar klockan sju.',
+      explain: '« Middagen » = le dîner (défini) ; « klar » = prêt ; « klockan sju » = à sept heures.'
     }
   ]
 };
